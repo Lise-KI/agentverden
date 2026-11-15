@@ -197,6 +197,15 @@
       "seoTaskToday": "SITEMAP-KONSISTENS",
       "seoTaskResult": "39 reviewed/indekserte sider mangler i sitemap.xml. Flere sider har ogs\u00e5 noindex.",
       "notes": ""
+    },
+    {
+      "date": "2026-11-15",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
+      "seoTaskResult": "OK: 5/5 sider sjekket. Alle hadde korrekt canonical, title og meta description.",
+      "notes": ""
     }
   ]
 }
