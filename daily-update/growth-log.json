@@ -206,6 +206,15 @@
       "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
       "seoTaskResult": "OK: 5/5 sider sjekket. Alle hadde korrekt canonical, title og meta description.",
       "notes": ""
+    },
+    {
+      "date": "2026-11-16",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INTERNLENKE-DEKNING",
+      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde \"Flere lignende use cases\"-seksjonen.",
+      "notes": ""
     }
   ]
 }
