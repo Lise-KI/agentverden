@@ -224,6 +224,15 @@
       "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
       "seoTaskResult": "robots.txt og JSON-LD sjekket for 2 tilfeldige sider. Begge hadde korrekt JSON-LD (headline, description, inLanguage, mainEntityOfPage).",
       "notes": ""
+    },
+    {
+      "date": "2026-11-21",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
+      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "notes": "Git push feilet (SSH permission denied), men loggen er oppdatert lokalt."
     }
   ]
 }
