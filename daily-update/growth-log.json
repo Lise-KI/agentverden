@@ -233,6 +233,15 @@
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
       "seoTaskResult": "Ingen nye sider \u00e5 sende",
       "notes": "Git push feilet (SSH permission denied), men loggen er oppdatert lokalt."
+    },
+    {
+      "date": "2026-11-22",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "SITEMAP-KONSISTENS",
+      "seoTaskResult": "Sjekket 5 tilfeldige /bruk/ sider og sitemap. Ingen noindex-sider i sitemap. Alle reviewed sider er inkludert i sitemap.",
+      "notes": "Sjekket sitemap mot brukssider via curl (User-Agent brukt for \u00e5 unng\u00e5 403)."
     }
   ]
 }
