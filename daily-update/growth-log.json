@@ -242,6 +242,15 @@
       "seoTaskToday": "SITEMAP-KONSISTENS",
       "seoTaskResult": "Sjekket 5 tilfeldige /bruk/ sider og sitemap. Ingen noindex-sider i sitemap. Alle reviewed sider er inkludert i sitemap.",
       "notes": "Sjekket sitemap mot brukssider via curl (User-Agent brukt for \u00e5 unng\u00e5 403)."
+    },
+    {
+      "date": "2026-11-23",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
+      "seoTaskResult": "OK: 5/5 tilfeldige sider sjekket. Alle hadde korrekt canonical, title og meta description.",
+      "notes": ""
     }
   ]
 }
