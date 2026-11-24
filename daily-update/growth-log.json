@@ -251,6 +251,15 @@
       "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
       "seoTaskResult": "OK: 5/5 tilfeldige sider sjekket. Alle hadde korrekt canonical, title og meta description.",
       "notes": ""
+    },
+    {
+      "date": "2026-11-24",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INTERNLENKE-DEKNING",
+      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
+      "notes": "Git worktree mislyktes pga SSH-feil; logget direkte i repo-mappen i stedet."
     }
   ]
 }
