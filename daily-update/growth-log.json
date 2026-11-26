@@ -260,6 +260,15 @@
       "seoTaskToday": "INTERNLENKE-DEKNING",
       "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
       "notes": "Git worktree mislyktes pga SSH-feil; logget direkte i repo-mappen i stedet."
+    },
+    {
+      "date": "2026-11-26",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
+      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "notes": ""
     }
   ]
 }
