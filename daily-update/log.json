@@ -1795,6 +1795,71 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-04",
+      "addedUseCases": [
+        {
+          "id": "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
+          "title": "Automatiser husholdningsadministrasjon med personlige agenter",
+          "category": "hus-hverdag",
+          "sourcePrimaryUrl": "https://molliemueller.com/blog/ai-agents-are-finally-useful-for-home-and-family-life",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot",
+          "title": "Bestill varer via Alexa ved hjelp av en annen bot",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/ArtificialInteligence/comments/1onontm",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "finn-skjulte-bugs-med-agentisk-testing",
+          "title": "Finn skjulte bugs med agentisk testing",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://lobste.rs/s/qinm2c",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "oppfølging-av-e-post-og-booking-av-møter-automatisk",
+          "title": "Automatiser oppfølging av e-post og booking av møter",
+          "why": [
+            "id må være kebab-case"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 14 saker. Trending rotert.",
+      "trendingSelected": [
+        "stemme-styrt-email-og-reiseplanlegging",
+        "gemini-husarbeid"
+      ],
+      "trendingReplaced": [
+        "personlig-assistent-via-telegram-med-n8n",
+        "datamaskin-bruk-repo"
+      ],
+      "selfApprovalChecks": {
+        "automatiser-hushholdningsadministrasjon-med-personlige-agenter": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "finn-skjulte-bugs-med-agentisk-testing": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
