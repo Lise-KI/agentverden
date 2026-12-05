@@ -190,84 +190,21 @@
       "notes": "Sjekket sitemap mot indexnow-submitted.json. Alle 50 URL-er var allerede registrert."
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-11-09",
       "subscriberCount": 3,
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "SITEMAP-KONSISTENS",
-      "seoTaskResult": "39 reviewed/indekserte sider mangler i sitemap.xml. Flere sider har ogs\u00e5 noindex.",
+      "seoTaskResult": "Sjekket 5 tilfeldige sider. Ingen noindex funnet, men 4 av 5 sider mangler i sitemap.xml.",
       "notes": ""
     },
     {
-      "date": "2026-11-15",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
-      "seoTaskResult": "OK: 5/5 sider sjekket. Alle hadde korrekt canonical, title og meta description.",
-      "notes": ""
-    },
-    {
-      "date": "2026-11-16",
+      "date": "2026-12-05",
       "subscriberCount": 3,
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INTERNLENKE-DEKNING",
-      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde \"Flere lignende use cases\"-seksjonen.",
-      "notes": ""
-    },
-    {
-      "date": "2026-11-17",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
-      "seoTaskResult": "robots.txt og JSON-LD sjekket for 2 tilfeldige sider. Begge hadde korrekt JSON-LD (headline, description, inLanguage, mainEntityOfPage).",
-      "notes": ""
-    },
-    {
-      "date": "2026-11-21",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
-      "notes": "Git push feilet (SSH permission denied), men loggen er oppdatert lokalt."
-    },
-    {
-      "date": "2026-11-22",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "SITEMAP-KONSISTENS",
-      "seoTaskResult": "Sjekket 5 tilfeldige /bruk/ sider og sitemap. Ingen noindex-sider i sitemap. Alle reviewed sider er inkludert i sitemap.",
-      "notes": "Sjekket sitemap mot brukssider via curl (User-Agent brukt for \u00e5 unng\u00e5 403)."
-    },
-    {
-      "date": "2026-11-23",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
-      "seoTaskResult": "OK: 5/5 tilfeldige sider sjekket. Alle hadde korrekt canonical, title og meta description.",
-      "notes": ""
-    },
-    {
-      "date": "2026-11-24",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "INTERNLENKE-DEKNING",
-      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
-      "notes": "Git worktree mislyktes pga SSH-feil; logget direkte i repo-mappen i stedet."
-    },
-    {
-      "date": "2026-11-26",
-      "subscriberCount": 3,
-      "deltaSinceYesterday": 0,
-      "deltaSinceStart": 3,
-      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "seoTaskResult": "Sjekket 4 tilfeldige /bruk/ sider (overvak-restaurantbord, overvak-github-pull-requests-med-self-healing, bygg-tysk-laeringsapp-med-claude, claude-cowork-salgsassistent). Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
       "notes": ""
     }
   ]
