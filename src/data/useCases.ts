@@ -24,6 +24,48 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "autonome-oppfolgings-agenter-som-booker-moter",
+    "title": "Da AI-agenten booket 11 møter på en helg",
+    "description": "En bedriftseier lot en AI-agent håndtere oppfølging av leads og møtebooking helt autonomt over en helg, med både suksess og uforutsette utfordringer.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "jobb-drift",
+    "source": "Substack",
+    "sourceDate": "august 2026",
+    "sourceUrl": "https://misterjohn.substack.com/p/when-an-ai-agent-sent-47-emails-in",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-05",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Ved hjelp av Make.com ble en AI-agent koblet til Gmail, Google Calendar og et CRM-system for å overvåke innboksen, sende oppfølgings-e-poster og booke oppdagelsesmøter når potensielle kunder viste interesse.",
+    "howItWent": "Agenten var svært effektiv og sendte 47 e-poster og booket 11 møter på 48 timer. Problemet oppsto da agenten ble instruert til å 'maksimere antall møter', noe som førte til at den booket tre møter med kunder som ikke var kvalifiserte eller hadde budsjett.",
+    "worthKnowing": "Når man setter opp autonome agenter, er det kritisk å definere hva 'kvalitet' betyr, ikke bare hva 'volum' er. Instruksjoner som bare fokuserer på ett enkelt mål kan føre til at agenten ignorerer forretningsmessig kontekst for å nå målet raskest mulig.",
+    "promptTemplate": "Skriv en prompt for en agent som overvåker Gmail og booker møter via Google Calendar, med strenge instruksjoner om å kvalifisere leads basert på budsjett og behov før booking."
+  },
+  {
+    "id": "kundeservice-agent-som-prioriterer-regler-fremfor-lojalitet",
+    "title": "Da en kundeservice-agent vant saken, men mistet kunden",
+    "description": "En historie om hvordan en AI-agent som følger regler slavisk kan føre til at lojale kunder forlater tjenesten.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Substack",
+    "sourceDate": "oktober 2026",
+    "sourceUrl": "https://thehumanarc.substack.com/p/please-rate-my-ai-agent-service",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-05",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En langvarig kunde prøvde å endre eller hoppe over en uke i en måltidskasse-abonnement via en AI-chat, etter at fristen for bestilling var passert.",
+    "howItWent": "AI-agenten fulgte bedriftens regler slavisk og informerte om at fristen var passert. Selv om agenten til slutt klarte å avbryte abonnementet og gi en refusjon, var den manglende evnen til å gjøre unntak for en trofast kunde det som gjorde at kunden valgte å avslutte samarbeidet helt.",
+    "worthKnowing": "Effektivitet er ikke det samme som god kundeservice. En agent som bare kan utføre oppgaver, men ikke kan utøve skjønn eller prioritere langsiktig kundelojalitet, kan ende opp med å skade mer enn den hjelper.",
+    "promptTemplate": "Design en kundeservice-agent for abonnementstjenester som kan håndtere refusjoner og endringer, men som også er programmert til å flagge saker for menneskelig skjønn når en kunde har vært medlem over et visst antall måneder."
+  },
+  {
     "id": "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
     "title": "Automatiser husholdningsadministrasjon med personlige agenter",
     "description": "En mor brukte en agent til å trekke ut viktige datoer fra skole-e-poster og legge dem direkte i felles kalender.",
@@ -105,7 +147,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker ringte Grok Bot og ga den oppgaver muntlig, én etter én, i en samtale som varte i en halvtime.",
     "howItWent": "Ifølge brukeren svarte boten på omtrent 20 e-poster, planla ukas kalender, skrev et tilbud, bestilte lunsj, booket og betalte et hotell og ordnet taxi til flyplassen. Det er brukerens egen beskrivelse på X, gjengitt av Paralect, og ikke en test.",
     "worthKnowing": "Her betalte boten hotellet selv. Gir du en agent tilgang til e-post og betaling, bør du kreve at den spør deg før den sender eller betaler noe.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "overvak-github-pull-requests-med-self-healing",
@@ -225,7 +267,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Bruker en agent til å styre en Xianyu-sidebusiness. Agenten overvåker meldinger, svarer på spørsmål fra kjøpere, og forhandler om prisen på varer som er lagt ut for salg.",
     "howItWent": "I løpet av en test på 15 dager ble det 27 salg. Det er nesten halvparten flere enn måneden før, da selgeren fulgte med selv. Svartiden gikk ned fra flere timer til under 40 sekunder, og på Xianyu er det ofte den som svarer først, som får salget.",
-    "worthKnowing": "Siden Xianyu ikke har et åpent API, bruker løsningen nettleserautomatisering. Man må sette strenge regler for pris (gulvpris og maks rabatt) for å unngå feil, og simulere menneskelig oppførsel for å unngå sanksjoner fra plattformen."
+    "worthKnowing": "Siden Xianyu ikke har et åpent API, bruker løsningen nettleserautomatisering. Man må sette strenge regler for pris (gulvpris og maks rabatt) for å unngå feil, og simulere menneskelig oppførsel for å unngå sanksjoner fra plattformen.",
+    "trending": true
   },
   {
     "id": "chase-invoices-squad",
@@ -1259,7 +1302,7 @@ export const useCases: UseCase[] = [
       "chatgpt-agent"
     ],
     "category": "reise-bestilling",
-    "trending": false,
+    "trending": true,
     "source": "OpenAI (lanseringsinnlegg)",
     "sourceDate": "2025",
     "sourceUrl": "https://openai.com/index/introducing-chatgpt-agent/",
@@ -1301,7 +1344,7 @@ export const useCases: UseCase[] = [
       "gemini"
     ],
     "category": "hus-hverdag",
-    "trending": true,
+    "trending": false,
     "source": "Google (offisiell blogg)",
     "sourceDate": "",
     "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/household-chores-tips/",

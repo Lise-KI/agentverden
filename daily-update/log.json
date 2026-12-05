@@ -1860,6 +1860,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-05",
+      "addedUseCases": [
+        {
+          "id": "autonome-oppfolgings-agenter-som-booker-moter",
+          "title": "Da AI-agenten booket 11 møter på en helg",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://misterjohn.substack.com/p/when-an-ai-agent-sent-47-emails-in",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "kundeservice-agent-som-prioriterer-regler-fremfor-lojalitet",
+          "title": "Da en kundeservice-agent vant saken, men mistet kunden",
+          "category": "salg-markedsforing",
+          "sourcePrimaryUrl": "https://thehumanarc.substack.com/p/please-rate-my-ai-agent-service",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "chatgpt-agent-reise",
+        "xianyu-resale-ai-agent"
+      ],
+      "trendingReplaced": [
+        "stemme-styrt-email-og-reiseplanlegging",
+        "gemini-husarbeid"
+      ],
+      "selfApprovalChecks": {
+        "autonome-oppfolgings-agenter-som-booker-moter": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "kundeservice-agent-som-prioriterer-regler-fremfor-lojalitet": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
