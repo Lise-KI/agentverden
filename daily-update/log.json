@@ -1905,6 +1905,40 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-06",
+      "addedUseCases": [],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "rettet-feilaktig-flybooking",
+          "title": "AI-agent som rettet en feilaktig flybooking",
+          "why": [
+            "source mangler/for kort"
+          ]
+        },
+        {
+          "id": "ai-assistent-planla-bursdag",
+          "title": "AI-assistent planla en hel bursdag",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "gemini-agent-hverdag",
+        "parent-helper-logistikk-for-familien"
+      ],
+      "trendingReplaced": [
+        "xianyu-resale-ai-agent",
+        "chatgpt-agent-reise"
+      ],
+      "selfApprovalChecks": {},
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

@@ -247,7 +247,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En forelder bygde \"Parent Helper\", en open-source Claude Code-skill som bruker familie-data for å koordinere hvem som gjør hva i uken.",
     "howItWent": "Systemet kan planlegge måltider basert på hvem som faktisk har tid til å lage mat den kvelden, optimalisere matinnkjøp på tvers av flere butikker for å spare penger, og gi varsler om logistikk-konflikter.",
-    "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn."
+    "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn.",
+    "trending": true
   },
   {
     "id": "xianyu-resale-ai-agent",
@@ -268,7 +269,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Bruker en agent til å styre en Xianyu-sidebusiness. Agenten overvåker meldinger, svarer på spørsmål fra kjøpere, og forhandler om prisen på varer som er lagt ut for salg.",
     "howItWent": "I løpet av en test på 15 dager ble det 27 salg. Det er nesten halvparten flere enn måneden før, da selgeren fulgte med selv. Svartiden gikk ned fra flere timer til under 40 sekunder, og på Xianyu er det ofte den som svarer først, som får salget.",
     "worthKnowing": "Siden Xianyu ikke har et åpent API, bruker løsningen nettleserautomatisering. Man må sette strenge regler for pris (gulvpris og maks rabatt) for å unngå feil, og simulere menneskelig oppførsel for å unngå sanksjoner fra plattformen.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "chase-invoices-squad",
@@ -1302,7 +1303,7 @@ export const useCases: UseCase[] = [
       "chatgpt-agent"
     ],
     "category": "reise-bestilling",
-    "trending": true,
+    "trending": false,
     "source": "OpenAI (lanseringsinnlegg)",
     "sourceDate": "2025",
     "sourceUrl": "https://openai.com/index/introducing-chatgpt-agent/",
@@ -1375,7 +1376,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "",
     "whatTheyDid": "",
     "howItWent": "",
-    "worthKnowing": ""
+    "worthKnowing": "",
+    "trending": true
   },
   {
     "id": "manus-japan-reise",
