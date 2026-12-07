@@ -24,6 +24,46 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "kundeservice-agent-pa-nettside",
+    "title": "Kundeservice-agent på nettsiden sparer bedriften for lønnskostnader",
+    "description": "En liten programvarebedrift (5 ansatte) unngikk å ansette en support-person til 3 000 dollar i måneden ved å bruke en KI-agent til å håndtere chat på nettsiden.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Reddit",
+    "sourceDate": "februar 2026",
+    "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1refjxb/client_was_about_to_hire_a_support_person_we_set",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-07",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En liten SaaS-bedrift med fem ansatte opplevde at grunnleggeren måtte svare på support-henvendelser midt på natten. I stedet for å ansette en dedikert supportmedarbeider til 3 000 dollar i måneden, implementerte de en KI-agent på nettsiden. Agenten bruker bedriftens kunnskapsbase og dokumentasjon, sjekker status-sider og eskalerer saker til et menneske når den er usikker.",
+    "howItWent": "Etter én måned løste agenten over 70 % av samtalene fullstendig. Kundetilfredsheten økte faktisk på grunn av raskere responstid, og bedriften unngikk dermed den planlagte nyansettelsen.",
+    "worthKnowing": "Agenten fungerer som en aktiv lagspiller ved å hente data fra bedriftens interne systemer og dokumentasjon, fremfor å bare svare på generelle spørsmål."
+  },
+  {
+    "id": "beskriv-n8n-arbeidsflyter-med-naturlig-sprak",
+    "title": "Lag n8n-automatiseringer ved å bare beskrive dem med tekst",
+    "description": "En utvikler bygde en personlig agent som oversetter enkle instruksjoner i klartekst til ferdige og testede n8n-arbeidsflyter.",
+    "agents": [
+      "n8n"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "april 2026",
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1sljdnl/im_bad_at_n8n_so_i_built_an_ai_agent_to_do_it_for",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-07",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "For å slippe den vanskelige prosessen med å manuelt dra og koble noder i n8n, utviklet en bruker et verktøy som tar imot beskrivelser på vanlig engelsk. Verktøyet analyserer logikken, bygger arbeidsflyten, kjører hver node, sjekker resultatene og fikser feil som oppstår underveis.",
+    "howItWent": "Verktøyet har blitt brukt i tre måneder og kan sette opp arbeidsflyter på mellom 2 og 7 minutter. Det fungerer med en suksessrate på rundt 95 %, selv for komplekse oppgaver som involverer web-søk.",
+    "worthKnowing": "Verktøyet er spesielt nyttig for de som liker n8n sin selv-hosting og kontroll, men som synes selve den visuelle byggingen av arbeidsflyter er tidkrevende eller teknisk vanskelig."
+  },
+  {
     "id": "autonome-oppfolgings-agenter-som-booker-moter",
     "title": "Da AI-agenten booket 11 møter på en helg",
     "description": "En bedriftseier lot en AI-agent håndtere oppfølging av leads og møtebooking helt autonomt over en helg, med både suksess og uforutsette utfordringer.",
@@ -248,7 +288,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En forelder bygde \"Parent Helper\", en open-source Claude Code-skill som bruker familie-data for å koordinere hvem som gjør hva i uken.",
     "howItWent": "Systemet kan planlegge måltider basert på hvem som faktisk har tid til å lage mat den kvelden, optimalisere matinnkjøp på tvers av flere butikker for å spare penger, og gi varsler om logistikk-konflikter.",
     "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "xianyu-resale-ai-agent",
@@ -454,7 +494,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En fotograf som selger kurs, brukte Meta Muse til å automatisere innholdsproduksjon og kundestøtte. Verktøyet klipper lange videoer til korte Reels med teksting, svarer på spørsmål i Instagram DMs, og håndterer refusjoner.",
     "howItWent": "Automatiseringen førte til at flere Reels fikk over 1 million visninger, og samtalene i DMs genererte titusenvis av dollar i salg.",
-    "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk."
+    "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk.",
+    "trending": true
   },
   {
     "id": "daglig-konkurrent-oppsummering-i-slack-med-n8n",
@@ -561,7 +602,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med ('chasing') for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
     "worthKnowing": "Selv med avanserte agenter er 'durable execution' og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
-    "trending": false
+    "trending": true
   },
   {
     "id": "bygg-ios-app-uten-mac-med-cursor",
@@ -1377,7 +1418,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true
+    "trending": false
   },
   {
     "id": "manus-japan-reise",

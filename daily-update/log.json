@@ -1939,6 +1939,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-07",
+      "addedUseCases": [
+        {
+          "id": "kundeservice-agent-pa-nettside",
+          "title": "Kundeservice-agent på nettsiden sparer bedriften for lønnskostnader",
+          "category": "salg-markedsforing",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/SaaS/comments/1refjxb/client_was_about_to_hire_a_support_person_we_set",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/handle-website-customer-support-conversations-with-an-ai-age"
+        },
+        {
+          "id": "beskriv-n8n-arbeidsflyter-med-naturlig-sprak",
+          "title": "Lag n8n-automatiseringer ved å bare beskrive dem med tekst",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/vibecoding/comments/1sljdnl/im_bad_at_n8n_so_i_built_an_ai_agent_to_do_it_for",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "automatiser-eiendomsforvaltning-med-chatgpt-dot",
+        "muse-video-dm-sales"
+      ],
+      "trendingReplaced": [
+        "parent-helper-logistikk-for-familien",
+        "gemini-agent-hverdag"
+      ],
+      "selfApprovalChecks": {
+        "kundeservice-agent-pa-nettside": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "beskriv-n8n-arbeidsflyter-med-naturlig-sprak": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
