@@ -215,6 +215,15 @@
       "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
       "seoTaskResult": "robots.txt OK. JSON-LD valid p\u00e5 2 tilfeldige /bruk/ sider.",
       "notes": ""
+    },
+    {
+      "date": "2026-12-07",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
+      "seoTaskResult": "robots.txt OK. Sjekket 2 tilfeldige /bruk/ sider. Begge hadde gyldig JSON-LD med headline, description, inLanguage og mainEntityOfPage.",
+      "notes": ""
     }
   ]
 }
