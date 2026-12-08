@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
   <style>
-    .fg{stroke:#1c1c1f}.b{fill:#5a3fc0}.c{stroke:#ffffff}
-    @media (prefers-color-scheme: dark){.fg{stroke:#ececef}.b{fill:#9a85f5}.c{stroke:#0e0e11}}
+    .fg{stroke:#281c18}.b{fill:#cf3a21}.c{stroke:#fdfbf9}
+    @media (prefers-color-scheme: dark){.fg{stroke:#f2eee7}.b{fill:#f0764f}.c{stroke:#18120f}}
   </style>
   <path class="fg" d="M14 26.2C17 19.5 22 25 27.6 14" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.1 5.2"/>
   <circle class="fg" cx="8.5" cy="31.5" r="3.5" fill="none" stroke-width="2.7"/>
