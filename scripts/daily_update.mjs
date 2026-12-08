@@ -15,7 +15,7 @@ import path from "node:path";
 import vm from "node:vm";
 import crypto from "node:crypto";
 
-const REPO = "/Users/liseai/projects/agentbruk";
+const REPO = "/Users/lisem5/M6-import/projects/agentbruk";
 const WT = "/tmp/agentbruk-daily";
 const UC = "src/data/useCases.ts";
 const LOG = "daily-update/log.json";
