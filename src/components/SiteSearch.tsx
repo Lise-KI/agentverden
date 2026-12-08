@@ -61,8 +61,8 @@ export default function SiteSearch() {
   }
 
   return (
-    <div ref={containerRef} className="relative w-full max-w-lg mx-auto">
-      <form onSubmit={runSearch} className="flex items-stretch gap-2">
+    <div ref={containerRef} className="search">
+      <form onSubmit={runSearch} role="search">
         <input
           ref={inputRef}
           type="search"
@@ -71,29 +71,19 @@ export default function SiteSearch() {
             setQuery(e.target.value);
             setOpen(true);
           }}
-          placeholder="Søk i alle use cases …"
-          aria-label="Søk i alle use cases"
-          className="flex-1 min-w-0 rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-brand"
+          onFocus={() => trimmed.length >= 2 && setOpen(true)}
+          placeholder="Søk, for eksempel «refusjon»"
+          aria-label="Søk i alle eksemplene"
         />
-        <button
-          type="submit"
-          className="btn-stripe-primary shrink-0 px-5 py-2 text-sm"
-        >
-          Søk
-        </button>
       </form>
-      {open && (
-        <div className="absolute left-0 right-0 top-full mt-2 z-50 glass rounded-xl p-2 max-h-96 overflow-y-auto shadow-lg bg-white">
+      {open && trimmed.length > 0 && (
+        <div className="search__results">
           {trimmed.length < 2 ? (
-            <p className="px-3 py-2 text-sm text-neutral-500">
-              Skriv minst 2 tegn for å søke.
-            </p>
+            <p className="search__empty">Skriv minst 2 tegn for å søke.</p>
           ) : results.length === 0 ? (
-            <p className="px-3 py-2 text-sm text-neutral-500">
-              Ingen treff for «{query.trim()}»
-            </p>
+            <p className="search__empty">Ingen treff for «{query.trim()}»</p>
           ) : (
-            <ul className="space-y-1">
+            <ul>
               {results.map((u) => (
                 <li key={u.id}>
                   <Link
@@ -102,14 +92,9 @@ export default function SiteSearch() {
                       setOpen(false);
                       setQuery("");
                     }}
-                    className="block rounded-lg px-3 py-2 hover:bg-neutral-100"
                   >
-                    <p className="text-sm font-medium text-neutral-900 truncate">
-                      {u.title}
-                    </p>
-                    <p className="text-xs text-neutral-500 truncate">
-                      {u.description}
-                    </p>
+                    <strong>{u.title}</strong>
+                    <span>{u.description}</span>
                   </Link>
                 </li>
               ))}

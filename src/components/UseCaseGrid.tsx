@@ -3,16 +3,18 @@ import UseCaseCard from "@/components/UseCaseCard";
 
 export default function UseCaseGrid({
   items,
-  listClassName = "space-y-4",
+  listClassName = "cards",
 }: {
   items: UseCase[];
   listClassName?: string;
 }) {
   return (
-    <div className={listClassName}>
+    <ul className={listClassName}>
       {items.map((u) => (
-        <UseCaseCard key={u.id} item={u} />
+        <li key={u.id} style={{ display: "grid" }}>
+          <UseCaseCard item={u} />
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }

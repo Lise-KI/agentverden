@@ -16,9 +16,9 @@ export default function CopyButton({ text }: { text: string }) {
           /* utklippstavle utilgjengelig: teksten kan markeres manuelt */
         }
       }}
-      className="text-xs font-semibold text-brand hover:text-brand-dark"
+      className="btn btn--primary"
     >
-      {copied ? "Kopiert" : "Kopier"}
+      {copied ? "Kopiert. Lim inn i ChatGPT, Claude eller Gemini" : "Kopier forslaget"}
     </button>
   );
 }
