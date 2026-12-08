@@ -224,6 +224,15 @@
       "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
       "seoTaskResult": "robots.txt OK. Sjekket 2 tilfeldige /bruk/ sider. Begge hadde gyldig JSON-LD med headline, description, inLanguage og mainEntityOfPage.",
       "notes": ""
+    },
+    {
+      "date": "2026-12-08",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
+      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "notes": ""
     }
   ]
 }
