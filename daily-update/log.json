@@ -1984,6 +1984,59 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-08",
+      "addedUseCases": [
+        {
+          "id": "rekruttering-med-lindy-agent",
+          "title": "Spar 40 000 dollar i rekrutteringsgebyrer med en AI-agent",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/SaaS/comments/1s8s08x/spent_40k_on_agency_recruiters_last_year_this",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/source-and-schedule-candidates-with-an-ai-recruiting-tool"
+        },
+        {
+          "id": "automatiser-ordre-med-n8n",
+          "title": "Automatiser ordrebehandling og lageroppdatering med n8n",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically"
+        }
+      ],
+      "pendingReview": [
+        {
+          "id": "restaurant-drift-med-claude-code",
+          "title": "Bygg hele driftsplattformen for en restaurant med Claude Code",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/ClaudeAI/comments/1xqquzu/i_built_my_restaurants_whole_ops_platform_with",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps"
+        }
+      ],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "kundeservice-agent-pa-nettside",
+        "flytt-ferdigheter"
+      ],
+      "trendingReplaced": [
+        "muse-video-dm-sales",
+        "automatiser-eiendomsforvaltning-med-chatgpt-dot"
+      ],
+      "selfApprovalChecks": {
+        "rekruttering-med-lindy-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "automatiser-ordre-med-n8n": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
