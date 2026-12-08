@@ -75,7 +75,7 @@ export default function VoteButton({ id }: { id: string }) {
     }
   }
 
-  if (count === null) return <div className="w-10" aria-hidden="true" />;
+  if (count === null) return null;
 
   return (
     <button
@@ -85,18 +85,14 @@ export default function VoteButton({ id }: { id: string }) {
       aria-pressed={voted}
       aria-label={voted ? "Fjern stemmen din" : "Stem opp denne"}
       title={voted ? "Fjern stemmen din" : "Stem opp"}
-      className={`relative z-10 flex flex-col items-center w-10 rounded-lg py-1 transition-colors ${
+      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold transition-colors ${
         voted
           ? "bg-brand text-[var(--on-brand)]"
-          : "text-brand hover:bg-neutral-100"
+          : "bg-neutral-100 text-neutral-800 hover:bg-[var(--paper-3)]"
       }`}
     >
-      <span className="text-sm leading-none">▲</span>
-      <span
-        className={`text-sm font-semibold mt-0.5 ${voted ? "" : "text-neutral-800"}`}
-      >
-        {count}
-      </span>
+      <span aria-hidden="true">▲</span>
+      <span>{count}</span>
     </button>
   );
 }

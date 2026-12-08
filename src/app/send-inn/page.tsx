@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Sidebar from "@/components/Sidebar";
 
 export const metadata: Metadata = {
   title: "Send inn et eksempel på bruk av AI-agenter",
@@ -27,10 +26,9 @@ const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(SUBJECT)}&body=${en
 
 export default function SendInnPage() {
   return (
-    <div className="flex flex-col lg:flex-row max-w-7xl mx-auto">
-      <Sidebar />
-      <main className="flex-1 px-4 py-10 lg:px-8 max-w-2xl text-neutral-700 space-y-4">
-        <h1 className="heading-stripe text-3xl mb-4 text-neutral-900">
+    <div className="container page">
+      <main className="max-w-2xl text-neutral-700 space-y-4">
+        <h1 className="heading-stripe text-4xl sm:text-5xl mb-6 text-neutral-900">
           Send inn et eksempel
         </h1>
         <p>

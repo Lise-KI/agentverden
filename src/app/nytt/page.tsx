@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Sidebar from "@/components/Sidebar";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import { useCases } from "@/data/useCases";
 
@@ -11,13 +10,17 @@ export const metadata: Metadata = {
 
 export default function NyttPage() {
   const sorted = [...useCases].sort(
-    (a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0)
+    (a, b) =>
+      (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0) ||
+      (b.dateAdded ?? "").localeCompare(a.dateAdded ?? "")
   );
   return (
-    <div className="flex flex-col lg:flex-row max-w-7xl mx-auto">
-      <Sidebar />
-      <main className="flex-1 px-4 py-6 lg:px-8">
-        <h1 className="text-lg font-semibold mb-3">Nyeste use cases</h1>
+    <div className="container page">
+      <main>
+        <header className="page-head">
+          <h1>Nyeste use cases</h1>
+          <p>Alle {sorted.length} eksemplene, de nyeste først.</p>
+        </header>
         <UseCaseGrid items={sorted} />
       </main>
     </div>

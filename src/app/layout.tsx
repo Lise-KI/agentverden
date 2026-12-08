@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Figtree, Rethink_Sans } from "next/font/google";
 import "./globals.css";
 import SponsorBar from "@/components/SponsorBar";
 import SiteFooter from "@/components/SiteFooter";
-import SiteSearch from "@/components/SiteSearch";
+import SiteHeader from "@/components/SiteHeader";
 import { sunThemeScript } from "@/lib/sunTheme";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const bodyFont = Figtree({
+  variable: "--font-body",
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const displayFont = Rethink_Sans({
+  variable: "--font-display",
   subsets: ["latin"],
+  weight: ["800"],
 });
 
 export const metadata: Metadata = {
@@ -39,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="no"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${bodyFont.variable} ${displayFont.variable} h-full antialiased`}
       data-theme="light"
       // Skriptet under setter data-theme før React tar over.
       suppressHydrationWarning
@@ -47,14 +49,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: sunThemeScript }} />
       </head>
-      <body className="flex min-h-full flex-col pb-[var(--sponsor-bar-height)] text-neutral-900">
-        <div className="bg-blobs" aria-hidden="true">
-          <span />
+      <body className="flex min-h-full flex-col pb-[var(--sponsor-bar-height)]">
+        <a className="skip" href="#innhold">
+          Hopp til innholdet
+        </a>
+        <SiteHeader />
+        <div id="innhold" className="flex-1">
+          {children}
         </div>
-        <div className="w-full border-b border-neutral-200 bg-white px-4 py-3 flex justify-center relative z-20">
-          <SiteSearch />
-        </div>
-        <div className="flex-1 relative z-10">{children}</div>
         <SiteFooter />
         <SponsorBar />
       </body>

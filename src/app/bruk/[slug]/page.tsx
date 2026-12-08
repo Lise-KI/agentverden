@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Sidebar from "@/components/Sidebar";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import JsonLd from "@/components/JsonLd";
 import { agents } from "@/data/agents";
@@ -9,6 +8,8 @@ import { articles } from "@/data/articles";
 import { categories } from "@/data/categories";
 import { useCases, hasPage, isReviewed, riskNotice } from "@/data/useCases";
 import CopyButton from "@/components/CopyButton";
+import AgentIcon from "@/components/AgentIcon";
+import UseCaseGrid from "@/components/UseCaseGrid";
 
 export function generateStaticParams() {
   return useCases.filter(hasPage).map((u) => ({ slug: u.id }));
@@ -82,124 +83,104 @@ export default async function ArticlePage({
   };
 
   return (
-    <div className="flex flex-col lg:flex-row max-w-7xl mx-auto">
-      <Sidebar />
-      <main className="flex-1 px-4 py-10 lg:px-8 max-w-2xl text-neutral-700">
+    <div className="container page">
+      <main>
         <JsonLd data={jsonLd} />
-        <nav className="text-sm text-neutral-500 mb-4">
-          <Link href="/" className="hover:text-neutral-900">
-            Forsiden
-          </Link>
-          {category && (
-            <>
-              {" / "}
-              <Link href={`/emner/${category.slug}`} className="hover:text-neutral-900">
-                {category.name}
-              </Link>
-            </>
-          )}
-        </nav>
-
-        <article>
-          <h1 className="heading-stripe text-3xl mb-4 text-neutral-900">
-            {item.title}
-          </h1>
-          <div className="flex flex-wrap gap-2 mb-5 text-xs">
-            {itemAgents.map((a) => (
-              <Link
-                key={a.slug}
-                href={`/agenter/${a.slug}`}
-                className="bg-neutral-100 border border-neutral-200 rounded px-1.5 py-0.5 font-medium text-neutral-700 hover:text-neutral-950"
-              >
-                {a.name}
-              </Link>
-            ))}
-          </div>
-
-          <p className="text-lg text-neutral-800 mb-6">{article.lead}</p>
-
-          {riskNotice(item) && (
-            <p
-              role="note"
-              className="glass rounded-lg border-l-4 border-brand p-3 mb-6 text-sm text-neutral-800"
-            >
-              <strong>Viktig:</strong> {riskNotice(item)}
-            </p>
-          )}
-
-          {article.sections.map((s) => (
-            <section key={s.heading} className="mb-6">
-              <h2 className="text-lg font-semibold mb-2 text-neutral-900">
-                {s.heading}
-              </h2>
-              {s.paragraphs.map((p, i) => (
-                <p key={i} className="mb-3">
-                  {p}
-                </p>
+        <div className="article">
+          <article className="article__main">
+            <nav className="crumbs" aria-label="Brødsmuler">
+              <Link href="/">Forsiden</Link>
+              {category && (
+                <>
+                  <span aria-hidden="true">/</span>
+                  <Link href={`/emner/${category.slug}`}>{category.name}</Link>
+                </>
+              )}
+            </nav>
+            <h1>{item.title}</h1>
+            <div className="article__agents">
+              {itemAgents.map((a) => (
+                <Link key={a.slug} href={`/agenter/${a.slug}`}>
+                  <AgentIcon slug={a.slug} size={16} />
+                  {a.name}
+                </Link>
               ))}
-            </section>
-          ))}
+            </div>
 
-          {item.promptTemplate && (
-            <section className="mb-6">
-              <div className="flex items-center justify-between mb-2">
-                <h2 className="text-lg font-semibold text-neutral-900">
-                  Prøv selv: prompt-mal
+            <p className="article__lead">{article.lead}</p>
+
+            {riskNotice(item) && (
+              <p role="note" className="notice">
+                <strong>Viktig:</strong> {riskNotice(item)}
+              </p>
+            )}
+
+            {article.sections.map((s) => (
+              <section key={s.heading} className="article__section">
+                <h2>{s.heading}</h2>
+                {s.paragraphs.map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </section>
+            ))}
+
+            {item.promptTemplate && (
+              <section className="recipe" aria-labelledby="prov-selv">
+                <h2 id="prov-selv" className="heading-stripe" style={{ fontSize: "var(--text-2xl)" }}>
+                  Prøv selv
                 </h2>
-                <CopyButton text={item.promptTemplate} />
-              </div>
-              <pre className="glass rounded-lg p-3 text-sm whitespace-pre-wrap text-neutral-700">
-                {item.promptTemplate}
-              </pre>
-            </section>
-          )}
+                <p className="recipe__prompt">{item.promptTemplate}</p>
+                <div className="recipe__actions">
+                  <CopyButton text={item.promptTemplate} />
+                </div>
+              </section>
+            )}
 
-          <p className="text-sm text-neutral-500 border-t border-neutral-200 pt-4 mt-8">
-            Artikkelen er skrevet av Agentverden med egne ord, basert på
-            offentlig informasjon fra {item.source}
-            {item.sourceDate ? ` (${item.sourceDate})` : ""}
-            {item.curatedFrom ? `. Saken ble funnet via ${item.curatedFrom}` : ""}. Funksjoner og
-            tilgjengelighet endrer seg raskt, så sjekk hva som gjelder nå.
-            Innholdet er generell informasjon og ikke rådgivning. Les{" "}
-            <Link
-              href="/ansvarsfraskrivelse"
-              className="underline text-brand hover:text-brand-dark"
-            >
-              ansvarsfraskrivelsen
-            </Link>
-            .
-          </p>
-        </article>
+            <p className="article__source">
+              Artikkelen er skrevet av Agentverden med egne ord, basert på
+              offentlig informasjon fra {item.source}
+              {item.sourceDate ? ` (${item.sourceDate})` : ""}
+              {item.curatedFrom ? `. Saken ble funnet via ${item.curatedFrom}` : ""}. Funksjoner og
+              tilgjengelighet endrer seg raskt, så sjekk hva som gjelder nå.
+              Innholdet er generell informasjon og ikke rådgivning. Les{" "}
+              <Link href="/ansvarsfraskrivelse" className="prose-link">
+                ansvarsfraskrivelsen
+              </Link>
+              .
+            </p>
+          </article>
+
+          <aside className="article__aside" aria-label="Mer fra Agentverden">
+            <div className="aside-box">
+              <h2>Fem nye eksempler i uken</h2>
+              <p>Gratis nyhetsbrev, og e-boka «10 ting nordmenn kan gjøre med AI i hverdagen» som takk.</p>
+              <a href="#nyhetsbrev" className="btn btn--primary btn--small">
+                Meld meg på
+              </a>
+            </div>
+            <div className="aside-box">
+              <h2>Har du prøvd noe lignende?</h2>
+              <p>Del erfaringen din, så kan den bli neste eksempel.</p>
+              <Link href="/send-inn" className="btn btn--quiet">
+                Send inn
+              </Link>
+            </div>
+          </aside>
+        </div>
 
         {related.length > 0 && (
-          <section aria-labelledby="related-heading" className="mt-10">
-            <h2
-              id="related-heading"
-              className="text-lg font-semibold mb-3 text-neutral-900"
-            >
-              Flere lignende use cases
-            </h2>
-            <ul className="grid gap-3 sm:grid-cols-2">
-              {related.map((r) => (
-                <li key={r.id}>
-                  <Link
-                    href={`/bruk/${r.id}/`}
-                    className="glass block rounded-lg p-3 text-sm hover:text-brand"
-                  >
-                    <span className="font-medium text-neutral-900 block mb-1">
-                      {r.title}
-                    </span>
-                    <span className="text-neutral-600 line-clamp-2">
-                      {r.description}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+          <section aria-labelledby="related-heading" className="section">
+            <div className="section__head">
+              <h2 id="related-heading">Flere lignende eksempler</h2>
+              {category && <Link href={`/emner/${category.slug}`}>Alt i {category.name}</Link>}
+            </div>
+            <UseCaseGrid items={related} listClassName="cards cards--four" />
           </section>
         )}
 
-        <NewsletterSignup />
+        <div className="section">
+          <NewsletterSignup />
+        </div>
       </main>
     </div>
   );

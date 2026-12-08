@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Sidebar from "@/components/Sidebar";
 
 // Takkeside etter påmelding i Brevo-skjemaet. E-boken sendes på e-post, så
 // siden har ingen nedlastingslenke. Ikke lenket fra siden, ikke i sitemap.
@@ -12,13 +11,12 @@ export const metadata: Metadata = {
 
 export default function TakkPage() {
   return (
-    <div className="flex flex-col lg:flex-row max-w-7xl mx-auto">
-      <Sidebar />
-      <main className="flex-1 px-4 py-10 lg:px-8 max-w-2xl text-neutral-700">
-        <p className="font-mono text-xs uppercase tracking-wider text-brand mb-3">
+    <div className="container page">
+      <main className="max-w-2xl text-neutral-700">
+        <p className="text-sm font-bold text-brand mb-3">
           Påmelding mottatt
         </p>
-        <h1 className="heading-stripe text-3xl mb-4 text-neutral-900">
+        <h1 className="heading-stripe text-4xl sm:text-5xl mb-6 text-neutral-900">
           Takk! Sjekk innboksen din
         </h1>
         <p className="mb-4">

@@ -1,6 +1,6 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Sidebar from "@/components/Sidebar";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import JsonLd from "@/components/JsonLd";
@@ -60,14 +60,19 @@ export default async function CategoryPage({
   };
 
   return (
-    <div className="flex flex-col lg:flex-row max-w-7xl mx-auto">
-      <Sidebar />
-      <main className="flex-1 px-4 py-6 lg:px-8">
+    <div className="container page">
+      <main>
         <JsonLd data={jsonLd} />
-        <h1 className="text-lg font-semibold mb-1 text-neutral-900">
-          {category.name}
-        </h1>
-        <p className="text-sm text-neutral-500 mb-4">{category.description}</p>
+        <header className="page-head">
+          <nav className="crumbs" aria-label="Brødsmuler">
+            <Link href="/">Forsiden</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/emner">Emner</Link>
+          </nav>
+          <h1>{category.name}</h1>
+          <p>{category.description}</p>
+          <p className="shelf__count">{items.length} eksempler</p>
+        </header>
         {items.length > 0 ? (
           <UseCaseGrid items={items} />
         ) : (
@@ -75,7 +80,9 @@ export default async function CategoryPage({
             Ingen use cases registrert i dette emnet ennå.
           </p>
         )}
-        <NewsletterSignup />
+        <div className="section">
+          <NewsletterSignup />
+        </div>
       </main>
     </div>
   );
