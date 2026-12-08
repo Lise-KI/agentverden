@@ -206,6 +206,33 @@
       "seoTaskToday": "INTERNLENKE-DEKNING",
       "seoTaskResult": "Sjekket 4 tilfeldige /bruk/ sider (overvak-restaurantbord, overvak-github-pull-requests-med-self-healing, bygg-tysk-laeringsapp-med-claude, claude-cowork-salgsassistent). Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
       "notes": ""
+    },
+    {
+      "date": "2026-12-06",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
+      "seoTaskResult": "robots.txt OK. JSON-LD valid p\u00e5 2 tilfeldige /bruk/ sider.",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-07",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
+      "seoTaskResult": "robots.txt OK. Sjekket 2 tilfeldige /bruk/ sider. Begge hadde gyldig JSON-LD med headline, description, inLanguage og mainEntityOfPage.",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-08",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
+      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "notes": ""
     }
   ]
 }

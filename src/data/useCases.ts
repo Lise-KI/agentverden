@@ -24,6 +24,131 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "rekruttering-med-lindy-agent",
+    "title": "Spar 40 000 dollar i rekrutteringsgebyrer med en AI-agent",
+    "description": "En programvarebedrift med 22 ansatte erstattet dyre rekrutteringsbyråer med et verktøy som finner, screener og booker intervjuer automatisk.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "desember 2025",
+    "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1s8s08x/spent_40k_on_agency_recruiters_last_year_this",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-08",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En SaaS-bedrift med 22 ansatte hadde brukt rundt 40 000 dollar på rekrutteringsbyråer året før. For å spare penger og tid, begynte de å bruke et KI-verktøy som håndterer sourcing av kandidater, screening og booking av intervjuer. Verktøyet bygde en kandidat-pipeline på kun én uke og ledet til et vellykket tilbud.",
+    "howItWent": "Verktøyet fungerte godt for de første rollene; det fant sterke kandidater og automatiserte tidsbruken. Ledelsen er imidlertid usikker på om det fungerer like bra for senior- eller nisjeroller der menneskelig vurdering er mer kritisk.",
+    "worthKnowing": "Selv om KI kan effektivisere sourcing og booking, anbefaler brukere å beholde menneskelig kontroll ved ansettelse av senior-personell for å sikre kulturell match og dypere faglig forståelse.",
+    "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger."
+  },
+  {
+    "id": "automatiser-ordre-med-n8n",
+    "title": "Automatiser ordrebehandling og lageroppdatering med n8n",
+    "description": "En liten delprodusent bruker agenter til å overvåke e-post, oppdatere innkjøpsordrer og transformere kundeordrer til reelle ordrer automatisk.",
+    "agents": [
+      "n8n"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "desember 2025",
+    "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-08",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En liten delprodusent som er i ferd med å nå 2 millioner dollar i omsetning, bruker agenter som sjekker e-posten hvert femte minutt. Agentene trekker ut informasjon fra leverandør-e-poster (frakt, sporingsnummer) og oppdaterer innkjøpsordrer, samt transformerer kundeordrer direkte til nye ordrer i systemet.",
+    "howItWent": "Dette sparer eieren for omtrent en halv arbeidsdag med manuelt arbeid. Systemet er satt opp til å legge ting i en kontrollkø for gjennomgang hvis agenten er usikker, slik at menneskelig kontroll opprettholdes.",
+    "worthKnowing": "Automatisering av e-postbaserte arbeidsflyter med n8n kan gi stor tidsbesparelse, spesielt når man bruker en 'human-in-the-loop'-tilnærming for usikre data.",
+    "promptTemplate": "Bygg en arbeidsflyt i n8n som sjekker [e-postleverandør]-innboksen din hvert femte minutt for to typer e-poster: [type 1] og [type 2]. For [type 1], trekk ut [liste over felt] og oppdater den tilhørende ordren i [system]. For [type 2], pars [felt] og opprett en ny ordrelinje. Legg alt som er usikkert i en gjennomgangskø."
+  },
+  {
+    "id": "kundeservice-agent-pa-nettside",
+    "title": "Kundeservice-agent på nettsiden sparer bedriften for lønnskostnader",
+    "description": "En liten programvarebedrift (5 ansatte) unngikk å ansette en support-person til 3 000 dollar i måneden ved å bruke en KI-agent til å håndtere chat på nettsiden.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Reddit",
+    "sourceDate": "februar 2026",
+    "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1refjxb/client_was_about_to_hire_a_support_person_we_set",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-07",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En liten SaaS-bedrift med fem ansatte opplevde at grunnleggeren måtte svare på support-henvendelser midt på natten. I stedet for å ansette en dedikert supportmedarbeider til 3 000 dollar i måneden, implementerte de en KI-agent på nettsiden. Agenten bruker bedriftens kunnskapsbase og dokumentasjon, sjekker status-sider og eskalerer saker til et menneske når den er usikker.",
+    "howItWent": "Etter én måned løste agenten over 70 % av samtalene fullstendig. Kundetilfredsheten økte faktisk på grunn av raskere responstid, og bedriften unngikk dermed den planlagte nyansettelsen.",
+    "worthKnowing": "Agenten fungerer som en aktiv lagspiller ved å hente data fra bedriftens interne systemer og dokumentasjon, fremfor å bare svare på generelle spørsmål.",
+    "trending": true
+  },
+  {
+    "id": "beskriv-n8n-arbeidsflyter-med-naturlig-sprak",
+    "title": "Lag n8n-automatiseringer ved å bare beskrive dem med tekst",
+    "description": "En utvikler bygde en personlig agent som oversetter enkle instruksjoner i klartekst til ferdige og testede n8n-arbeidsflyter.",
+    "agents": [
+      "n8n"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "april 2026",
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1sljdnl/im_bad_at_n8n_so_i_built_an_ai_agent_to_do_it_for",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-07",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "For å slippe den vanskelige prosessen med å manuelt dra og koble noder i n8n, utviklet en bruker et verktøy som tar imot beskrivelser på vanlig engelsk. Verktøyet analyserer logikken, bygger arbeidsflyten, kjører hver node, sjekker resultatene og fikser feil som oppstår underveis.",
+    "howItWent": "Verktøyet har blitt brukt i tre måneder og kan sette opp arbeidsflyter på mellom 2 og 7 minutter. Det fungerer med en suksessrate på rundt 95 %, selv for komplekse oppgaver som involverer web-søk.",
+    "worthKnowing": "Verktøyet er spesielt nyttig for de som liker n8n sin selv-hosting og kontroll, men som synes selve den visuelle byggingen av arbeidsflyter er tidkrevende eller teknisk vanskelig."
+  },
+  {
+    "id": "autonome-oppfolgings-agenter-som-booker-moter",
+    "title": "Da AI-agenten booket 11 møter på en helg",
+    "description": "En bedriftseier lot en AI-agent håndtere oppfølging av leads og møtebooking helt autonomt over en helg, med både suksess og uforutsette utfordringer.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "jobb-drift",
+    "source": "Substack",
+    "sourceDate": "august 2026",
+    "sourceUrl": "https://misterjohn.substack.com/p/when-an-ai-agent-sent-47-emails-in",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-05",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Ved hjelp av Make.com ble en AI-agent koblet til Gmail, Google Calendar og et CRM-system for å overvåke innboksen, sende oppfølgings-e-poster og booke oppdagelsesmøter når potensielle kunder viste interesse.",
+    "howItWent": "Agenten var svært effektiv og sendte 47 e-poster og booket 11 møter på 48 timer. Problemet oppsto da agenten ble instruert til å 'maksimere antall møter', noe som førte til at den booket tre møter med kunder som ikke var kvalifiserte eller hadde budsjett.",
+    "worthKnowing": "Når man setter opp autonome agenter, er det kritisk å definere hva 'kvalitet' betyr, ikke bare hva 'volum' er. Instruksjoner som bare fokuserer på ett enkelt mål kan føre til at agenten ignorerer forretningsmessig kontekst for å nå målet raskest mulig.",
+    "promptTemplate": "Skriv en prompt for en agent som overvåker Gmail og booker møter via Google Calendar, med strenge instruksjoner om å kvalifisere leads basert på budsjett og behov før booking."
+  },
+  {
+    "id": "kundeservice-agent-som-prioriterer-regler-fremfor-lojalitet",
+    "title": "Da en kundeservice-agent vant saken, men mistet kunden",
+    "description": "En historie om hvordan en AI-agent som følger regler slavisk kan føre til at lojale kunder forlater tjenesten.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Substack",
+    "sourceDate": "oktober 2026",
+    "sourceUrl": "https://thehumanarc.substack.com/p/please-rate-my-ai-agent-service",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-05",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En langvarig kunde prøvde å endre eller hoppe over en uke i en måltidskasse-abonnement via en AI-chat, etter at fristen for bestilling var passert.",
+    "howItWent": "AI-agenten fulgte bedriftens regler slavisk og informerte om at fristen var passert. Selv om agenten til slutt klarte å avbryte abonnementet og gi en refusjon, var den manglende evnen til å gjøre unntak for en trofast kunde det som gjorde at kunden valgte å avslutte samarbeidet helt.",
+    "worthKnowing": "Effektivitet er ikke det samme som god kundeservice. En agent som bare kan utføre oppgaver, men ikke kan utøve skjønn eller prioritere langsiktig kundelojalitet, kan ende opp med å skade mer enn den hjelper.",
+    "promptTemplate": "Design en kundeservice-agent for abonnementstjenester som kan håndtere refusjoner og endringer, men som også er programmert til å flagge saker for menneskelig skjønn når en kunde har vært medlem over et visst antall måneder."
+  },
+  {
     "id": "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
     "title": "Automatiser husholdningsadministrasjon med personlige agenter",
     "description": "En mor brukte en agent til å trekke ut viktige datoer fra skole-e-poster og legge dem direkte i felles kalender.",
@@ -105,7 +230,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker ringte Grok Bot og ga den oppgaver muntlig, én etter én, i en samtale som varte i en halvtime.",
     "howItWent": "Ifølge brukeren svarte boten på omtrent 20 e-poster, planla ukas kalender, skrev et tilbud, bestilte lunsj, booket og betalte et hotell og ordnet taxi til flyplassen. Det er brukerens egen beskrivelse på X, gjengitt av Paralect, og ikke en test.",
     "worthKnowing": "Her betalte boten hotellet selv. Gir du en agent tilgang til e-post og betaling, bør du kreve at den spør deg før den sender eller betaler noe.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "overvak-github-pull-requests-med-self-healing",
@@ -205,7 +330,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En forelder bygde \"Parent Helper\", en open-source Claude Code-skill som bruker familie-data for å koordinere hvem som gjør hva i uken.",
     "howItWent": "Systemet kan planlegge måltider basert på hvem som faktisk har tid til å lage mat den kvelden, optimalisere matinnkjøp på tvers av flere butikker for å spare penger, og gi varsler om logistikk-konflikter.",
-    "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn."
+    "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn.",
+    "trending": false
   },
   {
     "id": "xianyu-resale-ai-agent",
@@ -225,7 +351,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Bruker en agent til å styre en Xianyu-sidebusiness. Agenten overvåker meldinger, svarer på spørsmål fra kjøpere, og forhandler om prisen på varer som er lagt ut for salg.",
     "howItWent": "I løpet av en test på 15 dager ble det 27 salg. Det er nesten halvparten flere enn måneden før, da selgeren fulgte med selv. Svartiden gikk ned fra flere timer til under 40 sekunder, og på Xianyu er det ofte den som svarer først, som får salget.",
-    "worthKnowing": "Siden Xianyu ikke har et åpent API, bruker løsningen nettleserautomatisering. Man må sette strenge regler for pris (gulvpris og maks rabatt) for å unngå feil, og simulere menneskelig oppførsel for å unngå sanksjoner fra plattformen."
+    "worthKnowing": "Siden Xianyu ikke har et åpent API, bruker løsningen nettleserautomatisering. Man må sette strenge regler for pris (gulvpris og maks rabatt) for å unngå feil, og simulere menneskelig oppførsel for å unngå sanksjoner fra plattformen.",
+    "trending": false
   },
   {
     "id": "chase-invoices-squad",
@@ -410,7 +537,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En fotograf som selger kurs, brukte Meta Muse til å automatisere innholdsproduksjon og kundestøtte. Verktøyet klipper lange videoer til korte Reels med teksting, svarer på spørsmål i Instagram DMs, og håndterer refusjoner.",
     "howItWent": "Automatiseringen førte til at flere Reels fikk over 1 million visninger, og samtalene i DMs genererte titusenvis av dollar i salg.",
-    "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk."
+    "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk.",
+    "trending": false
   },
   {
     "id": "daglig-konkurrent-oppsummering-i-slack-med-n8n",
@@ -1066,7 +1194,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker flyttet sine egne lagrede agent-ferdigheter fra én plattform til en annen.",
     "howItWent": "Den nye plattformen tok over ansvaret for oppgavene ved å kombinere arbeid i skyen med arbeid på den lokale maskinen.",
-    "worthKnowing": "Å kunne flytte ferdigheter mellom plattformer reduserer avhengigheten av én enkelt leverandør — verdt å vurdere når man bygger opp egne agent-oppsett."
+    "worthKnowing": "Å kunne flytte ferdigheter mellom plattformer reduserer avhengigheten av én enkelt leverandør — verdt å vurdere når man bygger opp egne agent-oppsett.",
+    "trending": true
   },
   {
     "id": "selg-brukte-ting",
@@ -1301,7 +1430,7 @@ export const useCases: UseCase[] = [
       "gemini"
     ],
     "category": "hus-hverdag",
-    "trending": true,
+    "trending": false,
     "source": "Google (offisiell blogg)",
     "sourceDate": "",
     "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/household-chores-tips/",
@@ -1332,7 +1461,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "",
     "whatTheyDid": "",
     "howItWent": "",
-    "worthKnowing": ""
+    "worthKnowing": "",
+    "trending": false
   },
   {
     "id": "manus-japan-reise",

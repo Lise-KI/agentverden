@@ -40,5 +40,27 @@
     "worthKnowing": "Automatisering av finansielle data er et av de mest kraftfulle bruksområdene for agenter, men krever nøye kontroll på datakvalitet og kategorisering.",
     "queuedAt": "2026-11-06",
     "curatedFromListingUrl": "https://agentusecases.ai/use-case/categorize-bank-statements-by-payee-for-taxes"
+  },
+  {
+    "id": "restaurant-drift-med-claude-code",
+    "title": "Bygg hele driftsplattformen for en restaurant med Claude Code",
+    "description": "En restauranteier uten programmeringsbakgrunn bygde sitt eget system for lager, leverandører, HR og skatterapporter ved hjelp av en KI-kodingagent.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "desember 2025",
+    "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1xqquzu/i_built_my_restaurants_whole_ops_platform_with",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-08",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En eier av en burgerrestaurant brukte et år på å utvikle et skreddersydd programvare-system ved hjelp av en KI-kodingagent. Systemet dekker alt fra lagerstyring og leverandøroppfølging til HR og ukentlige skatterapporter, og har blitt erstattet av over 250 commits.",
+    "howItWent": "Systemet brukes daglig av de ansatte og har erstattet flere separate bak-kontor-apper. Det har spart restauranten for mange kostnader, selv om det også har skapt en avhengighet av eieren som den eneste som forstår koden.",
+    "worthKnowing": "KI-kodingagenter kan bygge komplekse, skreddersydde verktøy selv for ikke-utviklere, men det er viktig å ha en plan for backup og dokumentasjon slik at man ikke blir en 'single point of failure'.",
+    "promptTemplate": "Jeg driver en [type bedrift] og trenger et internt system som erstatter [liste over apper]. Systemet skal håndtere [funksjonalitet, f.eks. lager, HR, regnskap]. Start med å foreslå en enkel datamodell og skjermbilder, og bygg deretter en fungerende første versjon som jeg kan kjøre lokalt.",
+    "queuedAt": "2026-12-08",
+    "curatedFromListingUrl": "https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps"
   }
 ]
