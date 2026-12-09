@@ -24,6 +24,67 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "styr-to-bedrifter-via-telegram",
+    "title": "Styr to bedrifter via Telegram med en KI-agent",
+    "description": "En gründer har klart å håndtere åtte ulike arbeidsflyter for to forskjellige bedrifter direkte fra en Telegram-chat, til en kostnad på kun 25 dollar i måneden.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "juni 2026",
+    "sourceUrl": "https://www.reddit.com/r/CreatorsAI/comments/1twsz5p/i_ran_two_businesses_on_openclaw_for_25_a_month",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-09",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren satte opp åtte automatiserte arbeidsflyter som håndterer alt fra daglige salgssammendrag til kundeservice og fakturapåminnelser. Alt dette styres via en Telegram-bot som bruker agenter med minne og evne til å kjøre oppgaver etter tidsplaner.",
+    "howItWent": "Oppsettet fungerte utmerket inntil prisendringene hos Anthropic gjorde det for dyrt. Ved å flytte arbeidsflytene til en selvhostet Hermes-agent på en billig server, oppnådde brukeren samme resultat til samme lave pris som før.",
+    "worthKnowing": "Nøkkelen er å bruke agenter som har 'persistent memory' og kan utløses av tidsplaner, slik at de fungerer som en uavhengig operativsystem-assistent fremfor bare en chatbot.",
+    "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger."
+  },
+  {
+    "id": "overvak-priser-pa-iphone-med-ai",
+    "title": "La en AI-agent overvåke prisfall på iPhone på flere nettsider",
+    "description": "Ved å bruke en AI-agent kan man automatisk følge med på priser hos store nettforhandlere og få varsel med en gang prisen faller under et visst nivå.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "shopping-errend",
+    "source": "TMTPost",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://www.tmtpost.com/8196807.html",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-09",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker satte opp en agent (Lingguang) som overvåket JD.com og Taobao fem ganger daglig for å finne en iPhone 17 Pro under en bestemt pris. Agenten fulgte med på priser, subsidier og kuponger for å beregne den faktiske sluttsummen.",
+    "howItWent": "Agenten fanget opp et prisfall på under to timer, og varslet brukeren om at prisen hadde falt til et nivå som var godt under målsetningen. Den klarte også å skille mellom ulike typer vareutgaver (f.eks. ny vs. brukt/ressurs-maskin).",
+    "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en 'ressurs-maskin' (refurbished/second-hand) eller helt ny."
+  },
+  {
+    "id": "los-it-support-saker-i-nettleseren",
+    "title": "La en agent løse IT-support-saker direkte i nettleseren",
+    "description": "En systemadministrator brukte en agent til å undersøke og fikse en e-post-relatert feilmelding, alt ved å interagere med bedriftens systemer gjennom en nettleser.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/OpenAI/comments/1ybz5f2/my_dot_just_worked_its_first_it_ticket_start_to",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-09",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Administratoren ga agenten et saksnummer for en e-postfeil. Agenten logget inn i e-postportalen via nettleseren, undersøkte årsaken til at e-poster ikke kom gjennom, fant feilen og rettet den umiddelbart.",
+    "howItWent": "Agenten fungerte sømløst og skrev etterpå detaljerte logger i saksbehandlingssystemet om hva som ble gjort. Dette ble gjort med strengt begrensede 'read-only'-tilganger for å ivareta sikkerheten.",
+    "worthKnowing": "Bruk av agenter med begrensede tilganger (read-only) i en nettleser kan være en svært trygg måte å la AI utføre komplekse undersøkelser på uten å risikere utilsiktet skade på systemer."
+  },
+  {
     "id": "rekruttering-med-lindy-agent",
     "title": "Spar 40 000 dollar i rekrutteringsgebyrer med en AI-agent",
     "description": "En programvarebedrift med 22 ansatte erstattet dyre rekrutteringsbyråer med et verktøy som finner, screener og booker intervjuer automatisk.",
@@ -84,7 +145,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En liten SaaS-bedrift med fem ansatte opplevde at grunnleggeren måtte svare på support-henvendelser midt på natten. I stedet for å ansette en dedikert supportmedarbeider til 3 000 dollar i måneden, implementerte de en KI-agent på nettsiden. Agenten bruker bedriftens kunnskapsbase og dokumentasjon, sjekker status-sider og eskalerer saker til et menneske når den er usikker.",
     "howItWent": "Etter én måned løste agenten over 70 % av samtalene fullstendig. Kundetilfredsheten økte faktisk på grunn av raskere responstid, og bedriften unngikk dermed den planlagte nyansettelsen.",
     "worthKnowing": "Agenten fungerer som en aktiv lagspiller ved å hente data fra bedriftens interne systemer og dokumentasjon, fremfor å bare svare på generelle spørsmål.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "beskriv-n8n-arbeidsflyter-med-naturlig-sprak",
@@ -496,7 +557,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Utvikleren kjører omtrent 10 kopier av kodebasen sin i parallelle Claude-sesjoner. Ved å koble flere fysiske telefoner (eller emulatorer) til laptopen, bruker de ADB (Android Debug Bridge) slik at Claude kan styre brukergrensesnittet, ta skjermbilder og lese logger for å feilsøke og fikse problemer direkte på enheten.",
     "howItWent": "Dette gjør at de kan \"fly gjennom\" oppgaver. Ved å kombinere grundig planlegging og spesifisering med direkte tilgang til maskinvare og logger, kan agenten håndtere komplekse feilsøkingskjeder mye mer effektivt enn ved bare tekstbasert koding.",
     "worthKnowing": "For å maksimere nytten av AI-agenter i app-utvikling, bør man kombinere dyp planlegging med verktøy som gir agenten tilgang til sanntidsdata, som logger og fysisk maskinvare via ADB.",
-    "promptTemplate": "Jeg er i ferd med å bygge en [funksjon] i [prosjekt]. Her er spesifikasjonen: [spesifikasjon]. Vennligst planlegg implementeringen steg-for-steg. Når planen er godkjent, bruk ADB for å koble til min tilkoblede enhet, kjør appen, og utfør følgende test-scenario: [scenario]. Les loggene for å bekrefte at alt fungerer som forventet, og foreslå rettelser hvis noe feiler."
+    "promptTemplate": "Jeg er i ferd med å bygge en [funksjon] i [prosjekt]. Her er spesifikasjonen: [spesifikasjon]. Vennligst planlegg implementeringen steg-for-steg. Når planen er godkjent, bruk ADB for å koble til min tilkoblede enhet, kjør appen, og utfør følgende test-scenario: [scenario]. Les loggene for å bekrefte at alt fungerer som forventet, og foreslå rettelser hvis noe feiler.",
+    "trending": true
   },
   {
     "id": "bulk-refactor-codebase-stricter-compiler",
@@ -1195,7 +1257,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker flyttet sine egne lagrede agent-ferdigheter fra én plattform til en annen.",
     "howItWent": "Den nye plattformen tok over ansvaret for oppgavene ved å kombinere arbeid i skyen med arbeid på den lokale maskinen.",
     "worthKnowing": "Å kunne flytte ferdigheter mellom plattformer reduserer avhengigheten av én enkelt leverandør — verdt å vurdere når man bygger opp egne agent-oppsett.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "selg-brukte-ting",
@@ -1799,7 +1861,7 @@ export const useCases: UseCase[] = [
     "sourceChecked": true,
     "isNew": false,
     "dateAdded": "2026-10-29",
-    "trending": false,
+    "trending": true,
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En rekrutterer lastet opp over 200 CV-er i Claude og ba modellen om å lage en rangert liste over de mest kvalifiserte kandidatene for å effektivisere prosessen.",
