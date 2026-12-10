@@ -2094,6 +2094,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-10",
+      "addedUseCases": [
+        {
+          "id": "research-whether-to-buy-a-product",
+          "title": "Undersøk om det er lurt å kjøpe et produkt",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/GeminiAI/comments/1xaxyj7/gemini_hate",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/research-whether-to-buy-a-product"
+        },
+        {
+          "id": "manage-homelab-calendar-and-job-search-with-an-agent",
+          "title": "Styr hjemmeserver, kalender og jobbsøking med en agent",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/openclaw/comments/1v2o94l/is_openclaw_dead",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/manage-homelab-calendar-and-job-search-with-an-agent"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 3 saker. Trending rotert.",
+      "trendingSelected": [
+        "oversettelse-av-japanske-parabler-med-agent-flate",
+        "rekruttering-med-lindy-agent"
+      ],
+      "trendingReplaced": [
+        "paralell-claude-testing-med-adb",
+        "rangering-av-hundrevis-av-cv-er-med-claude"
+      ],
+      "selfApprovalChecks": {
+        "research-whether-to-buy-a-product": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "manage-homelab-calendar-and-job-search-with-an-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

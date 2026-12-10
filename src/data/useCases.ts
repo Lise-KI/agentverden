@@ -24,6 +24,48 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "research-whether-to-buy-a-product",
+    "title": "Undersøk om det er lurt å kjøpe et produkt",
+    "description": "En bruker brukte en AI-agent til å undersøke om det var lurt å kjøpe en spesifikk leppepomade. Agenten produserte en 21-siders teknisk rapport som argumenterte mot kjøpet og foreslo bedre alternativer.",
+    "agents": [
+      "gemini"
+    ],
+    "category": "shopping-errend",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/GeminiAI/comments/1xaxyj7/gemini_hate",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-10",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker spurte en AI-agent om det var lurt å kjøpe en bestemt leppepomade. Agenten utførte en omfattende analyse og kom med en 21-siders teknisk rapport som argumenterte grundig mot kjøpet, samt foreslo flere andre leppepomader som ville vært bedre valg.",
+    "howItWent": "Agenten fungerte utmerket og leverte en svært velformatert og teknisk rapport, selv om brukeren nevnte at de nådde bruksgrensene for modellen som følge av den omfattende oppgaven.",
+    "worthKnowing": "Ved å bruke spesifikke oppgaver (task function) i modeller som Gemini Flash, kan man få svært detaljerte og strukturerte svar som går langt utover en enkel chat-respons.",
+    "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst."
+  },
+  {
+    "id": "manage-homelab-calendar-and-job-search-with-an-agent",
+    "title": "Styr hjemmeserver, kalender og jobbsøking med en agent",
+    "description": "En bruker bruker OpenClaw til å automatisere hjemmeserver-administrasjon, kalender og jobbsøking. Ved å kjøre en arbeidsflyt to ganger i uken, ble en jobbmulighet funnet bare én dag etter den ble lagt ut, noe som førte til et jobbtilbud.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "juli 2026",
+    "sourceUrl": "https://www.reddit.com/r/openclaw/comments/1v2o94l/is_openclaw_dead",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-10",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker satte opp en agent som automatiserer søk etter jobber to ganger i uken. Agenten finner relevante roller, hjelper med å forberede søknaden og håndterer også brukerens kalender og hjemmeserver-oppgaver.",
+    "howItWent": "Arbeidsflyten var så effektiv at en relevant jobbmulighet ble funnet bare én dag etter at den ble lagt ut, noe som resulterte i et konkret jobbtilbud til brukeren.",
+    "worthKnowing": "Agenter som kombinerer flere verktøy (som kalender, e-post og server-tilgang) kan fungere som en helhetlig assistent som håndterer komplekse, kjedede oppgaver over tid.",
+    "promptTemplate": "Søk [jobb-portaler eller nettsider] to ganger i uken etter roller som matcher [jobbtitler, sted, senioritet, krav] og send meg de nye oppføringene fra de siste dagene med et kort sammendrag av passform. For de jeg markerer som interessante, skriv et skreddersydd søknadsbrev og en liste over samtalepunkter basert på min CV ved [filbane]. Overvåk også min kalender [kalender] og varsle om konflikter eller ledige hull."
+  },
+  {
     "id": "styr-to-bedrifter-via-telegram",
     "title": "Styr to bedrifter via Telegram med en KI-agent",
     "description": "En gründer har klart å håndtere åtte ulike arbeidsflyter for to forskjellige bedrifter direkte fra en Telegram-chat, til en kostnad på kun 25 dollar i måneden.",
@@ -103,7 +145,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En SaaS-bedrift med 22 ansatte hadde brukt rundt 40 000 dollar på rekrutteringsbyråer året før. For å spare penger og tid, begynte de å bruke et KI-verktøy som håndterer sourcing av kandidater, screening og booking av intervjuer. Verktøyet bygde en kandidat-pipeline på kun én uke og ledet til et vellykket tilbud.",
     "howItWent": "Verktøyet fungerte godt for de første rollene; det fant sterke kandidater og automatiserte tidsbruken. Ledelsen er imidlertid usikker på om det fungerer like bra for senior- eller nisjeroller der menneskelig vurdering er mer kritisk.",
     "worthKnowing": "Selv om KI kan effektivisere sourcing og booking, anbefaler brukere å beholde menneskelig kontroll ved ansettelse av senior-personell for å sikre kulturell match og dypere faglig forståelse.",
-    "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger."
+    "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger.",
+    "trending": true
   },
   {
     "id": "automatiser-ordre-med-n8n",
@@ -221,7 +264,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://molliemueller.com/blog/ai-agents-are-finally-useful-for-home-and-family-life",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-04",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -242,7 +285,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.reddit.com/r/ArtificialInteligence/comments/1onontm",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-04",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -263,7 +306,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://lobste.rs/s/qinm2c",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-04",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -453,7 +496,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker kjørte en flåte på ca. 10 agenter som lette etter middelalderske japanske buddhistiske parabler på nettet, oversatte dem, og matet dem inn i et skreddersydd grensesnitt for språklæring.",
     "howItWent": "Agentene håndterte både kildesøk, oversettelse og organisering av tekst og ordlister, noe som gjorde det mulig å utføre omfattende språkarbeid automatisk.",
-    "worthKnowing": "Ved å delegere mange små, spesialiserte oppgaver til flere agenter samtidig, kan man utføre forsknings- og oversettelsesprosjekter i en skala som er umulig manuelt."
+    "worthKnowing": "Ved å delegere mange små, spesialiserte oppgaver til flere agenter samtidig, kan man utføre forsknings- og oversettelsesprosjekter i en skala som er umulig manuelt.",
+    "trending": true
   },
   {
     "id": "finn-restaurant-til-store-grupper",
@@ -558,7 +602,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør at de kan \"fly gjennom\" oppgaver. Ved å kombinere grundig planlegging og spesifisering med direkte tilgang til maskinvare og logger, kan agenten håndtere komplekse feilsøkingskjeder mye mer effektivt enn ved bare tekstbasert koding.",
     "worthKnowing": "For å maksimere nytten av AI-agenter i app-utvikling, bør man kombinere dyp planlegging med verktøy som gir agenten tilgang til sanntidsdata, som logger og fysisk maskinvare via ADB.",
     "promptTemplate": "Jeg er i ferd med å bygge en [funksjon] i [prosjekt]. Her er spesifikasjonen: [spesifikasjon]. Vennligst planlegg implementeringen steg-for-steg. Når planen er godkjent, bruk ADB for å koble til min tilkoblede enhet, kjør appen, og utfør følgende test-scenario: [scenario]. Les loggene for å bekrefte at alt fungerer som forventet, og foreslå rettelser hvis noe feiler.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "bulk-refactor-codebase-stricter-compiler",
@@ -1861,7 +1905,7 @@ export const useCases: UseCase[] = [
     "sourceChecked": true,
     "isNew": false,
     "dateAdded": "2026-10-29",
-    "trending": true,
+    "trending": false,
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En rekrutterer lastet opp over 200 CV-er i Claude og ba modellen om å lage en rangert liste over de mest kvalifiserte kandidatene for å effektivisere prosessen.",
