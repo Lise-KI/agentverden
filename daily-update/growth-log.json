@@ -251,6 +251,15 @@
       "seoTaskToday": "SITEMAP-KONSISTENS",
       "seoTaskResult": "Mange reviewed sider mangler i sitemap. Flere noindex-sider funnet i sample (inkl. de som er i sitemap).",
       "notes": "Alvorlig avvik: reviewed sider er ikke i sitemap. Mange noindex sider ble ogs\u00e5 funnet."
+    },
+    {
+      "date": "2026-12-11",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "SITEMAP-KONSISTENS",
+      "seoTaskResult": "51 reviewed sider mangler i sitemap.xml. Ingen nye noindex-sider funnet i sitemap.",
+      "notes": "Fortsetter \u00e5 rapportere om sitemap-avvik."
     }
   ]
 }
