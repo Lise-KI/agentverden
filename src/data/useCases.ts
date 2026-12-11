@@ -24,6 +24,48 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "finn-gyldige-kuponger-automatisk",
+    "title": "Finn gyldige lokale kuponger automatisk med en agent",
+    "description": "Bruk ChatGPTs Agent Mode til å lete gjennom kupongnettsteder, filtrere ut utgåtte tilbud og lage en ren liste med aktive rabatter.",
+    "agents": [
+      "chatgpt-agent"
+    ],
+    "category": "shopping-errend",
+    "source": "Blogg",
+    "sourceDate": "november 2025",
+    "sourceUrl": "https://www.stephenwthomas.com/artificial-intelligence/chatgpt-agent-mode-find-valid-coupons/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-11",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En blogger ga ChatGPT Agent Mode i oppdrag å gå gjennom et spesifikt kupongnettsted for Great Clips. Agenten skulle finne alle kuponger som var gyldige i Austin, Texas, og ignorere alt som var utgått eller markerte som \"tilbudet er over\".",
+    "howItWent": "Agenten navigerte gjennom nettstedet, åpnet hver enkelt kupongside, sjekket utløpsdatoen og filtrerte bort duplikater. Resultatet var en ferdig, verifisert liste med rundt 50 aktive kuponger, en prosess som normalt ville tatt over en time å gjøre manuelt.",
+    "worthKnowing": "Agent Mode fungerer som en digital assistent med \"hender og øyne\" på nettet. Den kan ikke bare snakke, men også utføre komplekse logiske filtreringer på sanntidsdata fra nettsider.",
+    "promptTemplate": "I desperately need a haircut! I love Great Clips, but I'm looking for any coupon, valid in Austin, TX. On the Great Clips coupon page, a valid coupon must include the city of Austin and not include text saying \"We're sorry! This offer has ended.\" Review this site: https://greatclipcoupons.com/ Review each coupon code link. They are in the format of https://offers.greatclips.com/WFgxT1N List each coupon code link you follow and the city it is valid in, along with the expiration date. It will be listed as 'Expires DATE' on the coupon page. Highlight any coupons valid in Austin."
+  },
+  {
+    "id": "bygg-fysikk-motor-med-coding-agenter",
+    "title": "Bygg en kompleks fysikk-motor med hjelp fra coding-agenter",
+    "description": "En ingeniør brukte AI-agenter til å utvikle en omfattende fysikk-motor på over 300 000 linjer med kode.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "programvare-devops",
+    "source": "Hacker News",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50754860",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-11",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En maskiningeniør med 23 års erfaring i maskinvare brukte coding-agenter for å bygge en fysikk-motor fra bunnen av. Han brukte en pipeline med 89 steg der agentene formulerte symbolske ligninger som en deterministisk solver deretter regnet ut.",
+    "howItWent": "Prosjektet vokste til over 300 000 linjer med kode gjennom mer enn 1000 økter. Da nyere AI-modeller ble tilgjengelige, kunne han forenkle hele prosessen fra 89 steg til bare 15 steg, og slette 100 000 linjer med unødvendig kode samtidig som motoren ble sterkere.",
+    "worthKnowing": "Selv om agenter kan generere enorme mengder kode, er \"arkitektonisk drift\" (at agentene mister oversikten over den overordnede designen over tid) en stor utfordring. Det er viktig å bruke kraftige modeller til å refaktorere og rydde opp i arbeidet som tidligere agenter har utført.",
+    "trending": true
+  },
+  {
     "id": "research-whether-to-buy-a-product",
     "title": "Undersøk om det er lurt å kjøpe et produkt",
     "description": "En bruker brukte en AI-agent til å undersøke om det var lurt å kjøpe en spesifikk leppepomade. Agenten produserte en 21-siders teknisk rapport som argumenterte mot kjøpet og foreslo bedre alternativer.",
@@ -42,7 +84,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker spurte en AI-agent om det var lurt å kjøpe en bestemt leppepomade. Agenten utførte en omfattende analyse og kom med en 21-siders teknisk rapport som argumenterte grundig mot kjøpet, samt foreslo flere andre leppepomader som ville vært bedre valg.",
     "howItWent": "Agenten fungerte utmerket og leverte en svært velformatert og teknisk rapport, selv om brukeren nevnte at de nådde bruksgrensene for modellen som følge av den omfattende oppgaven.",
     "worthKnowing": "Ved å bruke spesifikke oppgaver (task function) i modeller som Gemini Flash, kan man få svært detaljerte og strukturerte svar som går langt utover en enkel chat-respons.",
-    "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst."
+    "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst.",
+    "trending": true
   },
   {
     "id": "manage-homelab-calendar-and-job-search-with-an-agent",
@@ -146,7 +189,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Verktøyet fungerte godt for de første rollene; det fant sterke kandidater og automatiserte tidsbruken. Ledelsen er imidlertid usikker på om det fungerer like bra for senior- eller nisjeroller der menneskelig vurdering er mer kritisk.",
     "worthKnowing": "Selv om KI kan effektivisere sourcing og booking, anbefaler brukere å beholde menneskelig kontroll ved ansettelse av senior-personell for å sikre kulturell match og dypere faglig forståelse.",
     "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "automatiser-ordre-med-n8n",
@@ -222,7 +265,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "august 2026",
     "sourceUrl": "https://misterjohn.substack.com/p/when-an-ai-agent-sent-47-emails-in",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-05",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -243,7 +286,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "oktober 2026",
     "sourceUrl": "https://thehumanarc.substack.com/p/please-rate-my-ai-agent-service",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-05",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -497,7 +540,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker kjørte en flåte på ca. 10 agenter som lette etter middelalderske japanske buddhistiske parabler på nettet, oversatte dem, og matet dem inn i et skreddersydd grensesnitt for språklæring.",
     "howItWent": "Agentene håndterte både kildesøk, oversettelse og organisering av tekst og ordlister, noe som gjorde det mulig å utføre omfattende språkarbeid automatisk.",
     "worthKnowing": "Ved å delegere mange små, spesialiserte oppgaver til flere agenter samtidig, kan man utføre forsknings- og oversettelsesprosjekter i en skala som er umulig manuelt.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "finn-restaurant-til-store-grupper",

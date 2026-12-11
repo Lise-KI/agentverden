@@ -2139,6 +2139,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-11",
+      "addedUseCases": [
+        {
+          "id": "finn-gyldige-kuponger-automatisk",
+          "title": "Finn gyldige lokale kuponger automatisk med en agent",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://www.stephenwthomas.com/artificial-intelligence/chatgpt-agent-mode-find-valid-coupons/",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/collect-valid-local-coupons-from-a-coupon-site"
+        },
+        {
+          "id": "bygg-fysikk-motor-med-coding-agenter",
+          "title": "Bygg en kompleks fysikk-motor med hjelp fra coding-agenter",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50754860",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/build-an-engineering-physics-engine-with-coding-agents"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "research-whether-to-buy-a-product",
+        "bygg-fysikk-motor-med-coding-agenter"
+      ],
+      "trendingReplaced": [
+        "rekruttering-med-lindy-agent",
+        "oversettelse-av-japanske-parabler-med-agent-flate"
+      ],
+      "selfApprovalChecks": {
+        "finn-gyldige-kuponger-automatisk": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "bygg-fysikk-motor-med-coding-agenter": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
