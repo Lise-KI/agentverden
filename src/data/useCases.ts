@@ -24,6 +24,48 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "bygg-klient-apper-og-saas-verktoy-med-en-agent",
+    "title": "Bygg klient-apper og SaaS-verktøy med en AI-agent",
+    "description": "Replit Agent kan bygge fullstendige, funksjonelle webapplikasjoner fra enkle tekstbeskrivelser, inkludert autentisering, database og distribusjon.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "programvare-devops",
+    "source": "AIToolBriefing",
+    "sourceDate": "januar 2026",
+    "sourceUrl": "https://aitoolbriefing.com/blog/replit-agent-review-2026/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-12",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En tester brukte Replit Agent til å bygge 24 forskjellige applikasjoner over en periode på tre måneder. Agenten planla arkitekturen, skrev koden fil for fil, testet underveis, rettet egne feil og distribuerte de ferdige appene til produksjon.",
+    "howItWent": "Resultatene var svært imponerende for MVP-utvikling (Minimum Viable Product). Agenten klarte å håndtere alt fra brukerautentisering og database-skjemaer til integrasjoner med tredjeparter som Stripe og SendGrid. Den største utfordringen var komplekse brukergrensesnitt (UI) og mer avanserte arkitektoniske beslutninger i større prosjekter, der agenten kunne miste oversikten eller lage inkonsekvent kode.",
+    "worthKnowing": "Replit Agent skiller seg fra andre verktøy ved å bygge applikasjoner inkrementelt og forklare sine valg, noe som gjør det til et kraftig verktøy for både nybegynnere og utviklere. Den er ideell for rask prototyping, men krever menneskelig kontroll for design-detaljer og optimalisering av ytelse i større applikasjoner.",
+    "promptTemplate": "Jeg trenger en liten webapp som [beskriv behov, f.eks. samler inn tilbakemeldinger fra kunder under et møte]. Bygg en fungerende første versjon med [nøkkel-funksjoner, f.eks. et enkelt skjema, en liste over svar og en delbar lenke], og distribuer den slik at jeg kan åpne den i en nettleser. Du er ferdig når jeg kan bruke den live-lenken fra ende til annen og du har listet opp alt du er usikker på at fungerer korrekt."
+  },
+  {
+    "id": "eliminer-repetitive-ticket-endringer-med-copilot",
+    "title": "Fjern repetitive oppgaver med GitHub Copilot",
+    "description": "En utvikler brukte GitHub Copilot til å utføre mange små, repetitive kodeendringer på rekordtid, noe som sparer timer med manuelt arbeid.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "november 2025",
+    "sourceUrl": "https://www.reddit.com/r/Reformed/comments/1p2rygb/free_for_all_friday_post_on_any_topic_in_this",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-12",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En utvikler satt med to arbeidsoppgaver (tickets) som besto av mange små, repetitive endringer spredt utover hele kodebasen. I stedet for å gjøre dette manuelt, ga vedkommende oppgavene til en AI-assistent.",
+    "howItWent": "Det som normalt ville tatt minst en hel dag å gjøre manuelt, ble fullført på omtrent 20 minutter. Vedkommende advarte imidlertid om at AI-generert kode uten streng kontroll kan føre til et \"opprydningsmareritt\" senere, og anbefalte å alltid dobbeltsjekke resultatet.",
+    "worthKnowing": "GitHub Copilot er spesielt effektivt for \"boilerplate\"-oppgaver og små, ensartede endringer på tvers av mange filer. Det kan gi en enorm produktivitetsøkning, så lenge man beholder menneskelig oversikt for å unngå teknisk gjeld.",
+    "promptTemplate": "Jeg har en oppgave med mange små, repetitive endringer: [lim inn beskrivelse av oppgave]. Finn alle stedene i dette repositoriet som trenger endringen, utfør den konsekvent, og vis meg endringene (diffs) fil for fil. Følg den eksisterende kodestilen og ikke endre noe utenfor oppgavens omfang."
+  },
+  {
     "id": "finn-gyldige-kuponger-automatisk",
     "title": "Finn gyldige lokale kuponger automatisk med en agent",
     "description": "Bruk ChatGPTs Agent Mode til å lete gjennom kupongnettsteder, filtrere ut utgåtte tilbud og lage en ren liste med aktive rabatter.",
@@ -63,7 +105,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En maskiningeniør med 23 års erfaring i maskinvare brukte coding-agenter for å bygge en fysikk-motor fra bunnen av. Han brukte en pipeline med 89 steg der agentene formulerte symbolske ligninger som en deterministisk solver deretter regnet ut.",
     "howItWent": "Prosjektet vokste til over 300 000 linjer med kode gjennom mer enn 1000 økter. Da nyere AI-modeller ble tilgjengelige, kunne han forenkle hele prosessen fra 89 steg til bare 15 steg, og slette 100 000 linjer med unødvendig kode samtidig som motoren ble sterkere.",
     "worthKnowing": "Selv om agenter kan generere enorme mengder kode, er \"arkitektonisk drift\" (at agentene mister oversikten over den overordnede designen over tid) en stor utfordring. Det er viktig å bruke kraftige modeller til å refaktorere og rydde opp i arbeidet som tidligere agenter har utført.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "research-whether-to-buy-a-product",
@@ -85,7 +127,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Agenten fungerte utmerket og leverte en svært velformatert og teknisk rapport, selv om brukeren nevnte at de nådde bruksgrensene for modellen som følge av den omfattende oppgaven.",
     "worthKnowing": "Ved å bruke spesifikke oppgaver (task function) i modeller som Gemini Flash, kan man få svært detaljerte og strukturerte svar som går langt utover en enkel chat-respons.",
     "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "manage-homelab-calendar-and-job-search-with-an-agent",
@@ -377,7 +419,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker ringte Grok Bot og ga den oppgaver muntlig, én etter én, i en samtale som varte i en halvtime.",
     "howItWent": "Ifølge brukeren svarte boten på omtrent 20 e-poster, planla ukas kalender, skrev et tilbud, bestilte lunsj, booket og betalte et hotell og ordnet taxi til flyplassen. Det er brukerens egen beskrivelse på X, gjengitt av Paralect, og ikke en test.",
     "worthKnowing": "Her betalte boten hotellet selv. Gir du en agent tilgang til e-post og betaling, bør du kreve at den spør deg før den sender eller betaler noe.",
-    "trending": false
+    "trending": true
   },
   {
     "id": "overvak-github-pull-requests-med-self-healing",
@@ -900,7 +942,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Hermes identifiserte de nødvendige ferdighetene (skills), opprettet en planlagt jobb (cron job) og utførte sikkerhetskopieringen hver natt uten ytterligere inngripen.",
     "worthKnowing": "Dette er en enkel måte å sikre at alt arbeid (minne, ferdigheter og konfigurasjon) blir tatt vare på, selv om man skulle miste tilgangen til den opprinnelige serveren.",
     "promptTemplate": "Hver natt klokken '00':00 sentral tid, push endringer til dette GitHub-'repositoriet': [repo URL].",
-    "trending": false
+    "trending": true
   },
   {
     "id": "claude-code-chrome-extension-ceo",

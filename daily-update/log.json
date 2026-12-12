@@ -2184,6 +2184,71 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-12",
+      "addedUseCases": [
+        {
+          "id": "bygg-klient-apper-og-saas-verktoy-med-en-agent",
+          "title": "Bygg klient-apper og SaaS-verktøy med en AI-agent",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://aitoolbriefing.com/blog/replit-agent-review-2026/",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/build-client-apps-and-saas-tools-with-an-agent"
+        },
+        {
+          "id": "eliminer-repetitive-ticket-endringer-med-copilot",
+          "title": "Fjern repetitive oppgaver med GitHub Copilot",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/Reformed/comments/1p2rygb/free_for_all_friday_post_on_any_topic_in_this",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/knock-out-repetitive-ticket-edits-with-copilot"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "finn-gyldige-kuponger-automatisk",
+          "title": "Finn gyldige lokale kuponger automatisk med en agent",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        },
+        {
+          "id": "bygg-fysikk-motor-med-coding-agenter",
+          "title": "Bygg en kompleks fysikk-motor med hjelp fra coding-agenter",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før",
+            "ukjent kategori 'programware-devops'"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "sett-opp-nattlig-github-sikkerhetskopiering",
+        "stemme-styrt-email-og-reiseplanlegging"
+      ],
+      "trendingReplaced": [
+        "bygg-fysikk-motor-med-coding-agenter",
+        "research-whether-to-buy-a-product"
+      ],
+      "selfApprovalChecks": {
+        "bygg-klient-apper-og-saas-verktoy-med-en-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "eliminer-repetitive-ticket-endringer-med-copilot": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
