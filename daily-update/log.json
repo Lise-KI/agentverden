@@ -2249,6 +2249,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-13",
+      "addedUseCases": [
+        {
+          "id": "finn-forskningspapir-fra-1952-med-hjelp-fra-ai",
+          "title": "Finn et forskningspapir fra 1952 med hjelp fra AI",
+          "category": "forskning-kunnskap",
+          "sourcePrimaryUrl": "https://bsky.app/profile/kencaldeira.com/post/3n35ev6qkac2q",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "generer-ukerapporter-for-obsidian-vault-fra-klipp-og-git-diff",
+          "title": "Generer ukerapporter for Obsidian-vault fra klipp og git-diff",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "test-ai-shopping-agenter-dark-patterns",
+        "forhandle-bilpriser-via-epost"
+      ],
+      "trendingReplaced": [
+        "stemme-styrt-email-og-reiseplanlegging",
+        "sett-opp-nattlig-github-sikkerhetskopiering"
+      ],
+      "selfApprovalChecks": {
+        "finn-forskningspapir-fra-1952-med-hjelp-fra-ai": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "generer-ukerapporter-for-obsidian-vault-fra-klipp-og-git-diff": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

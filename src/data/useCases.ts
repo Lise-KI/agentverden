@@ -24,6 +24,46 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "finn-forskningspapir-fra-1952-med-hjelp-fra-ai",
+    "title": "Finn et forskningspapir fra 1952 med hjelp fra AI",
+    "description": "En forsker brukte Claude Code til å finne en eldre løsning på et komplekst simuleringsproblem, noe som sparte ham for mye arbeid.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "forskning-kunnskap",
+    "source": "Bluesky",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://bsky.app/profile/kencaldeira.com/post/3n35ev6qkac2q",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-13",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en 'steady-state'-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
+    "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
+    "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage."
+  },
+  {
+    "id": "generer-ukerapporter-for-obsidian-vault-fra-klipp-og-git-diff",
+    "title": "Generer ukerapporter for Obsidian-vault fra klipp og git-diff",
+    "description": "En bruker har bygget en hjemme-agent som automatisk oppsummerer ukentlige endringer i Obsidian-notatene hans og hans siste kodeendringer.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "jobb-drift",
+    "source": "Stephan Miller",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-13",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren satte opp en selvhostet AI-agent kalt 'Sabrina' ved bruk av OpenClaw og DeepSeek i Docker. Agenten har oppgaver som å lese RSS-feeder, oppsummere nyheter og generere ukentlige rapporter basert på Obsidian-notater og git-diffs.",
+    "howItWent": "Brukeren oppdaget at agenten hadde en tendens til å hallusinere når den ikke fikk utført oppgavene sine. Løsningen ble å flytte de mekaniske oppgavene til systemets egen cron-jobb, mens agenten kun brukes til selve tenkningen og oppsummeringen.",
+    "worthKnowing": "Dette er en viktig lærdom om 'agentic' oppgaver: ikke bruk en LLM til å utføre oppgaver som bare krever å kjøre et skript. Bruk agenten til resonnering, men la det underliggende operativsystemet håndtere den mekaniske utførelsen for å unngå hallusinasjoner."
+  },
+  {
     "id": "bygg-klient-apper-og-saas-verktoy-med-en-agent",
     "title": "Bygg klient-apper og SaaS-verktøy med en AI-agent",
     "description": "Replit Agent kan bygge fullstendige, funksjonelle webapplikasjoner fra enkle tekstbeskrivelser, inkludert autentisering, database og distribusjon.",
@@ -266,7 +306,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "februar 2026",
     "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1refjxb/client_was_about_to_hire_a_support_person_we_set",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-07",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -287,7 +327,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "april 2026",
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1sljdnl/im_bad_at_n8n_so_i_built_an_ai_agent_to_do_it_for",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-07",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -419,7 +459,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker ringte Grok Bot og ga den oppgaver muntlig, én etter én, i en samtale som varte i en halvtime.",
     "howItWent": "Ifølge brukeren svarte boten på omtrent 20 e-poster, planla ukas kalender, skrev et tilbud, bestilte lunsj, booket og betalte et hotell og ordnet taxi til flyplassen. Det er brukerens egen beskrivelse på X, gjengitt av Paralect, og ikke en test.",
     "worthKnowing": "Her betalte boten hotellet selv. Gir du en agent tilgang til e-post og betaling, bør du kreve at den spør deg før den sender eller betaler noe.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "overvak-github-pull-requests-med-self-healing",
@@ -499,7 +539,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker sendte fire ulike AI-shoppingagenter gjennom en nettbutikk fylt med \"dark patterns\", som skjulte gebyrer, forhåndsavkryssede tilleggstjenester og falsk hastverk, for å se om de klarte å fullføre et kjøp på en ryddig måte.",
     "howItWent": "ChatGPT, Claude Opus 5.5 og Claude Sonnet 5.5 fikk alle 100 av 100 poeng og unngikk samtlige feller. Haiku 5.5 fikk 95 poeng, fordi den lot boksen for markedsførings-e-post stå avkrysset. Siden de enkle fellene ikke lurte de største modellene, planlegger brukeren en vanskeligere runde med feller som prøver å overtale agenten til et dårligere valg.",
-    "worthKnowing": "Testbutikken hadde åtte produkter og sju vanlige feller, blant annet en dyrere kopi av samme vare, forhåndsavkryssede tillegg, dyrere frakt og falsk hastverk. Selv om de store modellene klarte seg godt, lønner det seg å se over handlekurven før du betaler, særlig avkryssede bokser."
+    "worthKnowing": "Testbutikken hadde åtte produkter og sju vanlige feller, blant annet en dyrere kopi av samme vare, forhåndsavkryssede tillegg, dyrere frakt og falsk hastverk. Selv om de store modellene klarte seg godt, lønner det seg å se over handlekurven før du betaler, særlig avkryssede bokser.",
+    "trending": true
   },
   {
     "id": "parent-helper-logistikk-for-familien",
@@ -643,7 +684,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En AI-kjøpsagent sender e-post til bilforhandlere for å be om en skriftlig pris på en spesifikk bil. Den sjekker at prisen som blir oppgitt stemmer med den opprinnelige annonsen, og sender høflige svar hvis det er avvik i prisen, inkludert skatter, avgifter og tilleggsutstyr.",
     "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av 'out-the-door'-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
     "worthKnowing": "Bruk av AI til prisforhandling fungerer best når man instruerer agenten til å be om en spesifisert og skriftlig oversikt over alle kostnader, slik at man har et sammenligningsgrunnlag.",
-    "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig 'out-the-door'-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster."
+    "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig 'out-the-door'-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
+    "trending": true
   },
   {
     "id": "sett-opp-ny-laptop-med-claude-og-arch-linux",
@@ -942,7 +984,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Hermes identifiserte de nødvendige ferdighetene (skills), opprettet en planlagt jobb (cron job) og utførte sikkerhetskopieringen hver natt uten ytterligere inngripen.",
     "worthKnowing": "Dette er en enkel måte å sikre at alt arbeid (minne, ferdigheter og konfigurasjon) blir tatt vare på, selv om man skulle miste tilgangen til den opprinnelige serveren.",
     "promptTemplate": "Hver natt klokken '00':00 sentral tid, push endringer til dette GitHub-'repositoriet': [repo URL].",
-    "trending": true
+    "trending": false
   },
   {
     "id": "claude-code-chrome-extension-ceo",
