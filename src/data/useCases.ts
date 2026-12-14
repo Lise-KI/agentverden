@@ -24,6 +24,27 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "rebook-flights-from-a-war-zone-with-a-browser-agent",
+    "title": "Rebook fly fra en krigssone med en nettleser-agent",
+    "description": "En bruker som satt fast i en krigssone brukte en koding-agent til å prøve å ombooke flyreiser via en nettleser-chat.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "reise-bestilling",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-14",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En person i en krigssone brukte en agent som kan styre en nettleser til å prøve å ombooke en flyreise. Agenten åpnet flyselskapets chat-side, sendte inn personopplysninger og bookingdetaljer, og overvåket chat-vinduet for svar fra et menneske.",
+    "howItWent": "Agenten klarte å starte chat-prosessen og overvåke den, men møtte utfordringer med å fullføre hele oppgaven fordi sesjonen ble avbrutt av tidsbegrensninger (rate limits) i API-et. Til slutt måtte brukeren bruke et enkelt skript som varslet med en lyd når et menneske svarte, slik at de kunne fullføre selve ombookingen manuelt.",
+    "worthKnowing": "Dette viser at agenter er ekstremt nyttige for å håndtere tunge, ventetunge oppgaver i nettleseren, men at man bør være obs på sesjonsbegrensninger. Ved å kombinere en agent med et enkelt varslingsskript, kan man overvinne utfordringen med at agenten mister forbindelsen under lange ventetider.",
+    "promptTemplate": "Åpne [flyselskapets navn] sine nettsider og logg inn med kontoen min for booking [bekreftelseskode]. Flyreisen min på [dato] er avbrutt, så finn ombooking eller kontakt-alternativet og forbered en forespørsel om å flytte meg til neste tilgjengelige fly til [destinasjon], helst før [dato/tid]. Stopp og vis meg nøyaktig hva du skriver eller hvilket valg du tar før du sender noe, og si ifra hvis du må vente i en kø eller venter på et menneske."
+  },
+  {
     "id": "finn-forskningspapir-fra-1952-med-hjelp-fra-ai",
     "title": "Finn et forskningspapir fra 1952 med hjelp fra AI",
     "description": "En forsker brukte Claude Code til å finne en eldre løsning på et komplekst simuleringsproblem, noe som sparte ham for mye arbeid.",
@@ -263,7 +284,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2025",
     "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1s8s08x/spent_40k_on_agency_recruiters_last_year_this",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-08",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -285,7 +306,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2025",
     "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-08",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -540,7 +561,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker sendte fire ulike AI-shoppingagenter gjennom en nettbutikk fylt med \"dark patterns\", som skjulte gebyrer, forhåndsavkryssede tilleggstjenester og falsk hastverk, for å se om de klarte å fullføre et kjøp på en ryddig måte.",
     "howItWent": "ChatGPT, Claude Opus 5.5 og Claude Sonnet 5.5 fikk alle 100 av 100 poeng og unngikk samtlige feller. Haiku 5.5 fikk 95 poeng, fordi den lot boksen for markedsførings-e-post stå avkrysset. Siden de enkle fellene ikke lurte de største modellene, planlegger brukeren en vanskeligere runde med feller som prøver å overtale agenten til et dårligere valg.",
     "worthKnowing": "Testbutikken hadde åtte produkter og sju vanlige feller, blant annet en dyrere kopi av samme vare, forhåndsavkryssede tillegg, dyrere frakt og falsk hastverk. Selv om de store modellene klarte seg godt, lønner det seg å se over handlekurven før du betaler, særlig avkryssede bokser.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "parent-helper-logistikk-for-familien",
@@ -685,7 +706,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av 'out-the-door'-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
     "worthKnowing": "Bruk av AI til prisforhandling fungerer best når man instruerer agenten til å be om en spesifisert og skriftlig oversikt over alle kostnader, slik at man har et sammenligningsgrunnlag.",
     "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig 'out-the-door'-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "sett-opp-ny-laptop-med-claude-og-arch-linux",
@@ -1133,7 +1154,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker kjørte og la merke til at motorlampen i bilen tente. I stedet for å kjøre rett til et verksted, ba vedkommende sin OpenClaw-agent («claw») om å ta seg av problemet. Agenten bestilte en OBD2-skanner (et lite apparat som kobles til bilens diagnoseport og leser ut feilkoder) fra Amazon.",
     "howItWent": "Da skanneren kom, leste agenten av resultatene og fant at det var en sensorfeil — ikke noe alvorlig. Lampen ble undefinedstilt, og brukeren beskrev det selv som et problem løst uten verkstedbesøk, som sparte både tid og penger.",
     "worthKnowing": "En OBD2-skanner kan bare lese av koden, ikke fysisk fikse en feil — hvis sensoren faktisk er defekt og ikke bare løst kontakt, kommer lampen gjerne tilbake. Dette er likevel en god første sjekk før man bruker tid og penger på et verkstedbesøk for noe som kan være en enkel undefinedstilling.",
-    "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å undefinedstille selv."
+    "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å undefinedstille selv.",
+    "trending": true
   },
   {
     "id": "padel-booking-agent",
@@ -1591,7 +1613,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "",
     "whatTheyDid": "",
     "howItWent": "",
-    "worthKnowing": ""
+    "worthKnowing": "",
+    "trending": true
   },
   {
     "id": "chatgpt-hverdagsbruk",

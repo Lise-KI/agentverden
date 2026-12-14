@@ -2294,6 +2294,47 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-14",
+      "addedUseCases": [
+        {
+          "id": "rebook-flights-from-a-war-zone-with-a-browser-agent",
+          "title": "Rebook fly fra en krigssone med en nettleser-agent",
+          "category": "reise-bestilling",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "kjør-innhold-på-13-plattformer-med-11-agenter",
+          "title": "Automatiser innholdsproduksjon på 13 plattformer med 11 agenter",
+          "why": [
+            "id må være kebab-case"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "chatgpt-restaurantbord",
+        "sjekk-motorlampe-obd2"
+      ],
+      "trendingReplaced": [
+        "test-ai-shopping-agenter-dark-patterns",
+        "forhandle-bilpriser-via-epost"
+      ],
+      "selfApprovalChecks": {
+        "rebook-flights-from-a-war-zone-with-a-browser-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
