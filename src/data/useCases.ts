@@ -24,6 +24,69 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "mass-apply-to-jobs-with-customized-cover-letters",
+    "title": "Mass-apply til jobber med skreddersydde søknader",
+    "description": "En jobbsøker brukte en AI-assistent til å sende over 800 søknader ved å tilpasse søknadsbrev til spesifikke stillingskrav. Dette resulterte i 6 intervjuer og ga betydelig mer fremgang i et tøft arbeidsmarked.",
+    "agents": [
+      "grok-bot"
+    ],
+    "category": "jobb-drift",
+    "source": "Hacker News",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50587443",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-17",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren hadde skrevet hundrevis av manuelle søknader uten hell. De brukte Grok Bot til å analysere stillingsannonser og sammenligne dem med CV-en. Hvis de oppfylte minst 50 % av kravene, tilpasset boten søknadsbrevet; ellers skrev den et generelt utkast. På denne måten ble over 800 søknader sendt ut.",
+    "howItWent": "Strategien ga 6 intervjuer, noe brukeren beskriver som den eneste metoden som ga resultater. De advarte om at AI-genererte brev også kan bli filtrert av AI-systemer, men at det er nødvendig for å holde tritt med konkurransen.",
+    "worthKnowing": "I et mettet arbeidsmarked kan bruk av AI for å personliggjøre kontakt i stor skala fungere som en nødvendig 'ytelsesfremmende' faktor for å holde tritt.",
+    "promptTemplate": "Jeg ser etter [jobbtittel]-roller i [sted eller fjernarbeid]. Finn ledige stillinger på [jobbportaler], og sammenlign kravene for hver av dem med min CV på [lenke eller limt inn tekst]. Hvis jeg oppfyller minst 50 % av kravene, tilpass søknadsbrevet mitt fra [mitt utkast] til denne rollen; hvis ikke, skriv et kort og generelt utkast til kontaktpersonen. Sett alle stillinger, treffprosent og utkast inn i et regneark, og stopp for å vise meg de fem første utkastene før jeg sender noe."
+  },
+  {
+    "id": "skriv-forth-implementasjon-for-pdp-7",
+    "title": "Skriv en Forth-implementasjon for PDP-7",
+    "description": "En pensjonert ingeniør brukte Claude til å skrive en fullstendig implementasjon av programmeringsspråket Forth for den klassiske PDP-7-datamaskinen, ferdigstilt i løpet av få timer.",
+    "agents": [
+      "claude"
+    ],
+    "category": "programvare-devops",
+    "source": "Hacker News",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50626741",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-17",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Mitch Bradley brukte Claude til å skrive en Forth-implementasjon for den historiske PDP-7-maskinen. Han startet prosessen om morgenen og var ferdig innen lunsj, komplett med et bibliotek for turtle-grafikk og en assembler for maskinens vektordisplay.",
+    "howItWent": "Resultatet ble beskrevet som en av de mest elegante Forth-implementasjonene man har sett, og den kjører svært raskt på en PDP-7-emulator. Implementasjonen inkluderte også en egen assembler.",
+    "worthKnowing": "LLM-er er nå svært kapable til å jobbe med nisje-, historiske- eller lavnivå-instruksjonssett, noe som bygger bro mellom moderne kunnskap og eldre maskinvare.",
+    "promptTemplate": "Jeg vil skrive en [språk eller verktøy, f.eks. Forth-tolker] for [vintage eller uvanlig maskin, e.g. PDP-7] i [assembler eller vertsspråk]. Start med å be om instruksjonssett-dokumentasjonen eller en emulator jeg har, og bygg den deretter i små trinn, running tests etter hvert. Avslutt med en fungerende kjerne pluss ett demo-program som [f.eks. turtle-grafikk], og en kort README som forklarer hvordan den bygges og kjøres."
+  },
+  {
+    "id": "planlegg-og-book-tur-til-newzeeland",
+    "title": "Planlegg og book en tur til New Zealands sørøy",
+    "description": "Ved hjelp av OpenClaw planla en reisende en 8-dagers reiserute på New Zealands sørøy, inkludert fly, hotell og aktiviteter, noe som resulterte i en tur som var 55 % billigere enn et tradisjonelt reisebyrå.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "reise-bestilling",
+    "source": "Reddit",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://www.reddit.com/r/openclaw/comments/1qyvy7u/applying_an_agent_armed_with_the_scary_ability_to",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-17",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Reisende brukte OpenClaw til å undersøke operatører, sammenligne priser, bygge en dagsplan og holde oversikt over bestillinger. Agenten produserte detaljerte tilgjengelighetsrapporter og prissammenligninger.",
+    "howItWent": "Selv om research-delen var utmerket og kunne måle seg med en reiseagent, møtte selve bookingprosessen problemer med CAPTCHA-er og betalingssider, noe som gjorde at brukeren måtte fullføre 12 av de 13 bestillingene selv.",
+    "worthKnowing": "AI-agenter er i dag eksepsjonelle forskere, men fungerer fremdeles mest som assistenter fremfor fullstendige utøvere når det gjelder den siste milen med transaksjoner og betalinger.",
+    "promptTemplate": "Hjelp meg planlegge en [antall]-dagers tur til [destinasjon] fra [startdato] til [sluttdato] for [antall reisende], med et budsjett på [beløp] og interesser i [interesser]. Lag en dagsplan i en fil, samt en sjekkliste over alle bestillinger jeg trenger (fly, overnatting, bil, aktiviteter) med lenker, priser og avbestillingsvilkår. Du er ferdig når sjekklisten er komplett og sortert etter hva som må bestilles først. Ikke bestill eller betal noe; stopp og vis meg detaljene før eventuelle kjøp."
+  },
+  {
     "id": "rebook-flights-from-a-war-zone-with-a-browser-agent",
     "title": "Rebook fly fra en krigssone med en nettleser-agent",
     "description": "En bruker som satt fast i en krigssone brukte en koding-agent til å prøve å ombooke flyreiser via en nettleser-chat.",
@@ -138,7 +201,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2025",
     "sourceUrl": "https://www.stephenwthomas.com/artificial-intelligence/chatgpt-agent-mode-find-valid-coupons/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-11",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -159,7 +222,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=50754860",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-11",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -180,7 +243,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.reddit.com/r/GeminiAI/comments/1xaxyj7/gemini_hate",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-10",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -202,7 +265,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "juli 2026",
     "sourceUrl": "https://www.reddit.com/r/openclaw/comments/1v2o94l/is_openclaw_dead",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-10",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -223,7 +286,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "juni 2026",
     "sourceUrl": "https://www.reddit.com/r/CreatorsAI/comments/1twsz5p/i_ran_two_businesses_on_openclaw_for_25_a_month",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-09",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -244,13 +307,14 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://www.tmtpost.com/8196807.html",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-09",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker satte opp en agent (Lingguang) som overvåket JD.com og Taobao fem ganger daglig for å finne en iPhone 17 Pro under en bestemt pris. Agenten fulgte med på priser, subsidier og kuponger for å beregne den faktiske sluttsummen.",
     "howItWent": "Agenten fanget opp et prisfall på under to timer, og varslet brukeren om at prisen hadde falt til et nivå som var godt under målsetningen. Den klarte også å skille mellom ulike typer vareutgaver (f.eks. ny vs. brukt/ressurs-maskin).",
-    "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en 'ressurs-maskin' (refurbished/second-hand) eller helt ny."
+    "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en 'ressurs-maskin' (refurbished/second-hand) eller helt ny.",
+    "trending": true
   },
   {
     "id": "los-it-support-saker-i-nettleseren",
@@ -264,7 +328,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.reddit.com/r/OpenAI/comments/1ybz5f2/my_dot_just_worked_its_first_it_ticket_start_to",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-09",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -983,7 +1047,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Utvikleren ga Claude Code full tilgang til datamaskinen for å generere en hel animert musikal.",
     "howItWent": "Resultatet ble en musikal på over 500 000 linjer med kode som forbedrer seg selv gjennom kontinuerlig rendering og koding.",
     "worthKnowing": "Selv om det er en enorm praktisk fordel, advarer utvikleren om den betydelige sikkerhetsrisikoen ved å gi en agent slik omfattende tilgang til hele systemet.",
-    "promptTemplate": "Bygg en animert kort musikal om [tema], med musikk, karakterer og animasjon generert av kode. Start med en fungerende første versjon av [én sang og én scene], og fortsett å forbedre den i runder ved å skrive bedre visualiseringer, flere sanger og renere kode. Lagre til git etter hver runde."
+    "promptTemplate": "Bygg en animert kort musikal om [tema], med musikk, karakterer og animasjon generert av kode. Start med en fungerende første versjon av [én sang og én scene], og fortsett å forbedre den i runder ved å skrive bedre visualiseringer, flere sanger og renere kode. Lagre til git etter hver runde.",
+    "trending": true
   },
   {
     "id": "sett-opp-nattlig-github-sikkerhetskopiering",
@@ -1155,7 +1220,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Da skanneren kom, leste agenten av resultatene og fant at det var en sensorfeil — ikke noe alvorlig. Lampen ble undefinedstilt, og brukeren beskrev det selv som et problem løst uten verkstedbesøk, som sparte både tid og penger.",
     "worthKnowing": "En OBD2-skanner kan bare lese av koden, ikke fysisk fikse en feil — hvis sensoren faktisk er defekt og ikke bare løst kontakt, kommer lampen gjerne tilbake. Dette er likevel en god første sjekk før man bruker tid og penger på et verkstedbesøk for noe som kan være en enkel undefinedstilling.",
     "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å undefinedstille selv.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "padel-booking-agent",
@@ -1614,7 +1679,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true
+    "trending": false
   },
   {
     "id": "chatgpt-hverdagsbruk",

@@ -2335,6 +2335,71 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-17",
+      "addedUseCases": [
+        {
+          "id": "mass-apply-to-jobs-with-customized-cover-letters",
+          "title": "Mass-apply til jobber med skreddersydde søknader",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50587443",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "skriv-forth-implementasjon-for-pdp-7",
+          "title": "Skriv en Forth-implementasjon for PDP-7",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50626741",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "planlegg-og-book-tur-til-newzeeland",
+          "title": "Planlegg og book en tur til New Zealands sørøy",
+          "category": "reise-bestilling",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/openclaw/comments/1qyvy7u/applying_an_agent_armed_with_the_scary_ability_to",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "håndter-linkedin-og-hverdagslogistikk-med-en-bot",
+          "title": "Håndter LinkedIn-meldinger og hverdagslogistikk med en bot",
+          "why": [
+            "id må være kebab-case"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 7 saker. Trending rotert.",
+      "trendingSelected": [
+        "lag-en-animert-musikal-med-claude-code",
+        "overvak-priser-pa-iphone-med-ai"
+      ],
+      "trendingReplaced": [
+        "sjekk-motorlampe-obd2",
+        "chatgpt-restaurantbord"
+      ],
+      "selfApprovalChecks": {
+        "mass-apply-to-jobs-with-customized-cover-letters": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "skriv-forth-implementasjon-for-pdp-7": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "planlegg-og-book-tur-til-newzeeland": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
