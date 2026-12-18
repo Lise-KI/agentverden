@@ -2400,6 +2400,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-18",
+      "addedUseCases": [
+        {
+          "id": "automatiser-svar-pa-prosjektstatus-med-n8n",
+          "title": "Automatiser statusoppdateringer med en n8n-agent",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/n8n/comments/1nm12ah/made_my_first_n8n_workflow",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "forhandle-bilpriser-anonymt-med-ai",
+          "title": "Forhandle bilpriser anonymt med en AI-agent",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://www.wtoc.com/2025/10/22/asked-answered-is-artificial-intelligence-changing-future-car-buying/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "muse-video-dm-sales",
+        "bygg-ios-app-uten-mac-med-cursor"
+      ],
+      "trendingReplaced": [
+        "overvak-priser-pa-iphone-med-ai",
+        "lag-en-animert-musikal-med-claude-code"
+      ],
+      "selfApprovalChecks": {
+        "automatiser-svar-pa-prosjektstatus-med-n8n": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "forhandle-bilpriser-anonymt-med-ai": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

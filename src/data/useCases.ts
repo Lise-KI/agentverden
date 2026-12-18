@@ -24,6 +24,50 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "automatiser-svar-pa-prosjektstatus-med-n8n",
+    "title": "Automatiser statusoppdateringer med en n8n-agent",
+    "description": "Bruk n8n og en AI-agent til å indeksere arbeidsdokumenter og svare på e-postspørsmål om prosjektstatus automatisk.",
+    "agents": [
+      "n8n",
+      "egen-agent"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "november 2025",
+    "sourceUrl": "https://www.reddit.com/r/n8n/comments/1nm12ah/made_my_first_n8n_workflow",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-18",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker bygde en n8n-workflow som lar faren hans laste opp arbeidsdokumenter (PDF) til en Pinecone-vektordatabase. Deretter kan faren bruke en AI-agent til å chatte med dokumentene og generere utkast til e-post-svar om prosjektstatus.",
+    "howItWent": "Dette erstattet en manuell prosess som tok nesten en hel dag. Brukeren jobber nå med å automatisere selve innhentingen av e-poster for å gjøre hele prosessen helt autonom.",
+    "worthKnowing": "Integrasjon av Pinecone med n8n er en kraftig måte å gi AI-en langtidsminne og tilgang til spesifikke dokumenter på.",
+    "promptTemplate": "Jeg har følgende dokumenter som PDF: [DOKUMENTER]. Bruk disse til å svare på spørsmålet fra e-posten: [E-POST]. Svaret skal være profesjonelt og kortfattet."
+  },
+  {
+    "id": "forhandle-bilpriser-anonymt-med-ai",
+    "title": "Forhandle bilpriser anonymt med en AI-agent",
+    "description": "Bruk en AI-agent til å kontakte bilforhandlere og forhandle frem den beste totalprisen uten å dele din identitet.",
+    "agents": [
+      "chatgpt-agent",
+      "egen-agent"
+    ],
+    "category": "shopping-errend",
+    "source": "WTOC",
+    "sourceDate": "oktober 2025",
+    "sourceUrl": "https://www.wtoc.com/2025/10/22/asked-answered-is-artificial-intelligence-changing-future-car-buying/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-18",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En AI-agent kontakter bilforhandlere på vegne av brukeren for å forhandle om den endelige \"out-the-door\"-prisen. Brukerens navn og telefonnummer holdes skjult for å unngå spam fra selgere.",
+    "howItWent": "Ifølge selskapets CEO kan agenten redusere prisen med omtrent 1500 dollar fra det første tilbudet. Tjenesten koster 49 dollar i måneden.",
+    "worthKnowing": "Dette er et eksempel på hvordan agenter kan brukes til å beskytte privatlivet mens de utfører tidkrevende og potensielt stressende forhandlinger.",
+    "promptTemplate": "Jeg ønsker å kjøpe en [MERKE/MODELL/UTSTYR] i nærheten av [BY/POSTNUMMER]. Finn [4-5] forhandlere og skriv en melding til hver som spør om den endelige prisen inkludert alle gebyrer, uten å oppgi mitt navn eller telefonnummer."
+  },
+  {
     "id": "mass-apply-to-jobs-with-customized-cover-letters",
     "title": "Mass-apply til jobber med skreddersydde søknader",
     "description": "En jobbsøker brukte en AI-assistent til å sende over 800 søknader ved å tilpasse søknadsbrev til spesifikke stillingskrav. Dette resulterte i 6 intervjuer og ga betydelig mer fremgang i et tøft arbeidsmarked.",
@@ -159,7 +203,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "januar 2026",
     "sourceUrl": "https://aitoolbriefing.com/blog/replit-agent-review-2026/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-12",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -180,7 +224,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2025",
     "sourceUrl": "https://www.reddit.com/r/Reformed/comments/1p2rygb/free_for_all_friday_post_on_any_topic_in_this",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-12",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -314,7 +358,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte opp en agent (Lingguang) som overvåket JD.com og Taobao fem ganger daglig for å finne en iPhone 17 Pro under en bestemt pris. Agenten fulgte med på priser, subsidier og kuponger for å beregne den faktiske sluttsummen.",
     "howItWent": "Agenten fanget opp et prisfall på under to timer, og varslet brukeren om at prisen hadde falt til et nivå som var godt under målsetningen. Den klarte også å skille mellom ulike typer vareutgaver (f.eks. ny vs. brukt/ressurs-maskin).",
     "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en 'ressurs-maskin' (refurbished/second-hand) eller helt ny.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "los-it-support-saker-i-nettleseren",
@@ -856,7 +900,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En fotograf som selger kurs, brukte Meta Muse til å automatisere innholdsproduksjon og kundestøtte. Verktøyet klipper lange videoer til korte Reels med teksting, svarer på spørsmål i Instagram DMs, og håndterer refusjoner.",
     "howItWent": "Automatiseringen førte til at flere Reels fikk over 1 million visninger, og samtalene i DMs genererte titusenvis av dollar i salg.",
     "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk.",
-    "trending": false
+    "trending": true
   },
   {
     "id": "daglig-konkurrent-oppsummering-i-slack-med-n8n",
@@ -985,7 +1029,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjorde det mulig å utvikle og teste iOS-apper direkte fra en mobil enhet ved å flytte de tunge prosessene til skyen.",
     "worthKnowing": "Dette er et kraftig eksempel på hvordan AI-agenter kan fjerne hardware-begrensninger for utviklere.",
     "promptTemplate": "Start en Cursor-skyagent på mitt repo [repo URL] for å bygge min iOS-app [kort beskrivelse] uten at jeg trenger en Mac på min side. Den skal bygge appen, installere den på en simulator eller enhet ved hjelp av [byggverktøy eller tjeneste], og rapportere hva den ser på skjermen. Fullfør når appen har startet og du har bekreftet at [nøkkel-skjerm eller funksjon] fungerer, og spør meg før du endrer signering, kontoer eller noe som koster penger.",
-    "trending": false
+    "trending": true
   },
   {
     "id": "auto-handle-dealership-customer-sms-support",
@@ -1048,7 +1092,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Resultatet ble en musikal på over 500 000 linjer med kode som forbedrer seg selv gjennom kontinuerlig rendering og koding.",
     "worthKnowing": "Selv om det er en enorm praktisk fordel, advarer utvikleren om den betydelige sikkerhetsrisikoen ved å gi en agent slik omfattende tilgang til hele systemet.",
     "promptTemplate": "Bygg en animert kort musikal om [tema], med musikk, karakterer og animasjon generert av kode. Start med en fungerende første versjon av [én sang og én scene], og fortsett å forbedre den i runder ved å skrive bedre visualiseringer, flere sanger og renere kode. Lagre til git etter hver runde.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "sett-opp-nattlig-github-sikkerhetskopiering",
