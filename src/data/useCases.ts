@@ -24,6 +24,46 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "velg-mellom-reise-poeng-eller-kontanter-med-ai",
+    "title": "Bruk en AI-agent til å finne ut om du skal bruke poeng eller kontanter på reisen",
+    "description": "Et nytt reiseverktøy bruker en AI-subagent til å sammenligne flypriser i kontanter med tilgjengelige poengmuligheter på tvers av 27 ulike lojalitetsprogrammer.",
+    "agents": [
+      "chatgpt-agent"
+    ],
+    "category": "reise-bestilling",
+    "source": "GitHub",
+    "sourceDate": "juli 2026",
+    "sourceUrl": "https://github.com/borski/travel-hacking-toolkit",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-19",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En 'travel-hacking'-plugin kobler en AI-subagent med fly- og lojalitetsverktøy. Når brukeren forespør en reise, søker agenten etter både kontantpriser og tilgjengelige seter med poeng i 27 ulike programmer. Den beregner den mest lønnsomme verdien i cents per poeng og anbefaler det rimeligste alternativet.",
+    "howItWent": "Verktøyet gir en svært nøyaktig sammenligning, men krever tilgang til Seats.aero Pro og et AwardWallet-abonnement for å fungere fullt ut.",
+    "worthKnowing": "For å få mest ut av dette verktøyet, bør man bruke det til å vurdere om man skal 'burne' poengene sine eller spare dem til mer verdifulle reiser."
+  },
+  {
+    "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
+    "title": "Bruk en AI-agent til å finne dype sammenhenger i en stor boksamling",
+    "description": "En bruker brukte en koding-agent til å indeksere sin personlige boksamling og finne unike tematiske tråder på tvers av hundrevis av sakprosabøker.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "forskning-kunnskap",
+    "source": "Personlig nettside",
+    "sourceDate": "juli 2026",
+    "sourceUrl": "https://trails.pieterma.es/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-19",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Pieter Maes rettet en koding-agent mot sitt personlige bibliotek med sakprosabøker. Agenten indekserte innholdet og fant tematiske sammenhenger som skapte 'stier' (trails) av relaterte sitater fra bøker som ellers ikke ville blitt koblet sammen.",
+    "howItWent": "Resultatet ble et navigerbart nettsted som presenterer disse tematiske stiene, for eksempel 'Useful Lies' eller 'Proxy Trap', og lar brukeren utforske dypere innsikt på tvers av litteraturen.",
+    "worthKnowing": "Dette viser hvordan AI kan fungere som en ekstremt avansert søkemotor for personlig kunnskap, og gjøre det mulig å se mønstre i informasjon som er for omfattende for et menneske å koble manuelt."
+  },
+  {
     "id": "automatiser-svar-pa-prosjektstatus-med-n8n",
     "title": "Automatiser statusoppdateringer med en n8n-agent",
     "description": "Bruk n8n og en AI-agent til å indeksere arbeidsdokumenter og svare på e-postspørsmål om prosjektstatus automatisk.",
@@ -163,13 +203,14 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://bsky.app/profile/kencaldeira.com/post/3n35ev6qkac2q",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-13",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en 'steady-state'-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
     "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
-    "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage."
+    "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage.",
+    "trending": true
   },
   {
     "id": "generer-ukerapporter-for-obsidian-vault-fra-klipp-og-git-diff",
@@ -183,7 +224,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-13",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -900,7 +941,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En fotograf som selger kurs, brukte Meta Muse til å automatisere innholdsproduksjon og kundestøtte. Verktøyet klipper lange videoer til korte Reels med teksting, svarer på spørsmål i Instagram DMs, og håndterer refusjoner.",
     "howItWent": "Automatiseringen førte til at flere Reels fikk over 1 million visninger, og samtalene i DMs genererte titusenvis av dollar i salg.",
     "worthKnowing": "Meta Muse kan fungere som en kraftig assistent for innholdsskapere som trenger å skalere både produksjon og interaksjon med følgere uten å øke arbeidsmengden drastisk.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "daglig-konkurrent-oppsummering-i-slack-med-n8n",
@@ -1029,7 +1070,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjorde det mulig å utvikle og teste iOS-apper direkte fra en mobil enhet ved å flytte de tunge prosessene til skyen.",
     "worthKnowing": "Dette er et kraftig eksempel på hvordan AI-agenter kan fjerne hardware-begrensninger for utviklere.",
     "promptTemplate": "Start en Cursor-skyagent på mitt repo [repo URL] for å bygge min iOS-app [kort beskrivelse] uten at jeg trenger en Mac på min side. Den skal bygge appen, installere den på en simulator eller enhet ved hjelp av [byggverktøy eller tjeneste], og rapportere hva den ser på skjermen. Fullfør når appen har startet og du har bekreftet at [nøkkel-skjerm eller funksjon] fungerer, og spør meg før du endrer signering, kontoer eller noe som koster penger.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "auto-handle-dealership-customer-sms-support",
@@ -1517,7 +1558,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte en reiseagent til å overvåke en populær restaurant for en ledig bordplass til to personer.",
     "howItWent": "Så snart en plass ble ledig, bestilte agenten bordet automatisk og sendte en tekstmelding til brukeren med bekreftelse på tidspunktet.",
     "worthKnowing": "Denne typen automatisk overvåking fungerer best for populære steder med høy etterspørsel, der manuell sjekking ville krevd stadig tilbakevending til samme side.",
-    "trending": false
+    "trending": true
   },
   {
     "id": "overvak-bord-priser",

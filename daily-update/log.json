@@ -2445,6 +2445,59 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-19",
+      "addedUseCases": [
+        {
+          "id": "velg-mellom-reise-poeng-eller-kontanter-med-ai",
+          "title": "Bruk en AI-agent til å finne ut om du skal bruke poeng eller kontanter på reisen",
+          "category": "reise-bestilling",
+          "sourcePrimaryUrl": "https://github.com/borski/travel-hacking-toolkit",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
+          "title": "Bruk en AI-agent til å finne dype sammenhenger i en stor boksamling",
+          "category": "forskning-kunnskap",
+          "sourcePrimaryUrl": "https://trails.pieterma.es/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "styr-kjøkkenhage-med-agent-og-lakehouse",
+          "title": "Styr en kjøkkenhage ved hjelp av en AI-agent og en data-lakehouse",
+          "why": [
+            "id må være kebab-case"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "finn-forskningspapir-fra-1952-med-hjelp-fra-ai",
+        "overvak-restaurantbord"
+      ],
+      "trendingReplaced": [
+        "muse-video-dm-sales",
+        "bygg-ios-app-uten-mac-med-cursor"
+      ],
+      "selfApprovalChecks": {
+        "velg-mellom-reise-poeng-eller-kontanter-med-ai": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
