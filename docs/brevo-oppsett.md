@@ -15,7 +15,7 @@ Den som ber om e-boken, melder seg samtidig på nyhetsbrevet. E-boken er en velk
 2. Kontakten legges i listen **Nyhetsbrev** (gjerne også en egen liste/attributt «Kilde: e-bok» for statistikk).
 3. Knappetekst: «Meld meg på og send e-boken».
 4. Tekst over knappen (skal stå i Brevo-skjemaet også, ikke bare på siden rundt): «Du melder deg på nyhetsbrevet fra Agentverden og får e-boken som takk. Du kan melde deg av når som helst.»
-5. Enkel bekreftelse (single opt-in), eierens valg okt. 2026. Påkrevd avkrysningsboks som IKKE er forhåndsavkrysset: «Ja, jeg vil ha e-boken og nyhetsbrevet fra Agentverden. Jeg har lest personvernerklæringen.» E-boken sendes på e-post (ikke vist på skjermen), så bare den som eier adressen får den.
+5. Dobbel bekreftelse (double opt-in) fra 20.12.2026, eierens valg etter at 281 mistenkelige påmeldinger kom inn 16.–20.12 (flyttet til listen «Til gjennomgang», ikke slettet). Bekreftelses-e-post: mal «Norsk dobbel bekreftelse (e-bok)» / «English double opt-in (e-book)». Etter klikk: takkesiden, og e-boken sendes som «final confirmation» (malene med e-boklenken). Før dette: enkel bekreftelse (single opt-in), eierens valg okt. 2026. Påkrevd avkrysningsboks som IKKE er forhåndsavkrysset: «Ja, jeg vil ha e-boken og nyhetsbrevet fra Agentverden. Jeg har lest personvernerklæringen.» E-boken sendes på e-post (ikke vist på skjermen), så bare den som eier adressen får den.
 6. Lenke til https://agentverden.no/personvern/ under skjemaet.
 
 ## Levering av e-boken

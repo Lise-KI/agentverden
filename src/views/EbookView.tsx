@@ -14,7 +14,7 @@ const T = {
     thanks: {
       title: "Takk for påmeldingen",
       desc: "Sjekk innboksen din for e-boken fra Agentverden.",
-      kicker: "Påmelding mottatt",
+      kicker: "Påmeldingen er bekreftet",
       h1: "Takk! Sjekk innboksen din",
       body: "Du er nå med på nyhetsbrevet fra Agentverden. Vi har sendt deg en e-post med lenke til e-boken «10 ting nordmenn kan gjøre med AI i hverdagen».",
       missing: "Har du ikke fått e-posten?",
@@ -37,7 +37,7 @@ const T = {
     thanks: {
       title: "Thanks for signing up",
       desc: "Check your inbox for the e-book from Agentverden.",
-      kicker: "Sign-up received",
+      kicker: "Sign-up confirmed",
       h1: "Thanks! Check your inbox",
       body: "You are now on the Agentverden newsletter. We have sent you an email with a link to the e-book “10 everyday things you can do with AI”.",
       missing: "No email yet?",
@@ -81,7 +81,8 @@ export function EbookView({ lang }: { lang: Lang }) {
   );
 }
 
-// Takkeside etter påmelding i Brevo-skjemaet. Ikke lenket fra siden, ikke i sitemap.
+// Takkeside etter at abonnenten har trykket på bekreftelseslenken i e-posten
+// (dobbel bekreftelse i Brevo). Ikke lenket fra siden, ikke i sitemap.
 export function thanksMetadata(lang: Lang): Metadata {
   const t = T[lang].thanks;
   return { title: t.title, description: t.desc, robots: { index: false, follow: false } };
