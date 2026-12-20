@@ -162,6 +162,7 @@ a { text-underline-offset: 0.16em; }
 .lang-switch { display: inline-flex; align-items: center; gap: var(--space-2xs, 0.35em); min-height: 44px; padding: 0 var(--space-sm); border: 1.5px solid var(--rule); border-radius: var(--radius-pill); color: var(--ink); font-size: var(--text-sm); font-weight: 700; text-decoration: none; transition: border-color var(--dur-short) var(--ease-out); }
 .lang-switch:hover { border-color: var(--muted); color: var(--ink); }
 .lang-switch__label { font-weight: 500; }
+.lang-switch__flag { flex: none; width: 21px; height: 14px; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule); }
 
 /* Søk */
 .search { position: relative; width: 100%; }
