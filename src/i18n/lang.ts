@@ -27,6 +27,24 @@ export function hasEnglish(path: string): boolean {
   return path === "/" || EN_PREFIXES.some((p) => path.startsWith(p));
 }
 
+// Delingsbilde for lenker i sosiale medier (1200 x 630).
+export const OG_IMAGE = {
+  url: `${BASE_URL}/opengraph-image.png`,
+  width: 1200,
+  height: 630,
+  alt: "Agentverden: lær å bruke AI-agenter i hverdagen",
+};
+
+// Beskrivelse til søkeresultater: Google viser rundt 155 tegn, så lengre
+// tekst kuttes ved et ordskille i stedet for midt i et ord.
+export function metaDescription(text: string, max = 158): string {
+  const s = text.replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const at = cut.lastIndexOf(" ");
+  return `${(at > 80 ? cut.slice(0, at) : cut).replace(/[\s,.;:–-]+$/, "")}…`;
+}
+
 // hreflang-lenker til metadata: begge språk peker på hverandre.
 export function languageAlternates(path: string) {
   const p = path.endsWith("/") || path.endsWith(".xml") ? path : `${path}/`;

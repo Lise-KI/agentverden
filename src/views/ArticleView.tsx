@@ -9,7 +9,7 @@ import CopyButton from "@/components/CopyButton";
 import AgentIcon from "@/components/AgentIcon";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import { agentName, articleFor, categoryText, sourceDate, ucText } from "@/i18n/content";
-import { BASE_URL, canonicalFor, localePath, schemaLang, type Lang } from "@/i18n/lang";
+import { BASE_URL, OG_IMAGE, canonicalFor, localePath, metaDescription, schemaLang, type Lang } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
 const T = {
@@ -53,10 +53,11 @@ export function articleMetadata(slug: string, lang: Lang): Metadata {
   const text = ucText(item, lang);
   return {
     title: text.title,
-    description: articleFor(slug, lang)?.lead ?? text.description,
+    description: metaDescription(articleFor(slug, lang)?.lead ?? text.description),
     alternates: canonicalFor(lang, `/bruk/${slug}/`),
-    // Ikke gjennomgått av eier ennå: holdes utenfor søkemotorer.
-    ...(isReviewed(item) ? {} : { robots: { index: false, follow: false } }),
+    // Ikke gjennomgått av eier ennå: holdes utenfor søkemotorer, men
+    // lenkene videre følges, så de gjennomgåtte sidene får verdien.
+    ...(isReviewed(item) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 
@@ -106,8 +107,20 @@ export default function ArticleView({ slug, lang }: { slug: string; lang: Lang }
     description: article.lead,
     inLanguage: schemaLang[lang],
     mainEntityOfPage: url,
+    image: OG_IMAGE.url,
+    ...(item.dateAdded ? { datePublished: item.dateAdded } : {}),
     author: { "@type": "Organization", name: "Agentverden" },
     publisher: { "@type": "Organization", name: "Agentverden", url: `${BASE_URL}/` },
+  };
+  const crumbs = [
+    { name: UI[lang].home, url: `${BASE_URL}${href("/")}` },
+    ...(category ? [{ name: category.name, url: `${BASE_URL}${href(`/emner/${category.slug}/`)}` }] : []),
+    { name: text.title, url },
+  ];
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.url })),
   };
   const notice = riskNotice(item, lang);
 
@@ -115,6 +128,7 @@ export default function ArticleView({ slug, lang }: { slug: string; lang: Lang }
     <div className="container page">
       <main>
         <JsonLd data={jsonLd} />
+        <JsonLd data={breadcrumbLd} />
         <div className="article">
           <article className="article__main">
             <nav className="crumbs" aria-label={UI[lang].crumbs}>

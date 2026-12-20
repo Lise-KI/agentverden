@@ -7,7 +7,7 @@
       "deltaSinceStart": 0,
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
       "seoTaskResult": "Sendte 50 nye URLer (Status 200)",
-      "notes": "F\u00f8rste kj\u00f8ring"
+      "notes": "Første kjøring"
     },
     {
       "date": "2026-10-22",
@@ -24,8 +24,8 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 0,
       "seoTaskToday": "CANONICAL/META-SPOTSJEKK",
-      "seoTaskResult": "5/5 sider feilet p\u00e5 canonical (peker til URL med skr\u00e5strek til slutt)",
-      "notes": "Canonical-lenker i metadata har skr\u00e5strek (trailing slash), mens sitemap/URL-er ikke har det."
+      "seoTaskResult": "5/5 sider feilet på canonical (peker til URL med skråstrek til slutt)",
+      "notes": "Canonical-lenker i metadata har skråstrek (trailing slash), mens sitemap/URL-er ikke har det."
     },
     {
       "date": "2026-10-23",
@@ -60,7 +60,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 0,
       "seoTaskToday": "GOOGLE SEARCH CONSOLE",
-      "seoTaskResult": "Search Console ikke satt opp enn\u00e5 (krever at brukeren lukker Chrome lokalt \u00e9n gang slik at nettleserautomatisering kan logge inn) \u2014 hopp over",
+      "seoTaskResult": "Search Console ikke satt opp ennå (krever at brukeren lukker Chrome lokalt én gang slik at nettleserautomatisering kan logge inn) — hopp over",
       "notes": ""
     },
     {
@@ -69,7 +69,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 0,
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "seoTaskResult": "Ingen nye sider å sende",
       "notes": ""
     },
     {
@@ -114,7 +114,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INTERNLENKE-DEKNING",
-      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde Flere lignende use cases-seksjonen med minst \u00e9n lenke.",
+      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde Flere lignende use cases-seksjonen med minst én lenke.",
       "notes": ""
     },
     {
@@ -141,7 +141,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "seoTaskResult": "Ingen nye sider å sende",
       "notes": ""
     },
     {
@@ -186,7 +186,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "seoTaskResult": "Ingen nye sider å sende",
       "notes": "Sjekket sitemap mot indexnow-submitted.json. Alle 50 URL-er var allerede registrert."
     },
     {
@@ -204,7 +204,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INTERNLENKE-DEKNING",
-      "seoTaskResult": "Sjekket 4 tilfeldige /bruk/ sider (overvak-restaurantbord, overvak-github-pull-requests-med-self-healing, bygg-tysk-laeringsapp-med-claude, claude-cowork-salgsassistent). Alle hadde 'Flere lignende use cases'-seksjonen med minst \u00e9n lenke.",
+      "seoTaskResult": "Sjekket 4 tilfeldige /bruk/ sider (overvak-restaurantbord, overvak-github-pull-requests-med-self-healing, bygg-tysk-laeringsapp-med-claude, claude-cowork-salgsassistent). Alle hadde 'Flere lignende use cases'-seksjonen med minst én lenke.",
       "notes": ""
     },
     {
@@ -213,7 +213,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
-      "seoTaskResult": "robots.txt OK. JSON-LD valid p\u00e5 2 tilfeldige /bruk/ sider.",
+      "seoTaskResult": "robots.txt OK. JSON-LD valid på 2 tilfeldige /bruk/ sider.",
       "notes": ""
     },
     {
@@ -231,7 +231,7 @@
       "deltaSinceYesterday": 0,
       "deltaSinceStart": 3,
       "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
-      "seoTaskResult": "Ingen nye sider \u00e5 sende",
+      "seoTaskResult": "Ingen nye sider å sende",
       "notes": ""
     },
     {
@@ -250,7 +250,7 @@
       "deltaSinceStart": 3,
       "seoTaskToday": "SITEMAP-KONSISTENS",
       "seoTaskResult": "Mange reviewed sider mangler i sitemap. Flere noindex-sider funnet i sample (inkl. de som er i sitemap).",
-      "notes": "Alvorlig avvik: reviewed sider er ikke i sitemap. Mange noindex sider ble ogs\u00e5 funnet."
+      "notes": "Alvorlig avvik: reviewed sider er ikke i sitemap. Mange noindex sider ble også funnet."
     },
     {
       "date": "2026-12-11",
@@ -259,7 +259,43 @@
       "deltaSinceStart": 3,
       "seoTaskToday": "SITEMAP-KONSISTENS",
       "seoTaskResult": "51 reviewed sider mangler i sitemap.xml. Ingen nye noindex-sider funnet i sitemap.",
-      "notes": "Fortsetter \u00e5 rapportere om sitemap-avvik."
+      "notes": "Fortsetter å rapportere om sitemap-avvik."
+    },
+    {
+      "date": "2026-12-12",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INTERNLENKE-DEKNING",
+      "seoTaskResult": "Sjekket 3 tilfeldige /bruk/ sider. Alle hadde 'Flere lignende eksempler'-seksjonen med minst 1 lenke.",
+      "notes": "gjenopprettet 20.12.2026 fra lokal commit (push var blokkert)"
+    },
+    {
+      "date": "2026-12-14",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "SØKEORD (plan A2)",
+      "seoTaskResult": "Utvidet sokeord.md med 5 nye relevante fraser for 'AI agenter i arbeidslivet'.",
+      "notes": "Mandag - laget postpakke for uka.; gjenopprettet 20.12.2026 fra lokal commit (push var blokkert)"
+    },
+    {
+      "date": "2026-12-15",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "ROBOTS/STRUKTURERT DATA",
+      "seoTaskResult": "robots.txt OK. JSON-LD valid på 2 tilfeldige /bruk/ sider (billigere-forsikring, turn-a-website-into-a-mobile-app).",
+      "notes": "gjenopprettet 20.12.2026 fra lokal commit (push var blokkert)"
+    },
+    {
+      "date": "2026-12-16",
+      "subscriberCount": 3,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoTaskToday": "INDEXNOW-PING AV NYTT INNHOLD",
+      "seoTaskResult": "Ingen nye URLer å sende",
+      "notes": "gjenopprettet 20.12.2026 fra lokal commit (push var blokkert)"
     }
   ]
 }

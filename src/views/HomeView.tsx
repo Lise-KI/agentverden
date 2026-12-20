@@ -8,7 +8,8 @@ import { useCases, hasPage } from "@/data/useCases";
 import { categories } from "@/data/categories";
 import { toolRecommendations } from "@/data/toolRecommendations";
 import { agentName, categoryName, categoryText, toolText, ucSource, ucText } from "@/i18n/content";
-import { canonicalFor, localePath, type Lang } from "@/i18n/lang";
+import { BASE_URL, OG_IMAGE, canonicalFor, localePath, schemaLang, type Lang } from "@/i18n/lang";
+import JsonLd from "@/components/JsonLd";
 import { UI } from "@/i18n/ui";
 import { BREVO_FORM_ACTION_EN } from "@/config/brevo";
 
@@ -152,8 +153,32 @@ export default function HomeView({ lang }: { lang: Lang }) {
     .map((s) => toolRecommendations.find((x) => x.slug === s))
     .filter((x): x is (typeof toolRecommendations)[number] => Boolean(x));
 
+  const siteLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${BASE_URL}/#organization`,
+        name: "Agentverden",
+        url: `${BASE_URL}/`,
+        logo: `${BASE_URL}/email/agentverden-logo.png`,
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${BASE_URL}${href("/")}#website`,
+        name: "Agentverden",
+        url: `${BASE_URL}${href("/")}`,
+        description: UI[lang].tagline,
+        inLanguage: schemaLang[lang],
+        image: OG_IMAGE.url,
+        publisher: { "@id": `${BASE_URL}/#organization` },
+      },
+    ],
+  };
+
   return (
     <main>
+      <JsonLd data={siteLd} />
       <section className="hero">
         <div className="container hero__inner">
           <div className="hero__text">

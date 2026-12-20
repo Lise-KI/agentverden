@@ -4,7 +4,7 @@ import SponsorBar from "@/components/SponsorBar";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { sunThemeScript } from "@/lib/sunTheme";
-import { BASE_URL, htmlLang, localePath, ogLocale, type Lang } from "@/i18n/lang";
+import { BASE_URL, OG_IMAGE, htmlLang, localePath, ogLocale, type Lang } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
 const bodyFont = Figtree({
@@ -35,7 +35,8 @@ export function rootMetadata(lang: Lang): Metadata {
       languages: { nb: "/", en: "/en/", "x-default": "/" },
       types: { "application/rss+xml": `${BASE_URL}${localePath(lang, "/rss.xml")}` },
     },
-    openGraph: { locale: ogLocale[lang], siteName: "Agentverden" },
+    openGraph: { type: "website", locale: ogLocale[lang], siteName: "Agentverden", images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", images: [OG_IMAGE.url] },
     verification: { google: "fRYdDeg-9MRkadrToEAWbAUGz1N8z6DHv24I_GN15r4" },
   };
 }
