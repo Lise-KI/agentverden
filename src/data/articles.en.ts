@@ -3,6 +3,75 @@ import type { Article } from "@/data/articles";
 // Engelske versjoner av de lange artiklene i articles.ts, med samme nøkler.
 // Skrevet med egne ord fra den norske artikkelen, ikke oversatt fra kilden.
 export const articlesEn: Record<string, Article> = {
+  "personlig-helse-og-trening-agent-med-openclaw": {
+    "lead": "See how OpenClaw can work as a personal health tracker that logs meals, weight and training sessions through WhatsApp.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "One user set up OpenClaw behind a WhatsApp chat and, for six months, sent it their weight, what they ate, their stretching and how they were recovering."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "With the agent keeping count of the calorie deficit and redrawing a progress chart on its own, the user went from about 94 kg to about 80 kg."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "It shows how an AI agent can act as a kind of \"second brain\" for personal admin and health follow-up, all inside an ordinary chat."
+        ]
+      }
+    ]
+  },
+  "kategorisering-av-bankutskrifter-for-skatteforberedelse": {
+    "lead": "Learn how Hermes Agent can turn monthly bank statements into spreadsheets sorted by payee, so tax time is less of a chore.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "A user had Hermes Agent go through downloaded monthly bank statements, turn them into spreadsheets and group every transaction by who was paid, to make the tax work easier."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "The agent took messy financial records and put them into a tidy layout that was ready to use when filling in the tax return."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Working with your own financial data is one of the most useful jobs for an agent, but you still need to check carefully that the numbers and categories are right."
+        ]
+      }
+    ]
+  },
+  "restaurant-drift-med-claude-code": {
+    "lead": "A restaurant owner with no programming background built their own system for stock, suppliers, staff and tax reports with the help of an AI coding agent.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "The owner of a burger restaurant spent a year building custom software with an AI coding agent. It handles everything from stock and supplier follow-up to staff admin and weekly tax reports, and has more than 250 commits behind it."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "Staff use the system every day, and it has taken the place of several separate back-office apps. It has cut a lot of costs, but it has also left the restaurant relying on the owner as the only person who understands the code."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "AI coding agents let people who are not developers build complex tools of their own, but plan for backups and documentation from the start so the whole system does not depend on one person."
+        ]
+      }
+    ]
+  },
   "cowork-hva-folk-bruker": {
     "lead": "Since May 2026, Anthropic has analyzed 1,200,000 sessions within Claude Cowork. The data reveals a clear trend: most users rely on the tool to handle the administrative routine surrounding their roles rather than the core professional tasks themselves.",
     "sections": [

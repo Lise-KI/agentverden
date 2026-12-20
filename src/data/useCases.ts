@@ -38,6 +38,89 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "personlig-helse-og-trening-agent-med-openclaw",
+    "title": "Følg med på vekt, trening og restitusjon med en personlig agent",
+    "description": "Se hvordan OpenClaw kan brukes som en personlig helse-tracker som logger mat, vekt og treningsøkter via WhatsApp.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "hus-hverdag",
+    "source": "Notes by Lex",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://notesbylex.com/6-months-of-openclaw",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-20",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Ved å bruke OpenClaw som et grensesnitt via WhatsApp, logget en bruker vekt, matinntak, stretching og restitusjon over seks måneder.",
+    "howItWent": "Brukeren gikk ned fra 94 kg til 80 kg ved å bruke agenten til å holde oversikt over kaloriunderskudd og generere fremdriftsgrafer automatisk.",
+    "worthKnowing": "Dette viser hvordan AI-agenter kan fungere som en «andre hjerne» for personlig administrasjon og helseoppfølging i en uformell chat.",
+    "en": {
+      "title": "Track weight, workouts and recovery with a personal agent",
+      "description": "See how OpenClaw can work as a personal health tracker that logs meals, weight and training sessions through WhatsApp.",
+      "whatTheyDid": "One user set up OpenClaw behind a WhatsApp chat and, for six months, sent it their weight, what they ate, their stretching and how they were recovering.",
+      "howItWent": "With the agent keeping count of the calorie deficit and redrawing a progress chart on its own, the user went from about 94 kg to about 80 kg.",
+      "worthKnowing": "It shows how an AI agent can act as a kind of \"second brain\" for personal admin and health follow-up, all inside an ordinary chat."
+    },
+    "isNew": true
+  },
+  {
+    "id": "kategorisering-av-bankutskrifter-for-skatteforberedelse",
+    "title": "Automatiser kategorisering av bankutskrifter for skatteoppgjøret",
+    "description": "Lær hvordan Hermes Agent kan brukes til å organisere månedlige kontoutskrifter i regneark sortert etter mottaker for enklere skattehåndtering.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "penger-regninger",
+    "source": "Reddit",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://www.reddit.com/r/hermesagent/comments/1vbmn56/what_have_you_done_with_hermes_agent_this_week",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-20",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker brukte Hermes Agent til å lese nedlastede månedlige kontoutskrifter, konvertere dem til regneark og kategorisere transaksjoner etter mottaker for å forenkle skattearbeidet.",
+    "howItWent": "Agenten klarte å strukturere uorganiserte finansielle data til et oversiktlig format som er klart til bruk i skattemeldingen.",
+    "worthKnowing": "Automatisering av finansielle data er et av de mest kraftfulle bruksområdene for agenter, men krever nøye kontroll på datakvalitet og kategorisering.",
+    "en": {
+      "title": "Automatically sort bank statements for your tax return",
+      "description": "Learn how Hermes Agent can turn monthly bank statements into spreadsheets sorted by payee, so tax time is less of a chore.",
+      "whatTheyDid": "A user had Hermes Agent go through downloaded monthly bank statements, turn them into spreadsheets and group every transaction by who was paid, to make the tax work easier.",
+      "howItWent": "The agent took messy financial records and put them into a tidy layout that was ready to use when filling in the tax return.",
+      "worthKnowing": "Working with your own financial data is one of the most useful jobs for an agent, but you still need to check carefully that the numbers and categories are right."
+    },
+    "isNew": true
+  },
+  {
+    "id": "restaurant-drift-med-claude-code",
+    "title": "Bygg hele driftsplattformen for en restaurant med Claude Code",
+    "description": "En restauranteier uten programmeringsbakgrunn bygde sitt eget system for lager, leverandører, HR og skatterapporter ved hjelp av en AI-kodeagent.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "desember 2025",
+    "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1xqquzu/i_built_my_restaurants_whole_ops_platform_with",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-20",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En eier av en burgerrestaurant brukte et år på å utvikle et skreddersydd programvaresystem ved hjelp av en AI-kodeagent. Systemet dekker alt fra lagerstyring og leverandøroppfølging til HR og ukentlige skatterapporter, og har over 250 commits bak seg.",
+    "howItWent": "Systemet brukes daglig av de ansatte og har erstattet flere separate bakkontor-apper. Det har spart restauranten for mange kostnader, selv om det også har gjort restauranten avhengig av eieren som den eneste som forstår koden.",
+    "worthKnowing": "AI-kodeagenter kan bygge komplekse, skreddersydde verktøy selv for folk som ikke er utviklere, men det er viktig å ha en plan for backup og dokumentasjon, slik at én person ikke blir det eneste som holder systemet i gang.",
+    "promptTemplate": "Jeg driver en [type bedrift] og trenger et internt system som erstatter [liste over apper]. Systemet skal håndtere [funksjonalitet, f.eks. lager, HR, regnskap]. Start med å foreslå en enkel datamodell og skjermbilder, og bygg deretter en fungerende første versjon som jeg kan kjøre lokalt.",
+    "en": {
+      "title": "Build a whole operations platform for a restaurant with Claude Code",
+      "description": "A restaurant owner with no programming background built their own system for stock, suppliers, staff and tax reports with the help of an AI coding agent.",
+      "whatTheyDid": "The owner of a burger restaurant spent a year building custom software with an AI coding agent. It handles everything from stock and supplier follow-up to staff admin and weekly tax reports, and has more than 250 commits behind it.",
+      "howItWent": "Staff use the system every day, and it has taken the place of several separate back-office apps. It has cut a lot of costs, but it has also left the restaurant relying on the owner as the only person who understands the code.",
+      "worthKnowing": "AI coding agents let people who are not developers build complex tools of their own, but plan for backups and documentation from the start so the whole system does not depend on one person.",
+      "promptTemplate": "I run a [type of business] and need an internal system to replace [list of apps]. It should handle [features, e.g. stock, staff, accounts]. First suggest a simple data model and a few screens, then build a working first version I can run on my own computer."
+    },
+    "isNew": true
+  },
+  {
     "id": "skjerm-jobbkandidater-med-parallelle-ai-agenter",
     "title": "Skjerm 115 jobbkandidater med parallelle AI-agenter",
     "description": "Et rekrutteringsteam brukte 115 Claude-agenter i parallell for å vurdere kandidater mot en fastlagt rubrikk, noe som resulterte i en rangert liste på bare 13 minutter.",

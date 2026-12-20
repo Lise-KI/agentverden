@@ -6,6 +6,75 @@ export type Article = { lead: string; sections: ArticleSection[] };
 // ikke inneholde opplysninger som ikke står i kildene.
 // Nøkkelen er id-en til use caset i useCases.ts.
 export const articles: Record<string, Article> = {
+  "personlig-helse-og-trening-agent-med-openclaw": {
+    "lead": "Se hvordan OpenClaw kan brukes som en personlig helse-tracker som logger mat, vekt og treningsøkter via WhatsApp.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "Ved å bruke OpenClaw som et grensesnitt via WhatsApp, logget en bruker vekt, matinntak, stretching og restitusjon over seks måneder."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Brukeren gikk ned fra 94 kg til 80 kg ved å bruke agenten til å holde oversikt over kaloriunderskudd og generere fremdriftsgrafer automatisk."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Dette viser hvordan AI-agenter kan fungere som en «andre hjerne» for personlig administrasjon og helseoppfølging i en uformell chat."
+        ]
+      }
+    ]
+  },
+  "kategorisering-av-bankutskrifter-for-skatteforberedelse": {
+    "lead": "Lær hvordan Hermes Agent kan brukes til å organisere månedlige kontoutskrifter i regneark sortert etter mottaker for enklere skattehåndtering.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "En bruker brukte Hermes Agent til å lese nedlastede månedlige kontoutskrifter, konvertere dem til regneark og kategorisere transaksjoner etter mottaker for å forenkle skattearbeidet."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Agenten klarte å strukturere uorganiserte finansielle data til et oversiktlig format som er klart til bruk i skattemeldingen."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Automatisering av finansielle data er et av de mest kraftfulle bruksområdene for agenter, men krever nøye kontroll på datakvalitet og kategorisering."
+        ]
+      }
+    ]
+  },
+  "restaurant-drift-med-claude-code": {
+    "lead": "En restauranteier uten programmeringsbakgrunn bygde sitt eget system for lager, leverandører, HR og skatterapporter ved hjelp av en AI-kodeagent.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "En eier av en burgerrestaurant brukte et år på å utvikle et skreddersydd programvaresystem ved hjelp av en AI-kodeagent. Systemet dekker alt fra lagerstyring og leverandøroppfølging til HR og ukentlige skatterapporter, og har over 250 commits bak seg."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Systemet brukes daglig av de ansatte og har erstattet flere separate bakkontor-apper. Det har spart restauranten for mange kostnader, selv om det også har gjort restauranten avhengig av eieren som den eneste som forstår koden."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "AI-kodeagenter kan bygge komplekse, skreddersydde verktøy selv for folk som ikke er utviklere, men det er viktig å ha en plan for backup og dokumentasjon, slik at én person ikke blir det eneste som holder systemet i gang."
+        ]
+      }
+    ]
+  },
   "cowork-hva-folk-bruker": {
     lead: "Anthropic har gått gjennom 1,2 millioner økter i Claude Cowork fra mai 2026. Bildet er tydelig: de fleste bruker verktøyet til rutinearbeid som omgir den egentlige jobben, ikke til selve fagarbeidet.",
     sections: [
