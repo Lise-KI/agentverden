@@ -24,6 +24,27 @@ export type UseCase = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "skjerm-jobbkandidater-med-parallelle-ai-agenter",
+    "title": "Skjerm 115 jobbkandidater med parallelle AI-agenter",
+    "description": "Et rekrutteringsteam brukte 115 Claude-agenter i parallell for å vurdere kandidater mot en fastlagt rubrikk, noe som resulterte i en rangert liste på bare 13 minutter.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "jobb-drift",
+    "source": "HappyCapy",
+    "sourceDate": "juni 2026",
+    "sourceUrl": "https://happycapy.ai/blog/hiring-dynamic-workflow",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-20",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Teamet eksporterte en kandidatdatabase fra Notion og satte i gang 115 parallelle Claude-agenter. Hver agent sjekket kandidatenes GitHub- og porteføljelenker mot en spesifisert Markdown-rubrikk, ga strukturerte poengsummer, og ble deretter utfordret av 10 \"djevelens advokat\"-agenter for å sikre kvaliteten.",
+    "howItWent": "Hele prosessen tok ca. 13 minutter og kostet 65 dollar (omtrent 57 cent per kandidat), og produserte en rangert og begrunnet liste.",
+    "worthKnowing": "Ved å bruke en \"dynamisk arbeidsflyt\" (kode som orkestrerer agenter) i stedet for en enkelt samtale, unngikk de \"score inflation\" og sikret konsistent vurdering på tvers av alle kandidater.",
+    "promptTemplate": "Jeg har [antall] jobbkandidater i [Notion-database/regneark] for [rolle]-stillingen. Her er min vurderingsrubrikk: [lim inn kriterier]. Kjør én sub-agent per kandidat for å sjekke deres data og offentlige bevis som [GitHub/portefølje] mot rubrikken, og lag deretter en rangert shortlist med en kort begrunnelse for hver. Ikke kontakt kandidatene eller endre poster. Du er ferdig når jeg har den rangerte listen og kostnadsoversikten for kjøringen."
+  },
+  {
     "id": "velg-mellom-reise-poeng-eller-kontanter-med-ai",
     "title": "Bruk en AI-agent til å finne ut om du skal bruke poeng eller kontanter på reisen",
     "description": "Et nytt reiseverktøy bruker en AI-subagent til å sammenligne flypriser i kontanter med tilgjengelige poengmuligheter på tvers av 27 ulike lojalitetsprogrammer.",
@@ -182,7 +203,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-14",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -210,7 +231,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en 'steady-state'-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
     "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
     "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "generer-ukerapporter-for-obsidian-vault-fra-klipp-og-git-diff",
@@ -357,7 +378,8 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte opp en agent som automatiserer søk etter jobber to ganger i uken. Agenten finner relevante roller, hjelper med å forberede søknaden og håndterer også brukerens kalender og hjemmeserver-oppgaver.",
     "howItWent": "Arbeidsflyten var så effektiv at en relevant jobbmulighet ble funnet bare én dag etter at den ble lagt ut, noe som resulterte i et konkret jobbtilbud til brukeren.",
     "worthKnowing": "Agenter som kombinerer flere verktøy (som kalender, e-post og server-tilgang) kan fungere som en helhetlig assistent som håndterer komplekse, kjedede oppgaver over tid.",
-    "promptTemplate": "Søk [jobb-portaler eller nettsider] to ganger i uken etter roller som matcher [jobbtitler, sted, senioritet, krav] og send meg de nye oppføringene fra de siste dagene med et kort sammendrag av passform. For de jeg markerer som interessante, skriv et skreddersydd søknadsbrev og en liste over samtalepunkter basert på min CV ved [filbane]. Overvåk også min kalender [kalender] og varsle om konflikter eller ledige hull."
+    "promptTemplate": "Søk [jobb-portaler eller nettsider] to ganger i uken etter roller som matcher [jobbtitler, sted, senioritet, krav] og send meg de nye oppføringene fra de siste dagene med et kort sammendrag av passform. For de jeg markerer som interessante, skriv et skreddersydd søknadsbrev og en liste over samtalepunkter basert på min CV ved [filbane]. Overvåk også min kalender [kalender] og varsle om konflikter eller ledige hull.",
+    "trending": true
   },
   {
     "id": "styr-to-bedrifter-via-telegram",
@@ -1558,7 +1580,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte en reiseagent til å overvåke en populær restaurant for en ledig bordplass til to personer.",
     "howItWent": "Så snart en plass ble ledig, bestilte agenten bordet automatisk og sendte en tekstmelding til brukeren med bekreftelse på tidspunktet.",
     "worthKnowing": "Denne typen automatisk overvåking fungerer best for populære steder med høy etterspørsel, der manuell sjekking ville krevd stadig tilbakevending til samme side.",
-    "trending": true
+    "trending": false
   },
   {
     "id": "overvak-bord-priser",
@@ -1868,7 +1890,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false
+    "trending": true
   },
   {
     "id": "manus-japan-reise",

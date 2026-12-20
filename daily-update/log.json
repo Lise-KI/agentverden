@@ -2498,6 +2498,47 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-20",
+      "addedUseCases": [
+        {
+          "id": "skjerm-jobbkandidater-med-parallelle-ai-agenter",
+          "title": "Skjerm 115 jobbkandidater med parallelle AI-agenter",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://happycapy.ai/blog/hiring-dynamic-workflow",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/screen-115-job-candidates-with-parallel-agents"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "ai-agent-vant-flyreise-refusjon",
+          "title": "AI-agent vant $1 200 i flyreise-refusjon",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 1 saker. Trending rotert.",
+      "trendingSelected": [
+        "manage-homelab-calendar-and-job-search-with-an-agent",
+        "gemini-agent-hverdag"
+      ],
+      "trendingReplaced": [
+        "finn-forskningspapir-fra-1952-med-hjelp-fra-ai",
+        "overvak-restaurantbord"
+      ],
+      "selfApprovalChecks": {
+        "skjerm-jobbkandidater-med-parallelle-ai-agenter": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
