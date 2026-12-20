@@ -10,6 +10,7 @@ import { toolRecommendations } from "@/data/toolRecommendations";
 import { agentName, categoryName, categoryText, toolText, ucSource, ucText } from "@/i18n/content";
 import { canonicalFor, localePath, type Lang } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
+import { BREVO_FORM_ACTION_EN } from "@/config/brevo";
 
 // Emner for privatpersoner, som kokeboka på forsiden henter eksempler fra.
 const HOME_TOPICS = ["penger-regninger", "hus-hverdag", "shopping-errend", "reise-bestilling"];
@@ -50,6 +51,18 @@ const T = {
     allTools: "Alle verktøy",
     toTool: (n: string) => `Til ${n}`,
     ad: "Reklame",
+    ebookCover: "10 ting nordmenn kan gjøre med AI i hverdagen",
+    ebookTitle: "Gratis e-bok: 10 ting du kan gjøre med AI i hverdagen",
+    ebookText: "Ti hverdagslige oppgaver med ferdige forslag. Den kommer på e-post når du melder deg på.",
+    ebookCta: "Jeg vil ha e-boka",
+    partnerTitle: "Nå nordmenn som vil bruke AI",
+    partnerText: "Tre plasser for partnere. Alle er tydelig merket som annonse og holdes adskilt fra eksemplene.",
+    partners: [
+      ["Sponset eksempel", "Ett eksempel i listen, med ditt verktøy i bruk."],
+      ["Partner i nyhetsbrevet", "Én merket plass i det ukentlige brevet."],
+      ["Sponsorfelt", "Logo og en kort tekst nederst på alle sider."],
+    ],
+    partnerCta: "Se formater og ta kontakt",
   },
   en: {
     h1: "Learn to use AI agents in everyday life",
@@ -59,19 +72,19 @@ const T = {
       ["Plain language", "No needless jargon"],
       ["Ready to use", "Prompts and templates you can copy"],
     ],
-    issueAria: "The newest examples",
-    issueCaption: "Just added",
+    issueAria: "A sample of the newsletter",
+    issueCaption: "What subscribers got last time",
     adSpot: "Ad space",
-    issuePartner: "",
-    readMore: "",
+    issuePartner: "One partner per issue, clearly marked.",
+    readMore: "Read more (in Norwegian)",
     tryAria: "Try an example",
     trending: "Trending today",
     browse: "Browse the topics",
     orAgent: "Or pick an agent",
     latest: "Latest finds",
     seeAll: (n: number) => `See all ${n}`,
-    adCardTitle: "",
-    adCardDesc: "",
+    adCardTitle: "Show your tool in a real example",
+    adCardDesc: "The same format as our examples, always marked as an ad.",
     ruleTitle: "The agent should always wait for your yes",
     ruleText:
       "Our prompts ask the agent to show you what it plans to do before anything is sent or bought. That is what makes them safe to try.",
@@ -82,6 +95,18 @@ const T = {
     allTools: "All tools",
     toTool: (n: string) => `Visit ${n}`,
     ad: "Ad",
+    ebookCover: "10 everyday things you can do with AI",
+    ebookTitle: "Free e-book: 10 everyday things you can do with AI",
+    ebookText: "Ten everyday tasks with ready-made prompts. It arrives by email when you sign up.",
+    ebookCta: "I want the e-book",
+    partnerTitle: "Reach people who want to use AI",
+    partnerText: "Three spots for partners. Every one is clearly marked as an ad and kept apart from the examples.",
+    partners: [
+      ["Sponsored example", "One example in the list, with your tool in use."],
+      ["Newsletter partner", "One marked spot in the weekly newsletter."],
+      ["Sponsor bar", "Your logo and a short line at the bottom of every page."],
+    ],
+    partnerCta: "See formats and get in touch (in Norwegian)",
   },
 };
 
@@ -91,7 +116,8 @@ export function homeMetadata(lang: Lang): Metadata {
 
 export default function HomeView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const no = lang === "no";
+  // Påmeldingen vises på engelsk når det engelske Brevo-skjemaet finnes.
+  const signup = lang === "no" || Boolean(BREVO_FORM_ACTION_EN);
   const href = (p: string) => localePath(lang, p);
   const trending = useCases.filter((u) => u.trending);
   const sortedByDate = [...useCases].sort(byNewest);
@@ -133,9 +159,8 @@ export default function HomeView({ lang }: { lang: Lang }) {
           <div className="hero__text">
             <h1>{t.h1}</h1>
             <p className="lead">{t.lead}</p>
-            {/* Nyhetsbrevet og e-boka finnes bare på norsk. */}
-            {no ? (
-              <NewsletterSignup variant="hero" />
+            {signup ? (
+              <NewsletterSignup variant="hero" lang={lang} />
             ) : (
               <p>
                 <Link href={href("/nytt")} className="btn btn--primary">
@@ -162,17 +187,15 @@ export default function HomeView({ lang }: { lang: Lang }) {
                   </li>
                 ))}
               </ol>
-              {no && (
-                <div className="issue__partner">
-                  <span className="tag">{t.adSpot}</span>
-                  <p>
-                    {t.issuePartner}{" "}
-                    <Link href="/sponsor" className="prose-link">
-                      {t.readMore}
-                    </Link>
-                  </p>
-                </div>
-              )}
+              <div className="issue__partner">
+                <span className="tag">{t.adSpot}</span>
+                <p>
+                  {t.issuePartner}{" "}
+                  <Link href="/sponsor" className="prose-link">
+                    {t.readMore}
+                  </Link>
+                </p>
+              </div>
             </figure>
         </div>
       </section>
@@ -226,20 +249,18 @@ export default function HomeView({ lang }: { lang: Lang }) {
               <UseCaseCard item={u} lang={lang} />
             </li>
           ))}
-          {no && (
-            <li style={{ display: "grid" }}>
-              <article className="card card--open">
-                <p className="card__topic">
-                  <span className="tag">{t.adSpot}</span>
-                </p>
-                <h3>
-                  <Link href="/sponsor">{t.adCardTitle}</Link>
-                </h3>
-                <p className="card__desc">{t.adCardDesc}</p>
-              </article>
-            </li>
-          )}
-          {latest.slice(2, no ? undefined : 6).map((u) => (
+          <li style={{ display: "grid" }}>
+            <article className="card card--open">
+              <p className="card__topic">
+                <span className="tag">{t.adSpot}</span>
+              </p>
+              <h3>
+                <Link href="/sponsor">{t.adCardTitle}</Link>
+              </h3>
+              <p className="card__desc">{t.adCardDesc}</p>
+            </article>
+          </li>
+          {latest.slice(2).map((u) => (
             <li key={u.id} style={{ display: "grid" }}>
               <UseCaseCard item={u} lang={lang} />
             </li>
@@ -303,45 +324,41 @@ export default function HomeView({ lang }: { lang: Lang }) {
         </section>
       )}
 
-      {no && (
-        <>
-          <section className="ebook" aria-labelledby="ebok">
-            <div className="container ebook__inner">
-              <div className="ebook__cover" aria-hidden="true">
-                <span>Agentverden</span>
-                <span>10 ting nordmenn kan gjøre med AI i hverdagen</span>
-              </div>
-              <div className="ebook__text">
-                <h2 id="ebok">Gratis e-bok: 10 ting du kan gjøre med AI i hverdagen</h2>
-                <p>Ti hverdagslige oppgaver med ferdige forslag. Den kommer på e-post når du melder deg på.</p>
-                <a className="btn btn--primary" href="#nyhetsbrev">
-                  Jeg vil ha e-boka
-                </a>
-              </div>
-            </div>
-          </section>
+      <section className="ebook" aria-labelledby="ebok">
+        <div className="container ebook__inner">
+          <div className="ebook__cover" aria-hidden="true">
+            <span>Agentverden</span>
+            <span>{t.ebookCover}</span>
+          </div>
+          <div className="ebook__text">
+            <h2 id="ebok">{t.ebookTitle}</h2>
+            <p>{t.ebookText}</p>
+            <a className="btn btn--primary" href={signup ? "#nyhetsbrev" : href("/ebok/")}>
+              {t.ebookCta}
+            </a>
+          </div>
+        </div>
+      </section>
 
-          <section className="container section" aria-labelledby="annonser">
-            <div className="partner__head">
-              <h2 id="annonser" className="section-title">
-                Nå nordmenn som vil bruke AI
-              </h2>
-              <p>
-                Tre plasser for partnere. Alle er tydelig merket som annonse og holdes adskilt fra
-                eksemplene.
-              </p>
-            </div>
-            <ul className="partner__list">
-              <li><h3>Sponset eksempel</h3><p>Ett eksempel i listen, med ditt verktøy i bruk.</p></li>
-              <li><h3>Partner i nyhetsbrevet</h3><p>Én merket plass i det ukentlige brevet.</p></li>
-              <li><h3>Sponsorfelt</h3><p>Logo og en kort tekst nederst på alle sider.</p></li>
-            </ul>
-            <Link href="/sponsor" className="btn btn--quiet">
-              Se formater og ta kontakt
-            </Link>
-          </section>
-        </>
-      )}
+      <section className="container section" aria-labelledby="annonser">
+        <div className="partner__head">
+          <h2 id="annonser" className="section-title">
+            {t.partnerTitle}
+          </h2>
+          <p>{t.partnerText}</p>
+        </div>
+        <ul className="partner__list">
+          {t.partners.map(([h, d]) => (
+            <li key={h}>
+              <h3>{h}</h3>
+              <p>{d}</p>
+            </li>
+          ))}
+        </ul>
+        <Link href="/sponsor" className="btn btn--quiet">
+          {t.partnerCta}
+        </Link>
+      </section>
     </main>
   );
 }

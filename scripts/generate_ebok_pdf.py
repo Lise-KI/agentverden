@@ -6,7 +6,8 @@ Bruker samme strenge parsing-regler som src/lib/ebok.ts (kun # tittel,
 samme fargepalett som den opprinnelige, manuelt lagde PDF-en, og printer
 den til PDF med lokalt installert Google Chrome (headless).
 
-Kjøres med: python3 scripts/generate_ebok_pdf.py
+Kjøres med: python3 scripts/generate_ebok_pdf.py          (norsk)
+            python3 scripts/generate_ebok_pdf.py --lang en (engelsk, fra docs/ebook.en.md)
 """
 
 import re
@@ -16,9 +17,25 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MD_PATH = ROOT / "docs" / "ebok.md"
-OUT_PDF = ROOT / "docs" / "10-ting-nordmenn-kan-gjore-med-ai.pdf"
+LANG = "en" if "--lang" in sys.argv and sys.argv[sys.argv.index("--lang") + 1] == "en" else "no"
+MD_PATH = ROOT / "docs" / ("ebook.en.md" if LANG == "en" else "ebok.md")
+OUT_PDF = ROOT / "docs" / (
+    "10-everyday-things-you-can-do-with-ai.pdf" if LANG == "en" else "10-ting-nordmenn-kan-gjore-med-ai.pdf"
+)
 TMP_HTML = ROOT / "docs" / "_ebok_build.html"
+
+TEXT = {
+    "no": {
+        "sub": "Gratis e-bok med konkrete, hverdagslige eksempler p\u00e5 hvordan du kan bruke AI-agenter som ChatGPT og Claude &mdash; med ferdige prompter du kan lime rett inn.",
+        "contents": "Innhold",
+        "inside": "Dette finner du i e-boken",
+    },
+    "en": {
+        "sub": "A free e-book with practical, everyday examples of how to use AI agents such as ChatGPT and Claude, with ready-made prompts you can paste straight in.",
+        "contents": "Contents",
+        "inside": "What you will find in this e-book",
+    },
+}[LANG]
 
 ACCENT = "#6d5bd0"
 INK = "#15152b"
@@ -84,7 +101,7 @@ def build_html(title: str, intro: list[str], sections: list[dict]) -> str:
         sections_html += f'<section class="item"><h2>{render_inline(s["heading"])}</h2>{body}</section>'
 
     return f"""<!doctype html>
-<html lang="no">
+<html lang="{LANG}">
 <head>
 <meta charset="utf-8">
 <title>{escape(title)}</title>
@@ -169,13 +186,13 @@ def build_html(title: str, intro: list[str], sections: list[dict]) -> str:
   <div class="cover">
     <div class="label">AGENTVERDEN</div>
     <h1>{escape(title)}</h1>
-    <p class="sub">Gratis e-bok med konkrete, hverdagslige eksempler p\u00e5 hvordan du kan bruke AI-agenter som ChatGPT og Claude &mdash; med ferdige prompter du kan lime rett inn.</p>
+    <p class="sub">{TEXT["sub"]}</p>
     <div class="footer-tag">agentverden.no</div>
   </div>
 
   <div class="toc">
-    <div class="label">Innhold</div>
-    <h2>Dette finner du i e-boken</h2>
+    <div class="label">{TEXT["contents"]}</div>
+    <h2>{TEXT["inside"]}</h2>
     {toc_items}
   </div>
 

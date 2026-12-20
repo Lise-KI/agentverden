@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import type { Lang } from "@/i18n/lang";
 
 // Leser docs/ebok.md ved bygging. Støtter bevisst bare: # tittel, ## overskrifter,
 // avsnitt og **fet**. Alt annet (lister, lenker, kode, HTML) gir byggefeil, slik
@@ -10,8 +11,10 @@ export type Ebok = {
   sections: { heading: string; paragraphs: string[] }[];
 };
 
-export function loadEbok(): Ebok {
-  const raw = readFileSync(join(process.cwd(), "docs", "ebok.md"), "utf8");
+// Norsk e-bok i docs/ebok.md, engelsk i docs/ebook.en.md.
+export function loadEbok(lang: Lang = "no"): Ebok {
+  const file = lang === "en" ? "ebook.en.md" : "ebok.md";
+  const raw = readFileSync(join(process.cwd(), "docs", file), "utf8");
   const blocks = raw.replace(/\r\n/g, "\n").trim().split(/\n{2,}/);
 
   let title = "";

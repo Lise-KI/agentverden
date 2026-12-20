@@ -45,3 +45,5 @@ next-env.d.ts
 /dns-*.txt
 daily-update/newsletter-latest.json
 daily-update/newsletter-latest.html
+daily-update/newsletter-latest.en.json
+daily-update/newsletter-latest.en.html

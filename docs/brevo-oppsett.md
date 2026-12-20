@@ -34,3 +34,11 @@ Den som ber om e-boken, melder seg samtidig på nyhetsbrevet. E-boken er en velk
 - Embedden setter/laster ingen uventede cookies eller tredjepartsscript (påvirker personvernteksten).
 - Personvernteksten (`docs/utkast-juridisk.md`) er gjennomgått av eier.
 - Når URL-ene er satt, blir /ebok automatisk indekserbar og tatt med i sitemap.
+
+## Engelsk nyhetsbrev og e-bok (des. 2026)
+Engelske påmeldinger skal aldri havne i den norske listen. Derfor eget skjema og egen liste:
+1. Contacts → Lists → ny liste **Newsletter (English)**. Navnet må inneholde «English» og ikke «nyhetsbrev»: den ukentlige jobben finner listene på navn.
+2. Forms → kopier skjemaet «E-bok og nyhetsbrev» og kall kopien **E-book and newsletter (English)**. Sett listen til Newsletter (English).
+3. Teksten i bekreftelses-e-posten på engelsk, med lenke til https://agentverden.no/ebook.pdf. Takkeside (hvis skjemaet bruker omdirigering): https://agentverden.no/en/ebok/takk/
+4. Kopier skjemaets action-URL (Share → embed-koden, `action="https://...sibforms.com/serve/..."`) inn i `BREVO_FORM_ACTION_EN` i `src/config/brevo.ts`. Så lenge den er tom, vises ingen påmelding på de engelske sidene.
+5. Den ukentlige jobben (Nettmannen, tirsdag 10:00) sender det engelske brevet til denne listen når den finnes og har abonnenter.

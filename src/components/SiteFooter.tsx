@@ -45,7 +45,7 @@ export default function SiteFooter({ lang }: { lang: Lang }) {
           <ul>
             <li><Link href={href("/om")}>{t.footer.about}</Link></li>
             <li><Link href={href("/nytt")}>{t.footer.news}</Link></li>
-            <li><Link href="/ebok">{t.footer.ebook}</Link></li>
+            <li><Link href={href("/ebok")}>{t.footer.ebook}</Link></li>
             <li><Link href="/send-inn">{t.footer.submit}</Link></li>
             <li><Link href={href("/verktoy")}>{t.footer.tools}</Link></li>
             <li><Link href="/sponsor">{t.footer.sponsor}</Link></li>

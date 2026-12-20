@@ -7,10 +7,11 @@ til to filer i daily-update/. Rør ALDRI articles.ts eller selve nettsiden
 her — dette scriptet er bare datauttrekk for e-postutsendelsen.
 
 Bruk:
-    python3 scripts/weekly_newsletter.py
+    python3 scripts/weekly_newsletter.py            (norsk)
+    python3 scripts/weekly_newsletter.py --lang en  (engelsk, fra "en"-feltene)
 Output:
-    daily-update/newsletter-latest.json
-    daily-update/newsletter-latest.html
+    daily-update/newsletter-latest.json / .html        (norsk)
+    daily-update/newsletter-latest.en.json / .en.html  (engelsk)
 """
 import json
 import re
@@ -20,8 +21,15 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 USE_CASES_PATH = REPO_ROOT / "src" / "data" / "useCases.ts"
-OUT_JSON = REPO_ROOT / "daily-update" / "newsletter-latest.json"
-OUT_HTML = REPO_ROOT / "daily-update" / "newsletter-latest.html"
+LANG = "en" if "--lang" in sys.argv and sys.argv[sys.argv.index("--lang") + 1] == "en" else "no"
+SUFFIX = ".en" if LANG == "en" else ""
+OUT_JSON = REPO_ROOT / "daily-update" / f"newsletter-latest{SUFFIX}.json"
+OUT_HTML = REPO_ROOT / "daily-update" / f"newsletter-latest{SUFFIX}.html"
+
+TEXT = {
+    "no": {"lang": "nb", "heading": "Ukens 5 use cases fra Agentverden", "more": "Les mer", "all": "Se alle use cases", "prefix": ""},
+    "en": {"lang": "en", "heading": "This week's 5 use cases from Agentverden", "more": "Read more", "all": "See all use cases", "prefix": "/en"},
+}[LANG]
 
 SITE = "https://agentverden.no"
 
@@ -33,8 +41,15 @@ def parse_use_cases(content: str):
         m_id = re.search(r'"?id"?: "([a-z0-9-]+)"', ch)
         if not m_id:
             continue
-        m_title = re.search(r'"?title"?:\s*"((?:[^"\\]|\\.)*)"', ch)
-        m_desc = re.search(r'"?description"?:\s*"((?:[^"\\]|\\.)*)"', ch)
+        # Engelsk tekst ligger i saken sitt "en"-objekt.
+        text = ch
+        if LANG == "en":
+            m_en = re.search(r'"en":\s*\{', ch)
+            if not m_en:
+                continue
+            text = ch[m_en.end():]
+        m_title = re.search(r'"?title"?:\s*"((?:[^"\\]|\\.)*)"', text)
+        m_desc = re.search(r'"?description"?:\s*"((?:[^"\\]|\\.)*)"', text)
         m_date = re.search(r'"?dateAdded"?:\s*"([0-9-]+)"', ch)
         m_cat = re.search(r'"?category"?:\s*"([a-z0-9-]+)"', ch)
         if not (m_title and m_date):
@@ -61,7 +76,7 @@ def escape_html(s: str) -> str:
 def build_html(top5, today: str) -> str:
     rows = []
     for u in top5:
-        link = f"{SITE}/bruk/{u['id']}/"
+        link = f"{SITE}{TEXT['prefix']}/bruk/{u['id']}/"
         rows.append(f"""
       <tr>
         <td style="padding:16px 0;border-bottom:1px solid #e5e5e5;">
@@ -72,19 +87,19 @@ def build_html(top5, today: str) -> str:
             {escape_html(u['description'])}
           </p>
           <a href="{link}" style="color:#2563eb;text-decoration:none;font-size:13px;">
-            Les mer &rarr;
+            {TEXT['more']} &rarr;
           </a>
         </td>
       </tr>""")
     body = "".join(rows)
     return f"""<!DOCTYPE html>
-<html lang="nb">
+<html lang="{TEXT['lang']}">
 <body style="margin:0;padding:0;background:#f5f5f5;font-family:Arial,Helvetica,sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f5;padding:24px 0;">
     <tr><td align="center">
       <table width="560" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:8px;overflow:hidden;">
         <tr><td style="padding:24px 28px 8px;">
-          <h1 style="margin:0;font-size:20px;color:#111;">Ukens 5 use cases fra Agentverden</h1>
+          <h1 style="margin:0;font-size:20px;color:#111;">{TEXT['heading']}</h1>
           <p style="margin:8px 0 0;color:#666;font-size:13px;">{today} &middot; agentverden.no</p>
         </td></tr>
         <tr><td style="padding:0 28px;">
@@ -92,8 +107,8 @@ def build_html(top5, today: str) -> str:
           </table>
         </td></tr>
         <tr><td style="padding:20px 28px 28px;">
-          <a href="{SITE}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;
-             padding:10px 18px;border-radius:6px;font-size:14px;">Se alle use cases</a>
+          <a href="{SITE}{TEXT['prefix']}/" style="display:inline-block;background:#111;color:#fff;text-decoration:none;
+             padding:10px 18px;border-radius:6px;font-size:14px;">{TEXT['all']}</a>
         </td></tr>
       </table>
     </td></tr>

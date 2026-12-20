@@ -19,9 +19,9 @@ export function basePath(pathname: string): string {
   return pathname.startsWith("/en/") ? pathname.slice(3) : pathname;
 }
 
-// Sider som finnes på engelsk. Resten (e-bok, juridiske sider, innsending og
+// Sider som finnes på engelsk. Resten (juridiske sider, innsending og
 // sponsor) er bare på norsk inntil eieren har lest gjennom en engelsk versjon.
-const EN_PREFIXES = ["/bruk/", "/emner", "/agenter", "/nytt", "/verktoy", "/om", "/rss.xml"];
+const EN_PREFIXES = ["/bruk/", "/emner", "/agenter", "/nytt", "/verktoy", "/om", "/rss.xml", "/ebok"];
 
 export function hasEnglish(path: string): boolean {
   return path === "/" || EN_PREFIXES.some((p) => path.startsWith(p));

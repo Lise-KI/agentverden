@@ -19,7 +19,7 @@ Agentverden er en norsk katalog over bruksområder for AI-agenter, for privatper
 - Trafikk og e-postadresser først, penger senere.
 - Sponsor-siden skal skjules foreløpig.
 - Alt innhold skal være originalt norsk, ikke oversatt eller kopiert.
-- Unntak godkjent av eieren 20.12.2026: hver sak publiseres også på engelsk under /en/. Den engelske teksten skrives med egne ord ut fra den norske saken, aldri oversatt eller kopiert fra den engelske kilden. `npm run build` stopper hvis en sak mangler engelsk (scripts/check_english.mjs), og `npm run check:originality` sjekker at den engelske teksten ikke ligger for nær kilden (høyst 10 % felles 6-ordsfraser og under 12 like ord på rad). Juridiske sider, nyhetsbrev og e-bok finnes bare på norsk.
+- Unntak godkjent av eieren 20.12.2026: hver sak publiseres også på engelsk under /en/. Den engelske teksten skrives med egne ord ut fra den norske saken, aldri oversatt eller kopiert fra den engelske kilden. `npm run build` stopper hvis en sak mangler engelsk (scripts/check_english.mjs), og `npm run check:originality` sjekker at den engelske teksten ikke ligger for nær kilden (høyst 10 % felles 6-ordsfraser og under 12 like ord på rad). Nyhetsbrev og e-bok finnes også på engelsk (docs/ebook.en.md, egen Brevo-liste «Newsletter (English)», se docs/brevo-oppsett.md). Juridiske sider, innsending og sponsorsiden finnes bare på norsk.
 - «Agent» alene er tvetydig på norsk. Bruk «AI-agenter» i titler og meta-beskrivelser.
 
 ## Absolutte regler (overstyres bare av ny, eksplisitt beskjed fra eieren)

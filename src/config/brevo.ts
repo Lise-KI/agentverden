@@ -6,5 +6,10 @@ export const BREVO_FORM_ACTION =
 
 export const BREVO_SCRIPT = "https://sibforms.com/forms/end-form/build/main.js";
 
+// Engelsk skjema «E-book and newsletter (English)», liste «Newsletter (English)».
+// Tom til eieren har laget skjemaet i Brevo. Så lenge den er tom, vises ikke
+// påmeldingen på engelsk (vi sender aldri engelske påmeldinger til den norske listen).
+export const BREVO_FORM_ACTION_EN = "";
+
 // Midlertidig levering av e-boken (til Brevo kan sende bekreftelses-e-post).
 export const EBOOK_THANKS_PATH = "/ebok/takk/";
