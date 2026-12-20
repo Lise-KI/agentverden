@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { localePath, type Lang } from "@/i18n/lang";
+import { UI } from "@/i18n/ui";
 
 export type Recipe = {
   id: string;
@@ -26,10 +28,14 @@ function PromptText({ text }: { text: string }) {
 export default function RecipeBrowser({
   recipes,
   topics,
+  lang = "no",
 }: {
   recipes: Recipe[];
   topics: { slug: string; name: string }[];
+  lang?: Lang;
 }) {
+  const t = UI[lang].recipes;
+  const c = UI[lang].copy;
   const [topic, setTopic] = useState("alle");
   const [index, setIndex] = useState(0);
   const [status, setStatus] = useState("");
@@ -40,9 +46,9 @@ export default function RecipeBrowser({
   async function copy() {
     try {
       await navigator.clipboard.writeText(current.prompt);
-      setStatus("Kopiert. Lim inn i ChatGPT, Claude eller Gemini, og fyll inn det som er markert.");
+      setStatus(c.doneLong);
     } catch {
-      setStatus("Kunne ikke kopiere. Marker teksten og kopier selv.");
+      setStatus(c.failed);
     }
   }
 
@@ -51,9 +57,9 @@ export default function RecipeBrowser({
   return (
     <>
       <div className="section__head">
-        <h2>Prøv et eksempel nå</h2>
-        <div className="chips" role="group" aria-label="Velg emne">
-          {[{ slug: "alle", name: "Alle" }, ...topics].map((t) => (
+        <h2>{t.heading}</h2>
+        <div className="chips" role="group" aria-label={t.pickTopic}>
+          {[{ slug: "alle", name: t.all }, ...topics].map((t) => (
             <button
               key={t.slug}
               type="button"
@@ -72,7 +78,7 @@ export default function RecipeBrowser({
       </div>
 
       <div className="cookbook__body">
-        <ol className="recipe-index" aria-label="Eksempler med ferdig forslag">
+        <ol className="recipe-index" aria-label={t.index}>
           {pool.map((r, i) => (
             <li key={r.id}>
               <button
@@ -93,19 +99,19 @@ export default function RecipeBrowser({
         <div className="cookbook__cards">
           <article className="recipe" aria-live="polite">
             <h3>
-              <Link href={`/bruk/${current.id}`}>{current.title}</Link>
+              <Link href={localePath(lang, `/bruk/${current.id}`)}>{current.title}</Link>
             </h3>
             <dl className="recipe__facts">
               <div>
-                <dt>Emne</dt>
+                <dt>{t.topic}</dt>
                 <dd>{current.categoryName}</dd>
               </div>
               <div>
-                <dt>Brukt med</dt>
+                <dt>{t.usedWith}</dt>
                 <dd>{current.agentNames.join(", ")}</dd>
               </div>
               <div>
-                <dt>Kilde</dt>
+                <dt>{t.source}</dt>
                 <dd>{current.source}</dd>
               </div>
             </dl>
@@ -114,9 +120,9 @@ export default function RecipeBrowser({
             </p>
             <div className="recipe__actions">
               <button className="btn btn--primary" type="button" onClick={copy}>
-                Kopier forslaget
+                {c.button}
               </button>
-              <Link href={`/bruk/${current.id}`}>Les hele saken</Link>
+              <Link href={localePath(lang, `/bruk/${current.id}`)}>{t.readAll}</Link>
               <p className="recipe__status" aria-live="polite">
                 {status}
               </p>
@@ -125,7 +131,7 @@ export default function RecipeBrowser({
           {pool.length > 1 && (
             <div className="cookbook__more">
               <p className="cookbook__count">
-                Eksempel {(index % pool.length) + 1} av {pool.length}
+                {t.counter((index % pool.length) + 1, pool.length)}
               </p>
               <button
                 type="button"
@@ -135,7 +141,7 @@ export default function RecipeBrowser({
                   setStatus("");
                 }}
               >
-                Vis neste eksempel
+                {t.next}
               </button>
             </div>
           )}

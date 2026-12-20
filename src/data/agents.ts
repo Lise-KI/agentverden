@@ -3,6 +3,7 @@ export type Agent = {
   name: string;
   initials: string;
   count: number;
+  nameEn?: string; // bare der navnet er norsk
 };
 
 export const agents: Agent[] = [
@@ -18,5 +19,5 @@ export const agents: Agent[] = [
   { slug: "gemini", name: "Gemini", initials: "GE", count: 0 },
   { slug: "chatgpt", name: "ChatGPT", initials: "GP", count: 0 },
   { slug: "manus", name: "Manus", initials: "MA", count: 0 },
-  { slug: "egen-agent", name: "Egen agent", initials: "··", count: 0 },
+  { slug: "egen-agent", name: "Egen agent", nameEn: "Custom agent", initials: "··", count: 0 },
 ];

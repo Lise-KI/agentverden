@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties } from "react";
-import { sponsors } from "@/data/sponsors";
+import { sponsors, type Sponsor } from "@/data/sponsors";
+import type { Lang } from "@/i18n/lang";
 import Link from "next/link";
 
 // Fast sponsorbar nederst på skjermen, med uendelig CSS-marquee-rulling —
@@ -14,8 +15,15 @@ import Link from "next/link";
 // skjermstørrelse og uansett hvor mange reelle sponsorer det er — færre
 // gjentakelser trengs automatisk når det legges til flere reelle
 // sponsorer i src/data/sponsors.ts, ingen kodeendring nødvendig da.
-export default function SponsorBar() {
-  const items = sponsors.length > 0 ? sponsors : [];
+// Engelsk bunnbar: nyhetsbrevet og e-boka finnes bare på norsk.
+const sponsorsEn: Sponsor[] = [
+  { name: "agentverden.no", href: "/en/" },
+  { name: "New AI agent examples every week", href: "/en/nytt/", accent: true },
+];
+
+export default function SponsorBar({ lang = "no" }: { lang?: Lang }) {
+  const list = lang === "en" ? sponsorsEn : sponsors;
+  const items = list.length > 0 ? list : [];
   // Mål: minst ~12 "blokker" (sponsor + CTA) samlet, uavhengig av hvor
   // mange reelle sponsorer det er, så ett sett alltid dekker selv brede
   // skjermer (ultrawide/4K).

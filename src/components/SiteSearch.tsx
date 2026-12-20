@@ -3,21 +3,15 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useCases, hasPage } from "@/data/useCases";
-import { agents } from "@/data/agents";
-import { categories } from "@/data/categories";
-
-function agentName(slug: string) {
-  return agents.find((a) => a.slug === slug)?.name ?? slug;
-}
-
-function categoryName(slug: string) {
-  return categories.find((c) => c.slug === slug)?.name ?? slug;
-}
+import { agentName, categoryName, ucText } from "@/i18n/content";
+import { localePath, type Lang } from "@/i18n/lang";
+import { UI } from "@/i18n/ui";
 
 // Enkelt klient-søk mot alle use cases som faktisk har en egen side.
 // Ingen backend nødvendig — nettsiden bygges statisk, så dataene ligger
 // allerede i nettleseren.
-export default function SiteSearch() {
+export default function SiteSearch({ lang = "no" }: { lang?: Lang }) {
+  const t = UI[lang].search;
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -39,11 +33,12 @@ export default function SiteSearch() {
       ? useCases
           .filter(hasPage)
           .filter((u) => {
+            const text = ucText(u, lang);
             const haystack = [
-              u.title,
-              u.description,
-              ...u.agents.map(agentName),
-              categoryName(u.category),
+              text.title,
+              text.description,
+              ...u.agents.map((a) => agentName(a, lang)),
+              categoryName(u.category, lang),
             ]
               .join(" ")
               .toLowerCase();
@@ -72,29 +67,29 @@ export default function SiteSearch() {
             setOpen(true);
           }}
           onFocus={() => trimmed.length >= 2 && setOpen(true)}
-          placeholder="Søk, for eksempel «refusjon»"
-          aria-label="Søk i alle eksemplene"
+          placeholder={t.placeholder}
+          aria-label={t.aria}
         />
       </form>
       {open && trimmed.length > 0 && (
         <div className="search__results">
           {trimmed.length < 2 ? (
-            <p className="search__empty">Skriv minst 2 tegn for å søke.</p>
+            <p className="search__empty">{t.tooShort}</p>
           ) : results.length === 0 ? (
-            <p className="search__empty">Ingen treff for «{query.trim()}»</p>
+            <p className="search__empty">{t.none(query.trim())}</p>
           ) : (
             <ul>
               {results.map((u) => (
                 <li key={u.id}>
                   <Link
-                    href={`/bruk/${u.id}`}
+                    href={localePath(lang, `/bruk/${u.id}`)}
                     onClick={() => {
                       setOpen(false);
                       setQuery("");
                     }}
                   >
-                    <strong>{u.title}</strong>
-                    <span>{u.description}</span>
+                    <strong>{ucText(u, lang).title}</strong>
+                    <span>{ucText(u, lang).description}</span>
                   </Link>
                 </li>
               ))}

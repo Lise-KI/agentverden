@@ -159,6 +159,9 @@ a { text-underline-offset: 0.16em; }
 .site-nav { display: flex; gap: var(--space-md); margin-left: auto; }
 .site-nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
 .site-nav a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+.lang-switch { display: inline-flex; align-items: center; gap: var(--space-2xs, 0.35em); min-height: 44px; padding: 0 var(--space-sm); border: 1.5px solid var(--rule); border-radius: var(--radius-pill); color: var(--ink); font-size: var(--text-sm); font-weight: 700; text-decoration: none; transition: border-color var(--dur-short) var(--ease-out); }
+.lang-switch:hover { border-color: var(--muted); color: var(--ink); }
+.lang-switch__label { font-weight: 500; }
 
 /* Søk */
 .search { position: relative; width: 100%; }
@@ -396,6 +399,7 @@ a { text-underline-offset: 0.16em; }
   :root { --gutter: 16px; --section-gap: 64px; --gap-columns: 16px; }
   .site-header { position: relative; }
   .site-header .btn--small { display: none; }
+  .lang-switch__label { display: none; }
   .site-nav { gap: var(--space-sm); flex-wrap: wrap; }
   .recipe { padding: var(--space-lg); }
   .recipe__facts { grid-template-columns: minmax(0, 1fr); }

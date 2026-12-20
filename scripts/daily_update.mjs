@@ -9,7 +9,11 @@
 // JSON-fila: en liste med objekter: id, title, description, agents, category,
 // source, sourceDate, sourceUrl, whatTheyDid, howItWent, worthKnowing,
 // valgfritt promptTemplate og curatedFromListingUrl.
+// Påkrevd: "en" med engelsk title, description, whatTheyDid, howItWent,
+// worthKnowing (og promptTemplate hvis den norske har det), skrevet med egne
+// ord. Engelsk tekst som ligger for nær kildesiden, avvises (originality.mjs).
 import { execFileSync } from "node:child_process";
+import { englishText, fetchSourceText, overlap, tooClose } from "./originality.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -90,6 +94,7 @@ const knownIds = new Set([...beforeIds, ...pending.map((p) => p.id), ...log.runs
 const knownTitles = new Set(before.map((u) => norm(u.title)));
 const knownUrls = new Set([...before.map((u) => norm(u.sourceUrl)), ...pending.map((p) => norm(p.sourceUrl))].filter(Boolean));
 const TEXT = { title: 10, description: 60, whatTheyDid: 80, howItWent: 40, worthKnowing: 40, source: 2, sourceDate: 4 };
+const TEXT_EN = { title: 10, description: 60, whatTheyDid: 80, howItWent: 40, worthKnowing: 40 };
 const accepted = [];
 for (const raw of incoming) {
   const c = { ...raw };
@@ -106,6 +111,22 @@ for (const raw of incoming) {
   if (url && knownUrls.has(norm(c.sourceUrl))) why.push("kilden er brukt fra før");
   if (JSON.stringify(c).includes("'https'")) why.push("ødelagt lenke ('https')");
   if (!catSlugs.has(c.category)) why.push(`ukjent kategori '${c.category}'`);
+  // Engelsk versjon er påkrevd og skal være skrevet med egne ord.
+  const en = c.en && typeof c.en === "object" ? c.en : null;
+  if (!en) why.push("en (engelsk versjon) mangler");
+  else {
+    for (const [k, n] of Object.entries(TEXT_EN)) if (typeof en[k] !== "string" || en[k].trim().length < n) why.push(`en.${k} mangler/for kort`);
+    if (c.promptTemplate && !(typeof en.promptTemplate === "string" && en.promptTemplate.trim())) why.push("en.promptTemplate mangler");
+    if (url && !why.length) {
+      try {
+        const o = overlap(englishText(en), await fetchSourceText(c.sourceUrl));
+        if (tooClose(o)) why.push(`engelsk tekst ligger for nær kilden (${Math.round(o.share * 100)} % felles fraser, ${o.longestRun} like ord på rad); skriv om med egne ord`);
+        else report.notes.push(`${c.id}: originalitet OK (${Math.round(o.share * 100)} % felles fraser, lengste like rekke ${o.longestRun} ord)`);
+      } catch (e) {
+        report.notes.push(`${c.id}: kunne ikke hente kilden for originalitetssjekk (${e.message}); sjekk manuelt`);
+      }
+    }
+  }
   const agents = (Array.isArray(c.agents) ? c.agents : []).filter((a) => agentSlugs.has(a));
   if (why.length) { report.rejected.push({ id: c.id || null, title: c.title || null, why }); continue; }
   const uc = {
@@ -116,6 +137,11 @@ for (const raw of incoming) {
     curatedFrom: (c.curatedFrom || "agentusecases.ai").trim(),
     whatTheyDid: c.whatTheyDid.trim(), howItWent: c.howItWent.trim(), worthKnowing: c.worthKnowing.trim(),
     ...(typeof c.promptTemplate === "string" && c.promptTemplate.trim() ? { promptTemplate: c.promptTemplate.trim() } : {}),
+    en: {
+      title: en.title.trim(), description: en.description.trim(),
+      whatTheyDid: en.whatTheyDid.trim(), howItWent: en.howItWent.trim(), worthKnowing: en.worthKnowing.trim(),
+      ...(typeof en.promptTemplate === "string" && en.promptTemplate.trim() ? { promptTemplate: en.promptTemplate.trim() } : {}),
+    },
   };
   const meta = { id: uc.id, title: uc.title, category: uc.category, sourcePrimaryUrl: uc.sourceUrl, curatedFromListingUrl: c.curatedFromListingUrl || null };
   if (risky(uc)) {
@@ -177,8 +203,9 @@ try {
 for (const a of report.added) {
   const f = P(`out/bruk/${a.id}/index.html`);
   if (!fs.existsSync(f)) fail(`mangler side out/bruk/${a.id}/index.html etter build`);
+  if (!fs.existsSync(P(`out/en/bruk/${a.id}/index.html`))) fail(`mangler engelsk side out/en/bruk/${a.id}/index.html etter build`);
 }
-report.newPages = report.added.map((a) => `https://agentverden.no/bruk/${a.id}/`);
+report.newPages = report.added.flatMap((a) => [`https://agentverden.no/bruk/${a.id}/`, `https://agentverden.no/en/bruk/${a.id}/`]);
 
 // --- commit og trygg push ---
 const files = [UC, LOG, ...(report.pendingReview.length ? [PENDING] : [])];

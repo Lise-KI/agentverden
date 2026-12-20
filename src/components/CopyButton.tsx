@@ -1,8 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import type { Lang } from "@/i18n/lang";
+import { UI } from "@/i18n/ui";
 
-export default function CopyButton({ text }: { text: string }) {
+export default function CopyButton({ text, lang = "no" }: { text: string; lang?: Lang }) {
+  const t = UI[lang].copy;
   const [copied, setCopied] = useState(false);
   return (
     <button
@@ -18,7 +21,7 @@ export default function CopyButton({ text }: { text: string }) {
       }}
       className="btn btn--primary"
     >
-      {copied ? "Kopiert. Lim inn i ChatGPT, Claude eller Gemini" : "Kopier forslaget"}
+      {copied ? t.done : t.button}
     </button>
   );
 }

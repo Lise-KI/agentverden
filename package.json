@@ -9,7 +9,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "prebuild": "node scripts/check_english.mjs",
+    "check:english": "node scripts/check_english.mjs",
+    "check:originality": "node scripts/check_originality.mjs"
   },
   "dependencies": {
     "next": "^16.5.0",

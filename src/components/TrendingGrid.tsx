@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { UseCase } from "@/data/useCases";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import { loadVotes } from "@/components/VoteButton";
+import type { Lang } from "@/i18n/lang";
 
 // «Trender i dag» viser de to sakene med flest stemmer akkurat nå.
 // Siden er statisk, så første visning (og visning uten stemme-API) er de to
@@ -13,10 +14,12 @@ export default function TrendingGrid({
   candidates,
   fallbackIds,
   listClassName,
+  lang = "no",
 }: {
   candidates: UseCase[];
   fallbackIds: string[];
   listClassName?: string;
+  lang?: Lang;
 }) {
   const [votes, setVotes] = useState<Record<string, number> | null>(null);
 
@@ -44,5 +47,5 @@ export default function TrendingGrid({
       .slice(0, 2);
   }
 
-  return <UseCaseGrid items={items} listClassName={listClassName} />;
+  return <UseCaseGrid items={items} listClassName={listClassName} lang={lang} />;
 }
