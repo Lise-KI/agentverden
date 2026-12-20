@@ -10,7 +10,7 @@ import { agents } from "@/data/agents";
 import { categories } from "@/data/categories";
 import { useCases, hasPage, isReviewed } from "@/data/useCases";
 import { agentName, categoryText, ucText } from "@/i18n/content";
-import { BASE_URL, canonicalFor, localePath, schemaLang, type Lang } from "@/i18n/lang";
+import { BASE_URL, canonicalFor, localePath, schemaLang, type Lang, metaDescription } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
 const T = {
@@ -22,15 +22,15 @@ const T = {
     topicSchema: (n: string) => `${n}: eksempler på bruk av AI-agenter`,
     noneInTopic: "Ingen use cases registrert i dette emnet ennå.",
     agentsTitle: "Alle agenter",
-    agentsDesc: "Alle AI-agenter vi dekker på Agentverden.",
+    agentsDesc: "Alle AI-agentene vi dekker på Agentverden, som ChatGPT, Claude, Gemini og n8n, med ekte eksempler på hva folk bruker dem til.",
     agentsH1: "Agenter",
     agentsLead: "Se hva folk gjør med hver av AI-agentene vi følger med på.",
     agentDesc: (n: number, name: string) =>
-      `${n} eksempel${n === 1 ? "" : "er"} på ekte ting folk gjør med ${name}.`,
+      `${n} ${n === 1 ? "eksempel" : "eksempler"} på hva folk faktisk gjør med ${name}, forklart på norsk med tips til hvordan du kan prøve selv.`,
     agentCount: (n: number) => `${n} use case${n === 1 ? "" : "s"}`,
     noneForAgent: "Ingen use cases registrert for denne agenten ennå.",
     newsTitle: "Nytt",
-    newsDesc: "De nyeste use casene lagt til på Agentverden.",
+    newsDesc: "De nyeste eksemplene på hvordan folk bruker AI-agenter i hverdagen og på jobb, lagt til på Agentverden.",
     newsH1: "Nyeste use cases",
     newsLead: (n: number) => `Alle ${n} eksemplene, de nyeste først.`,
   },
@@ -42,11 +42,11 @@ const T = {
     topicSchema: (n: string) => `${n}: examples of using AI agents`,
     noneInTopic: "No examples in this topic yet.",
     agentsTitle: "All agents",
-    agentsDesc: "Every AI agent we cover on Agentverden.",
+    agentsDesc: "Every AI agent we cover on Agentverden, such as ChatGPT, Claude, Gemini and n8n, with real examples of what people use them for.",
     agentsH1: "Agents",
     agentsLead: "See what people do with each of the AI agents we follow.",
     agentDesc: (n: number, name: string) =>
-      `${n} real example${n === 1 ? "" : "s"} of what people do with ${name}.`,
+      `${n} real example${n === 1 ? "" : "s"} of what people actually do with ${name}, explained in plain language with tips for trying it yourself.`,
     agentCount: (n: number) => `${n} example${n === 1 ? "" : "s"}`,
     noneForAgent: "No examples for this agent yet.",
     newsTitle: "Latest",
@@ -109,7 +109,15 @@ export const topicParams = () => categories.map((c) => ({ slug: c.slug }));
 export function topicMetadata(slug: string, lang: Lang): Metadata {
   const c = categoryText(slug, lang);
   if (!c) return {};
-  return { title: c.name, description: c.description, alternates: canonicalFor(lang, `/emner/${slug}/`) };
+  const extra =
+    lang === "no"
+      ? "Konkrete eksempler på hvordan folk bruker AI-agenter til dette, forklart på norsk."
+      : "Real examples of how people use AI agents for this, explained in plain language.";
+  return {
+    title: c.name,
+    description: metaDescription(`${c.description} ${extra}`),
+    alternates: canonicalFor(lang, `/emner/${slug}/`),
+  };
 }
 
 export function TopicView({ slug, lang }: { slug: string; lang: Lang }) {

@@ -104,10 +104,10 @@ const h2Class = "text-lg font-semibold mt-8 mb-2 text-neutral-900";
 
 export function aboutMetadata(lang: Lang): Metadata {
   return lang === "no"
-    ? { title: "Om", description: "Hva Agentverden er, og hvorfor det finnes.", alternates: canonicalFor(lang, "/om/") }
+    ? { title: "Om", description: "Hva Agentverden er, hvorfor det finnes, og hvordan vi finner, sjekker og skriver om eksemplene på AI-agenter i bruk.", alternates: canonicalFor(lang, "/om/") }
     : {
         title: "About",
-        description: "What Agentverden is, and why it exists.",
+        description: "What Agentverden is, why it exists, and how we find, check and write up the examples of AI agents in use.",
         alternates: canonicalFor(lang, "/om/"),
       };
 }

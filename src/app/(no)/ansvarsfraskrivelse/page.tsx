@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Ansvarsfraskrivelse",
-  description: "Ansvarsfraskrivelse for innhold på Agentverden.",
+  description: "Ansvarsfraskrivelse for Agentverden: innholdet er generell informasjon om AI-agenter, ikke rådgivning, og funksjoner endrer seg raskt.",
   alternates: { canonical: "/ansvarsfraskrivelse/" },
 };
 
