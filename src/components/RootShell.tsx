@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Figtree, Rethink_Sans } from "next/font/google";
+import { Public_Sans } from "next/font/google";
 import SponsorBar from "@/components/SponsorBar";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -7,16 +7,11 @@ import { sunThemeScript } from "@/lib/sunTheme";
 import { BASE_URL, OG_IMAGE, htmlLang, localePath, ogLocale, type Lang } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
-const bodyFont = Figtree({
+// Én skrift for hele nettstedet. --font-display peker på samme skrift (se globals.css).
+const bodyFont = Public_Sans({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
-});
-
-const displayFont = Rethink_Sans({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["800"],
+  weight: ["400", "500", "600", "700"],
 });
 
 const TITLES: Record<Lang, string> = {
@@ -45,7 +40,7 @@ export default function RootShell({ lang, children }: { lang: Lang; children: Re
   return (
     <html
       lang={htmlLang[lang]}
-      className={`${bodyFont.variable} ${displayFont.variable} h-full antialiased`}
+      className={`${bodyFont.variable} h-full antialiased`}
       data-theme="light"
       // Skriptet under setter data-theme før React tar over.
       suppressHydrationWarning
