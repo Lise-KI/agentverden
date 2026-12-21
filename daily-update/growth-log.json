@@ -319,6 +319,29 @@
       "seoTaskToday": "(i) manuell SEO-gjennomgang",
       "seoTaskResult": "Jobben og nettsiden rettet 20.12: og:image, ekte lastmod, Organization/WebSite/BreadcrumbList, noindex,follow, 32 for korte beskrivelser utvidet. Ny skriptbasert sjekk av alle 99 sider; 49 nye adresser (bl.a. engelske) sendt til IndexNow.",
       "notes": "Tallene 47–50 fra 17.–20.12 var bot-påmeldinger (flyttet til listen Til gjennomgang), ikke ekte vekst; de radene ble aldri pushet. Dobbel bekreftelse på fra 20.12."
+    },
+    {
+      "date": "2026-12-21",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 105,
+        "sitemapUrls": 105,
+        "broken": 0,
+        "pagesWithProblems": 0,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 6,
+          "status": 200
+        }
+      },
+      "seoTaskToday": "(g) review-batch og sosiale medier",
+      "seoTaskResult": "Laget 5 nye review-batch-artikler og uke-51 sosial pakke.",
+      "notes": "Mandags-jobb fullført."
     }
   ]
 }
