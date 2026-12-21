@@ -2539,6 +2539,66 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-21",
+      "addedUseCases": [
+        {
+          "id": "ai-agent-gift-shopping-25-budget",
+          "title": "La en AI-agent handle en gave med et budsjett på 25 dollar",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://wiz.jock.pl/articles/ai-agent-shopping-experiment-real-money-2026/",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "digital-doorman-agent-cheap-vps",
+          "title": "Bygg en digital dørvakt-agent på en billig server",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://georgelarson.me/writing/2026-03-23-nullclaw-doorman/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [
+        {
+          "id": "run-coding-agents-medical-team-bugs",
+          "title": "Koding med AI-agenter som et medisinsk team for å fikse bugs",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.cockroachlabs.com/blog/experiment-running-hospital-code/",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "research-hotels-and-tax-docs-gemini-chrome",
+          "title": "Bruk Gemini i Chrome til å planlegge reiser og hente skattedokumenter",
+          "category": "reise-bestilling",
+          "sourcePrimaryUrl": "https://blog.imseankim.com/chrome-auto-browse-gemini-agentic-hotel-form-fill-google-io-2026/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
+        "n8n-epost-godkjenning"
+      ],
+      "trendingReplaced": [
+        "manage-homelab-calendar-and-job-search-with-an-agent",
+        "gemini-agent-hverdag"
+      ],
+      "selfApprovalChecks": {
+        "ai-agent-gift-shopping-25-budget": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "digital-doorman-agent-cheap-vps": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

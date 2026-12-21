@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "run-coding-agents-medical-team-bugs",
+    "title": "Koding med AI-agenter som et medisinsk team for å fikse bugs",
+    "description": "Lær hvordan Cockroach Labs bruker en pipeline av AI-agenter med roller som minner om et sykehus for å sikre trygg og høykvalitets koding.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "programvare-devops",
+    "source": "Cockroach Labs",
+    "sourceDate": "april 2026",
+    "sourceUrl": "https://www.cockroachlabs.com/blog/experiment-running-hospital-code/",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-21",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Cockroach Labs utviklet 'MOLT Sinai', en arbeidsflyt der AI-agenter fungerer som medisinsk personell. En 'Triage'-agent identifiserer problemet, en 'Fellow' legger en plan, en 'Review Attending' godkjenner planen, og en 'Discharge Nurse' utfører selve kodingen og testingen.",
+    "howItWent": "Systemet ble brukt over fem måneder for å håndtere tusenvis av linjer med kode. Det resulterte i over 1 200 vellykkede pull requests med kun 7 tilfeller der koden måtte rulles tilbake, noe som viser at strukturert kontroll kan gjøre agenter trygge for kritiske oppgaver.",
+    "worthKnowing": "Når man jobber med kritiske systemer som databaser, er ikke hastighet det viktigste, men kvalitet. Ved å tvinge agentene gjennom en strukturert 'sykehus-modell' med obligatorisk planlegging og kontroll, kan man redusere risikoen for kostbare feil drastisk.",
+    "en": {
+      "title": "Run coding agents like a medical team to fix bugs",
+      "description": "Learn how Cockroach Labs uses a pipeline of AI agents with hospital-inspired roles to ensure safe and high-quality code production.",
+      "whatTheyDid": "Cockroach Labs developed 'MOLT Sinai,' a workflow where AI agents act like medical staff. A 'Triage' agent identifies the issue, a 'Fellow' creates a plan, a 'Review Attending' approves it, and a 'Discharge Nurse' implements the code and testing.",
+      "howItWent": "The system was used over five months to handle thousands of lines of code. It resulted in over 1,200 successful pull requests with only 7 reverts, proving that structured control can make AI agents safe for critical tasks.",
+      "worthKnowing": "When working with critical systems like databases, speed isn't the priority—quality is. By forcing agents through a structured 'hospital model' with mandatory planning and reviews, you can drastically reduce the risk of costly errors."
+    },
+    "queuedAt": "2026-12-21",
+    "curatedFromListingUrl": null
+  },
+  {
+    "id": "research-hotels-and-tax-docs-gemini-chrome",
+    "title": "Bruk Gemini i Chrome til å planlegge reiser og hente skattedokumenter",
+    "description": "Se hvordan Gemini-agenten i nettleseren kan sammenligne hotelltilbud på tvers av mange sider og automatisk laste ned skattedokumenter.",
+    "agents": [
+      "gemini"
+    ],
+    "category": "reise-bestilling",
+    "source": "Sean Kim",
+    "sourceDate": "mai 2026",
+    "sourceUrl": "https://blog.imseankim.com/chrome-auto-browse-gemini-agentic-hotel-form-fill-google-io-2026/",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-21",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Ved å bruke 'Chrome auto browse'-funksjonen i Gemini, ble en bruker i stand til å søke etter hoteller i Lisboa med spesifikke kriterier på tvers av Booking, Expedia og Hyatt samtidig. Agenten klarte også å navigere inn i lønnssystemer som Gusto og ADP for å laste ned skattedokumenter som W-2 og 1099.",
+    "howItWent": "Hotell-søkene tok kun seks minutter og resulterte i en ryddig sammenligningstabell. Ved nedlasting av dokumenter klarte agenten å håndtere en tofaktor-autentisering (MFA) ved å pause og vente på brukerens inngripen, før den fortsatte jobben.",
+    "worthKnowing": "Det mest imponerende er ikke bare evnen til å søke, men evnen til å håndtere 'veggen' som MFA utgjør. At agenten kan pause, la brukeren logge inn, og så fortsette uten å starte forfra, gjør den praktisk for ekte arbeidsflyter.",
+    "en": {
+      "title": "Research hotels and pull tax documents with Gemini in Chrome",
+      "description": "See how the Gemini agent in your browser can compare hotel offers across multiple sites and automatically download tax documents.",
+      "whatTheyDid": "Using Chrome's 'auto browse' feature in Gemini, a user searched for hotels in Lisbon with specific criteria across Booking, Expedia, and Hyatt simultaneously. The agent also navigated into payroll portals like Gusto and ADP to download tax documents like W-2 and 1099.",
+      "howItWent": "The hotel research took just six minutes and produced a clean comparison table. When downloading documents, the agent successfully handled a two-factor authentication (MFA) challenge by pausing and waiting for user input before resuming.",
+      "worthKnowing": "The most impressive part is not just the search capability, but the ability to handle the 'MFA wall.' The fact that the agent can pause, let the user log in, and then continue without starting over makes it genuinely useful for real-world workflows."
+    },
+    "queuedAt": "2026-12-21",
+    "curatedFromListingUrl": null
+  }
+]

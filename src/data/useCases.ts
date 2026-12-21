@@ -38,6 +38,60 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "ai-agent-gift-shopping-25-budget",
+    "title": "La en AI-agent handle en gave med et budsjett på 25 dollar",
+    "description": "Se hvordan en agent kan navigere i nettbutikker, sammenligne produkter og fylle ut handlekurven for en billig gave.",
+    "agents": [
+      "chatgpt-agent"
+    ],
+    "category": "shopping-errend",
+    "source": "Pawel Jozefiak",
+    "sourceDate": "januar 2026",
+    "sourceUrl": "https://wiz.jock.pl/articles/ai-agent-shopping-experiment-real-money-2026/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-21",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Pawel Jozefiak ga en AI-agent tilgang til et virtuelt debetkort med 25 dollar. Agenten navigerte gjennom ulike nettbutikker, sammenlignet priser og anmeldelser, og fullførte hele prosessen frem til utsjekking for å finne den beste gaven innenfor budsjettet.",
+    "howItWent": "Selv om agenten klarte å finne produktet og fylle ut informasjonen, møtte den på 'den siste milen' med utfordringer som CAPTCHA-er og butikker som blokkerer automatiserte nettlesere, noe som hindret den i å fullføre selve kjøpet.",
+    "worthKnowing": "Dette eksperimentet viser at agenter er svært gode på research og sammenligning, men at 'den siste milen' (selve transaksjonen) fortsatt er en stor barriere på grunn av sikkerhetsmekanismer som er designet for å stoppe roboter.",
+    "en": {
+      "title": "Have an AI agent shop for a gift on a $25 budget",
+      "description": "See how an AI agent can navigate online stores, compare products, and fill out a shopping cart for an affordable gift.",
+      "whatTheyDid": "Pawel Jozefiak gave an AI agent access to a virtual debit card with $25. The agent browsed various online stores, compared prices and reviews, and worked its way all the way to the checkout to find the best gift within the budget.",
+      "howItWent": "While the agent successfully found the product and filled out the information, it hit the 'last mile' challenge with issues like CAPTCHAs and stores that block automated browsers, which prevented it from completing the final purchase.",
+      "worthKnowing": "This experiment shows that while agents are excellent at research and comparison, the 'last mile' (the actual transaction) remains a major hurdle due to security mechanisms designed to stop bots."
+    }
+  },
+  {
+    "id": "digital-doorman-agent-cheap-vps",
+    "title": "Bygg en digital dørvakt-agent på en billig server",
+    "description": "Lær hvordan du kan sette opp en offentlig AI-agent på en billig VPS som håndterer spørsmål fra besøkende og ruter komplekse oppgaver til en privat agent.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "programvare-devops",
+    "source": "George Larson",
+    "sourceDate": "mars 2026",
+    "sourceUrl": "https://georgelarson.me/writing/2026-03-23-nullclaw-doorman/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-21",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "George Larson satte opp en to-delt arkitektur: En offentlig agent ('nullclaw') som kjører på en billig VPS og hilser på besøkende, og en privat agent ('ironclaw') som har tilgang til e-post og kalender. Agentene kommuniserer via en privat IRC-kanal over Tailscale.",
+    "howItWent": "Ved å bruke 'tiered inference' (billigere modeller for enkle oppgaver og kraftigere modeller for komplekse oppgaver), klarte han å holde kostnadene nede på under 2 dollar per dag, samtidig som systemet forble svært responsivt og sikkert.",
+    "worthKnowing": "Nøkkelen til en vellykket agent-arkitektur er å skille mellom den offentlige 'fronten' og den private 'hjernen'. Ved å bruke billigere modeller for de enkle interaksjonene, kan du bygge et kraftig system som er økonomisk bærekraftig i det lange løp.",
+    "en": {
+      "title": "Build a digital doorman AI agent on a cheap server",
+      "description": "Learn how to set up a public AI agent on a cheap VPS that handles visitor inquiries and routes complex tasks to a private agent.",
+      "whatTheyDid": "George Larson set up a two-tier architecture: a public agent ('nullclaw') running on a cheap VPS to greet visitors, and a private agent ('ironclaw') with access to email and calendar. The agents communicate via a private IRC channel over Tailscale.",
+      "howItWent": "By using 'tiered inference' (cheaper models for simple tasks and more powerful models for complex ones), he kept costs under $2 per day while maintaining a highly responsive and secure system.",
+      "worthKnowing": "The key to a successful agent architecture is separating the public 'front end' from the private 'brain.' By using cheaper models for simple interactions, you can build a powerful system that is economically sustainable in the long run."
+    }
+  },
+  {
     "id": "personlig-helse-og-trening-agent-med-openclaw",
     "title": "Følg med på vekt, trening og restitusjon med en personlig agent",
     "description": "Se hvordan OpenClaw kan brukes som en personlig helse-tracker som logger mat, vekt og treningsøkter via WhatsApp.",
@@ -599,7 +653,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Arbeidsflyten var så effektiv at en relevant jobbmulighet ble funnet bare én dag etter at den ble lagt ut, noe som resulterte i et konkret jobbtilbud til brukeren.",
     "worthKnowing": "Agenter som kombinerer flere verktøy (som kalender, e-post og server-tilgang) kan fungere som en helhetlig assistent som håndterer komplekse, kjedede oppgaver over tid.",
     "promptTemplate": "Søk [jobb-portaler eller nettsider] to ganger i uken etter roller som matcher [jobbtitler, sted, senioritet, krav] og send meg de nye oppføringene fra de siste dagene med et kort sammendrag av passform. For de jeg markerer som interessante, skriv et skreddersydd søknadsbrev og en liste over samtalepunkter basert på min CV ved [filbane]. Overvåk også min kalender [kalender] og varsle om konflikter eller ledige hull.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Manage a home server, calendar, and job search with an AI agent",
       "description": "A user uses OpenClaw to automate home server management, calendar tasks, and job hunting. Running this workflow twice a week helped them find a job opening just one day after it was posted, leading to a job offer.",
@@ -892,7 +946,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent completed the task in about 20 seconds without any errors. Additionally, the AI agent was used to find vendors for birthday parties and negotiate prices via email.",
       "worthKnowing": "For these types of tasks, it is essential that the AI agent can read attachments like PDFs and has access to your calendar. It is also wise to require the AI agent to show you what it has found before it sends out any invitations.",
       "promptTemplate": "I am going to give you some household tasks. First, read through the attached [school email or PDF] and add all dates for holidays or early dismissals to my Google Calendar. Also, invite [partner's email] to these events. Next, find [number] vendors for [task, e.g., a birthday party] near [city], email them to check availability and pricing, and create a list of their responses and potential options. Show me all email drafts and invitations before you send them, and wait for my approval."
-    }
+    },
+    "trending": true
   },
   {
     "id": "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot",
@@ -2620,7 +2675,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Use Gemini to sort emails, send morning summaries, and book tables",
       "description": "The Gemini AI agent and Gemini Spark can organize your inbox, draft replies, provide daily summaries, and make restaurant reservations. Actions involving messaging, purchases, or form submissions require your manual confirmation. Spark requires a subscription and is limited to users aged 18 or older."
@@ -2745,7 +2800,8 @@ export const useCases: UseCase[] = [
     "en": {
       "title": "Reply to emails with AI, but approve every response via Telegram first",
       "description": "An n8n template monitors your inbox to identify emails needing replies and drafts responses. You receive a preview on Telegram, and nothing is sent until you give your approval. Pending requests expire automatically after five minutes."
-    }
+    },
+    "trending": true
   },
   {
     "id": "n8n-personlig-assistent",
