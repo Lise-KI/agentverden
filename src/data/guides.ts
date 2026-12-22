@@ -71,7 +71,7 @@ export const guides: Guide[] = [
       description:
         "En AI-agent gjør oppgaver for deg i stedet for bare å svare. Her er forskjellen på en AI-assistent og en AI-agent, ekte eksempler og hvordan du beholder kontrollen.",
       lead:
-        "En AI-agent er et AI-program som får et mål og selv utfører stegene for å nå det: den leser, klikker, fyller ut og sjekker, og kommer tilbake til deg når den trenger et ja.",
+        "En AI-agent, også kalt KI-agent, er et AI-program som får et mål og selv utfører stegene for å nå det: den leser, klikker, fyller ut og sjekker, og kommer tilbake til deg når den trenger et ja.",
       sections: [
         {
           heading: "Kort fortalt",
@@ -748,6 +748,13 @@ export const guides: Guide[] = [
           after: ["Du kan også følge med på en oppgave fra mobilen, svare på spørsmål fra Claude og styre arbeidet underveis."],
         },
         {
+          heading: "Claude Cowork eller Claude Code?",
+          paragraphs: [
+            "Begge bygger på den samme agent-teknologien fra Anthropic, men er laget for ulike jobber. Claude Code er for programmering og brukes gjerne fra terminalen, der den leser og endrer kode. Cowork er for vanlig kontorarbeid og krever ingen terminal: research, dokumenter, regneark, presentasjoner og faste rutineoppgaver.",
+            "Skal du bygge eller endre et program, velg [Claude Code](/agenter/claude-code/). Skal du få gjort en oppgave med filer, nettsøk og apper du allerede bruker, er Cowork riktig sted å starte. Ingen av dem følger med gratisversjonen av Claude.",
+          ],
+        },
+        {
           heading: "Hva folk faktisk bruker det til",
           paragraphs: [
             "Anthropic har gått gjennom 1,2 millioner Cowork-økter. Den største gruppen var rutinearbeid rundt selve jobben, som rapporter, sjekklister og regneark (33,4 prosent). Deretter fulgte utkast til tekst og presentasjoner (16,4 prosent) og research (6,4 prosent).",
@@ -805,7 +812,7 @@ export const guides: Guide[] = [
     },
     en: {
       title: "Claude Cowork use cases: what it is and what people do with it",
-      seoTitle: "Claude Cowork use cases: what people actually use it for",
+      seoTitle: "What is Claude Cowork? Use cases and Cowork vs Code",
       description:
         "What Claude Cowork is, which plans include it, how to start and what people actually use it for, based on Anthropic's data, with tips for safe use.",
       lead:
@@ -827,6 +834,13 @@ export const guides: Guide[] = [
             "Recurring jobs on a schedule, like a summary of new team messages every weekday morning once Slack is connected.",
           ],
           after: ["Tasks also show up on your phone, so you can check progress, answer Claude's questions and steer the work while you are away."],
+        },
+        {
+          heading: "Claude Cowork vs Claude Code",
+          paragraphs: [
+            "Both run on the same agent technology from Anthropic, but they are aimed at different work. Claude Code is for software: it is typically used from a terminal, where it reads and edits code. Cowork needs no terminal and is built for knowledge work such as research, documents, spreadsheets, presentations and recurring chores.",
+            "If you are building or changing software, pick [Claude Code](/agenter/claude-code/). If you want a task done with files, web search and the apps you already use, start with Cowork. Neither is included in Claude's free tier.",
+          ],
         },
         {
           heading: "What people actually use it for",
