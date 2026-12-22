@@ -4,24 +4,25 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import AgentIcon from "@/components/AgentIcon";
 import JsonLd from "@/components/JsonLd";
+import { pageLd } from "@/lib/pageLd";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import UseCaseGrid from "@/components/UseCaseGrid";
-import { agents } from "@/data/agents";
+import { agents, agentSeo } from "@/data/agents";
 import { categories } from "@/data/categories";
 import { useCases, hasPage, isReviewed } from "@/data/useCases";
 import { agentName, categoryText, ucText } from "@/i18n/content";
-import { BASE_URL, canonicalFor, localePath, schemaLang, type Lang, metaDescription } from "@/i18n/lang";
+import { BASE_URL, canonicalFor, localePath, pageTitle, schemaLang, type Lang, metaDescription } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
 const T = {
   no: {
     topicsTitle: "Alle emner",
-    topicsDesc: "Alle emnekategorier for AI-agent-use cases på Agentverden.",
+    topicsDesc: "Finn ekte eksempler på bruk av AI-agenter etter tema: hus og hverdag, penger, jobb, reise, innhold og mer. Forklart på norsk.",
     topicsH1: "Emner",
     topicsLead: "Finn eksempler etter hva du vil ha hjelp til.",
     topicSchema: (n: string) => `${n}: eksempler på bruk av AI-agenter`,
     noneInTopic: "Ingen use cases registrert i dette emnet ennå.",
-    agentsTitle: "Alle agenter",
+    agentsTitle: "AI-verktøy og AI-assistenter med eksempler",
     agentsDesc: "Alle AI-agentene vi dekker på Agentverden, som ChatGPT, Claude, Gemini og n8n, med ekte eksempler på hva folk bruker dem til.",
     agentsH1: "Agenter",
     agentsLead: "Se hva folk gjør med hver av AI-agentene vi følger med på.",
@@ -33,6 +34,9 @@ const T = {
     newsDesc: "De nyeste eksemplene på hvordan folk bruker AI-agenter i hverdagen og på jobb, lagt til på Agentverden.",
     newsH1: "Nyeste use cases",
     newsLead: (n: number) => `Alle ${n} eksemplene, de nyeste først.`,
+    examplesH2: "Eksempler",
+    agentH2: (name: string) => `Eksempler med ${name}`,
+    allH2: "Alle eksempler",
   },
   en: {
     topicsTitle: "All topics",
@@ -41,7 +45,7 @@ const T = {
     topicsLead: "Find examples by what you want help with.",
     topicSchema: (n: string) => `${n}: examples of using AI agents`,
     noneInTopic: "No examples in this topic yet.",
-    agentsTitle: "All agents",
+    agentsTitle: "AI agents and assistants: real use cases",
     agentsDesc: "Every AI agent we cover on Agentverden, such as ChatGPT, Claude, Gemini and n8n, with real examples of what people use them for.",
     agentsH1: "Agents",
     agentsLead: "See what people do with each of the AI agents we follow.",
@@ -53,6 +57,9 @@ const T = {
     newsDesc: "The newest examples of AI agents in use, added to Agentverden.",
     newsH1: "Latest examples",
     newsLead: (n: number) => `All ${n} examples, newest first.`,
+    examplesH2: "Examples",
+    agentH2: (name: string) => `${name} use cases`,
+    allH2: "All examples",
   },
 };
 
@@ -80,6 +87,7 @@ export function TopicsView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main>
+        <JsonLd data={pageLd({ lang, path: "/emner/", name: t.topicsH1, description: t.topicsDesc, type: "CollectionPage" })} />
         <header className="page-head">
           <h1>{t.topicsH1}</h1>
           <p>{t.topicsLead}</p>
@@ -149,6 +157,7 @@ export function TopicView({ slug, lang }: { slug: string; lang: Lang }) {
           <p>{category.description}</p>
           <p className="shelf__count">{UI[lang].examples(items.length)}</p>
         </header>
+        <h2 className="visually-hidden">{t.examplesH2}</h2>
         {items.length > 0 ? (
           <UseCaseGrid items={items} lang={lang} />
         ) : (
@@ -175,6 +184,7 @@ export function AgentsView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main>
+        <JsonLd data={pageLd({ lang, path: "/agenter/", name: t.agentsH1, description: t.agentsDesc, type: "CollectionPage" })} />
         <header className="page-head">
           <h1>{t.agentsH1}</h1>
           <p>{t.agentsLead}</p>
@@ -207,8 +217,10 @@ export function agentMetadata(slug: string, lang: Lang): Metadata {
   if (!agent) return {};
   const n = useCases.filter((u) => u.agents.includes(slug)).length;
   return {
-    title: agentName(slug, lang),
-    description: T[lang].agentDesc(n, agentName(slug, lang)),
+    title: pageTitle(agentSeo[slug]?.[lang].title ?? agentName(slug, lang)),
+    description: metaDescription(
+      `${agentSeo[slug]?.[lang].lead ?? ""} ${T[lang].agentDesc(n, agentName(slug, lang))}`,
+    ),
     alternates: canonicalFor(lang, `/agenter/${slug}/`),
   };
 }
@@ -242,8 +254,10 @@ export function AgentView({ slug, lang }: { slug: string; lang: Lang }) {
             <AgentIcon slug={agent.slug} size={44} />
             {name}
           </h1>
+          {agentSeo[slug] && <p>{agentSeo[slug][lang].lead}</p>}
           <p className="shelf__count">{t.agentCount(items.length)}</p>
         </header>
+        <h2 className="section-title">{t.agentH2(name)}</h2>
         {items.length > 0 ? (
           <UseCaseGrid items={items} lang={lang} />
         ) : (
@@ -275,10 +289,12 @@ export function NewsView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main>
+        <JsonLd data={pageLd({ lang, path: "/nytt/", name: t.newsH1, description: t.newsDesc, type: "CollectionPage" })} />
         <header className="page-head">
           <h1>{t.newsH1}</h1>
           <p>{t.newsLead(sorted.length)}</p>
         </header>
+        <h2 className="visually-hidden">{t.allH2}</h2>
         <UseCaseGrid items={sorted} lang={lang} />
       </main>
     </div>

@@ -9,7 +9,8 @@ import CopyButton from "@/components/CopyButton";
 import AgentIcon from "@/components/AgentIcon";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import { agentName, articleFor, categoryText, sourceDate, ucText } from "@/i18n/content";
-import { BASE_URL, OG_IMAGE, canonicalFor, localePath, metaDescription, schemaLang, type Lang } from "@/i18n/lang";
+import { seoTitle } from "@/data/seoTitles";
+import { BASE_URL, OG_IMAGE, canonicalFor, localePath, metaDescription, pageTitle, schemaLang, type Lang } from "@/i18n/lang";
 import { UI } from "@/i18n/ui";
 
 const T = {
@@ -52,7 +53,7 @@ export function articleMetadata(slug: string, lang: Lang): Metadata {
   if (!item || !hasPage(item)) return {};
   const text = ucText(item, lang);
   return {
-    title: text.title,
+    title: pageTitle(seoTitle(slug, lang) ?? text.title),
     description: metaDescription(articleFor(slug, lang)?.lead ?? text.description),
     alternates: canonicalFor(lang, `/bruk/${slug}/`),
     // Ikke gjennomgått av eier ennå: holdes utenfor søkemotorer, men

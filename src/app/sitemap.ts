@@ -20,7 +20,7 @@ function entry(path: string, date?: string): MetadataRoute.Sitemap {
   const base = lastModified ? { lastModified } : {};
   if (!hasEnglish(path)) return [{ url: no, ...base }];
   const en = `${BASE_URL}${localePath("en", path)}`;
-  const alternates = { languages: { nb: no, en, "x-default": no } };
+  const alternates = { languages: { nb: no, en, "x-default": en } };
   return [
     { url: no, ...base, alternates },
     { url: en, ...base, alternates },

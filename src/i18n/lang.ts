@@ -45,6 +45,13 @@ export function metaDescription(text: string, max = 158): string {
   return `${(at > 80 ? cut.slice(0, at) : cut).replace(/[\s,.;:–-]+$/, "")}…`;
 }
 
+// Sidetittel til søkeresultater. Google viser rundt 60 tegn, så
+// « · Agentverden» legges bare på når det er plass til det.
+const SUFFIX = " · Agentverden";
+export function pageTitle(title: string): string | { absolute: string } {
+  return title.length + SUFFIX.length <= 60 ? title : { absolute: title };
+}
+
 // hreflang-lenker til metadata: begge språk peker på hverandre.
 export function languageAlternates(path: string) {
   const p = path.endsWith("/") || path.endsWith(".xml") ? path : `${path}/`;
@@ -53,7 +60,9 @@ export function languageAlternates(path: string) {
     languages: {
       nb: p,
       en: localePath("en", p),
-      "x-default": p,
+      // Besøkende som verken leser norsk eller har engelsk som eget språk,
+      // får den engelske versjonen.
+      "x-default": localePath("en", p),
     },
   };
 }

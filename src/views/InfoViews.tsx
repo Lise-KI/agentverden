@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { toolRecommendations } from "@/data/toolRecommendations";
 import { toolText } from "@/i18n/content";
 import { canonicalFor, localePath, type Lang } from "@/i18n/lang";
+import JsonLd from "@/components/JsonLd";
+import { pageLd } from "@/lib/pageLd";
 
 const TOOLS = {
   no: {
@@ -47,6 +49,7 @@ export function ToolsView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main>
+        <JsonLd data={pageLd({ lang, path: "/verktoy/", name: t.title, description: t.desc })} />
         <header className="page-head">
           <h1>{t.title}</h1>
           <p>{t.lead}</p>
@@ -117,6 +120,7 @@ export function AboutView({ lang }: { lang: Lang }) {
     return (
       <div className="container page">
         <main className="max-w-2xl space-y-4 text-neutral-700">
+          <JsonLd data={pageLd({ lang, path: "/om/", name: "About Agentverden", type: "AboutPage" })} />
           <h1 className="heading-stripe text-4xl sm:text-5xl mb-6 text-neutral-900">About Agentverden</h1>
           <p>
             Agentverden is a hand-picked collection of real things people do with AI agents. We look
@@ -155,6 +159,7 @@ export function AboutView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main className="max-w-2xl space-y-4 text-neutral-700">
+        <JsonLd data={pageLd({ lang, path: "/om/", name: "Om Agentverden", type: "AboutPage" })} />
         <h1 className="heading-stripe text-4xl sm:text-5xl mb-6 text-neutral-900">Om Agentverden</h1>
         <p>
           Agentverden er en kuratert katalog over ekte ting folk gjør med AI-agenter — samlet fra X,

@@ -27,7 +27,7 @@ export function rootMetadata(lang: Lang): Metadata {
     metadataBase: new URL(BASE_URL),
     alternates: {
       canonical: localePath(lang, "/"),
-      languages: { nb: "/", en: "/en/", "x-default": "/" },
+      languages: { nb: "/", en: "/en/", "x-default": "/en/" },
       types: { "application/rss+xml": `${BASE_URL}${localePath(lang, "/rss.xml")}` },
     },
     openGraph: { type: "website", locale: ogLocale[lang], siteName: "Agentverden", images: [OG_IMAGE] },

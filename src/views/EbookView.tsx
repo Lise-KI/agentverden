@@ -3,6 +3,8 @@ import Link from "next/link";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import { loadEbok } from "@/lib/ebok";
 import { canonicalFor, localePath, type Lang } from "@/i18n/lang";
+import JsonLd from "@/components/JsonLd";
+import { pageLd } from "@/lib/pageLd";
 
 const T = {
   no: {
@@ -65,6 +67,7 @@ export function EbookView({ lang }: { lang: Lang }) {
   return (
     <div className="container page">
       <main className="hero__inner" style={{ paddingBlock: 0 }}>
+        <JsonLd data={pageLd({ lang, path: "/ebok/", name: T[lang].metaTitle, description: T[lang].metaDesc })} />
         <div className="hero__text">
           <h1 className="heading-stripe" style={{ fontSize: "clamp(2.25rem, 4vw + 0.5rem, 3.75rem)", maxWidth: "16ch" }}>
             {title}
