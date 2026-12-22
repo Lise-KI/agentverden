@@ -3,6 +3,29 @@ import type { Article } from "@/data/articles";
 // Engelske versjoner av de lange artiklene i articles.ts, med samme nøkler.
 // Skrevet med egne ord fra den norske artikkelen, ikke oversatt fra kilden.
 export const articlesEn: Record<string, Article> = {
+  "finn-gyldige-kuponger-automatisk": {
+    "lead": "A blogger let ChatGPT's agent mode work through a coupon site by itself and came back with a clean list of deals that were still valid.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "The task was simple to describe and tedious to do: go through a coupon site for the hair salon chain Great Clips, keep only the coupons that applied in Austin, Texas, and skip anything expired or flagged as no longer available."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "The agent opened the coupon pages one by one, read each expiry date and dropped the duplicates. It ended up with roughly 50 working coupons, a job the blogger reckoned would have eaten more than an hour by hand."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Repetitive checking across many near-identical pages is a good fit for an AI agent. Ask it to list every link it checked so you can verify the result, and never let it type in your name, email or payment details."
+        ]
+      }
+    ]
+  },
   "personlig-helse-og-trening-agent-med-openclaw": {
     "lead": "See how OpenClaw can work as a personal health tracker that logs meals, weight and training sessions through WhatsApp.",
     "sections": [

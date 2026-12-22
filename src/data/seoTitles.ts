@@ -4,6 +4,9 @@
 import type { Lang } from "@/i18n/lang";
 
 export const seoTitles: Record<string, Partial<Record<Lang, string>>> = {
+  "finn-gyldige-kuponger-automatisk": {
+    no: "Finn gyldige rabattkuponger med en AI-agent",
+  },
   "chatgpt-hverdagsbruk": {
     no: "Hva folk bruker ChatGPT til: råd, informasjon og skriving",
     en: "ChatGPT use cases: what people actually use it for",

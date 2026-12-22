@@ -6,6 +6,29 @@ export type Article = { lead: string; sections: ArticleSection[] };
 // ikke inneholde opplysninger som ikke står i kildene.
 // Nøkkelen er id-en til use caset i useCases.ts.
 export const articles: Record<string, Article> = {
+  "finn-gyldige-kuponger-automatisk": {
+    "lead": "Se hvordan ChatGPTs agentmodus gikk gjennom en kupongside på egen hånd og laget en ren liste over rabatter som faktisk var gyldige.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "En blogger ga ChatGPT Agent Mode i oppdrag å gå gjennom et nettsted med kuponger for frisørkjeden Great Clips. Agenten skulle finne kupongene som gjaldt i Austin i Texas, og hoppe over alt som var utgått eller merket med at tilbudet var over."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Agenten åpnet hver kupongside for seg, sjekket utløpsdatoen og fjernet duplikater. Resultatet ble en ferdig liste med rundt 50 aktive kuponger. Ifølge bloggeren ville det tatt over en time å gjøre det samme for hånd."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Oppgaver der du må åpne mange like sider og sjekke det samme på hver, passer godt for en AI-agent. Be den liste opp lenkene den har sjekket, så du kan kontrollere resultatet selv, og la den aldri fylle inn navn, e-post eller betalingsopplysninger."
+        ]
+      }
+    ]
+  },
   "personlig-helse-og-trening-agent-med-openclaw": {
     "lead": "Se hvordan OpenClaw kan brukes som en personlig helse-tracker som logger mat, vekt og treningsøkter via WhatsApp.",
     "sections": [
