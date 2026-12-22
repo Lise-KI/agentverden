@@ -58,6 +58,32 @@ const SRC_COWORK_MERGE = {
   checked: CHECKED,
 };
 
+const SRC_OAI_CHECKOUT = {
+  label: { no: "Buy it in ChatGPT (openai.com, 29.09.2025)", en: "Buy it in ChatGPT (openai.com, 29 Sep 2025)" },
+  url: "https://openai.com/index/buy-it-in-chatgpt/",
+  checked: CHECKED,
+};
+const SRC_OAI_DISCOVERY = {
+  label: { no: "Powering product discovery in ChatGPT (openai.com, 24.03.2026)", en: "Powering product discovery in ChatGPT (openai.com, 24 Mar 2026)" },
+  url: "https://openai.com/index/powering-product-discovery-in-chatgpt/",
+  checked: CHECKED,
+};
+const SRC_VIPPS_SHOP = {
+  label: { no: "Vipps gir KI-shopping fast plass (pressemelding, 08.09.2026)", en: "Vipps makes AI shopping permanent (press release in Norwegian, 8 Sep 2026)" },
+  url: "https://kommunikasjon.ntb.no/pressemelding/19054936/vipps-gir-ki-shopping-fast-plass?lang=no",
+  checked: CHECKED,
+};
+const SRC_VIPPS_DEV = {
+  label: { no: "Vipps MobilePay: Agentic commerce (utviklerdokumentasjon)", en: "Vipps MobilePay: Agentic commerce (developer docs)" },
+  url: "https://developer.vippsmobilepay.com/docs/APIs/agentic-commerce/",
+  checked: CHECKED,
+};
+const SRC_NB_AGENTS = {
+  label: { no: "Norges Bank: Er vi klare for at KI-agenter betaler for oss? (01.10.2026)", en: "Norges Bank: Are we ready for AI agents to pay for us? (in Norwegian, 1 Oct 2026)" },
+  url: "https://www.norges-bank.no/bankplassen/arkiv/2026/er-vi-klare-for-at-ki-agenter-betaler-for-oss/",
+  checked: CHECKED,
+};
+
 export const guides: Guide[] = [
   /* ------------------------------------------------------------------ */
   {
@@ -893,6 +919,141 @@ export const guides: Guide[] = [
         {
           q: "What are good first Claude Cowork use cases?",
           a: "Start with something low-risk that takes you an hour by hand: a research summary, turning notes into a report, or cleaning up a spreadsheet. Check the result before relying on it.",
+        },
+      ],
+    },
+  },
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "agentisk-handel",
+    published: CHECKED,
+    updated: CHECKED,
+    agents: ["chatgpt-agent", "chatgpt", "egen-agent", "grok-bot"],
+    sources: [SRC_OAI_CHECKOUT, SRC_OAI_DISCOVERY, SRC_VIPPS_SHOP, SRC_VIPPS_DEV, SRC_NB_AGENTS],
+    no: {
+      title: "Agentisk handel: hva AI-agenter kan kjøpe for deg",
+      seoTitle: "Agentisk handel forklart: hva AI-agenter kan kjøpe",
+      description:
+        "Hva er agentisk handel? En forklaring for vanlige forbrukere: hva AI-agenter faktisk klarer å finne og kjøpe i dag, ekte forsøk og hvordan du handler trygt.",
+      lead:
+        "Agentisk handel betyr at en AI-agent finner, sammenligner og i noen tilfeller kjøper varer for deg. Det meste du leser om temaet er skrevet for nettbutikker. Her er det samme forklart for deg som kunde.",
+      sections: [
+        {
+          heading: "Kort forklart",
+          paragraphs: [
+            "I vanlig netthandel søker du, sammenligner og betaler selv. I agentisk handel gir du en [AI-agent](/guider/hva-er-en-ai-agent/) et mål, for eksempel «finn en gave under 300 kroner til en tiåring som liker fotball», og agenten gjør jobben med å lete og sammenligne. Noen ganger kan den også legge varen i handlekurven og betale, innenfor grenser du har satt.",
+            "Det er særlig det siste steget, betalingen, som er nytt og som banker, betalingsselskaper og nettbutikker nå bygger løsninger for.",
+          ],
+        },
+        {
+          heading: "Hva som finnes i dag",
+          paragraphs: ["Sjekket på kildene nederst 22. desember 2026:"],
+          list: [
+            "ChatGPT: I september 2025 lanserte OpenAI kjøp direkte i chatten i USA, først fra Etsy-selgere og én vare om gangen. I mars 2026 skrev OpenAI at den første versjonen ikke var fleksibel nok. Nå får butikkene bruke sin egen kasse, mens ChatGPT konsentrerer seg om å hjelpe deg å finne produktene.",
+            "Vipps: Fra september 2026 er Vipps sin shoppe-assistent en fast del av appen. Den hjelper deg å finne og sammenligne produkter med data fra PriceRunner, men selve kjøpet skjer fortsatt i nettbutikken. Vipps har også utviklerdokumentasjon for betaling i chat og AI-assistenter, merket som under utvikling.",
+            "Egne agenter og nettleseragenter: Verktøy som ChatGPT sin agentmodus kan bla i nettbutikker for deg. I praksis stopper de ofte ved kassen, som eksemplene under viser.",
+          ],
+        },
+        {
+          heading: "Ekte forsøk",
+          paragraphs: [
+            "Den største hindringen er den siste meteren. En AI-agent fikk 25 dollar på et virtuelt kort for å kjøpe en gave. Den fant varer og kom helt til kassen, men CAPTCHA-er og butikker som stenger ute automatiske nettlesere stoppet kjøpet. Agenter er derimot gode på det kjedelige forarbeidet, som å gå gjennom mange kupongsider og bare beholde de som er gyldige.",
+          ],
+          examples: ["ai-agent-gift-shopping-25-budget", "finn-gyldige-kuponger-automatisk", "chatgpt-agent-reise", "grok-bot-booking"],
+        },
+        {
+          heading: "Slik handler du trygt med en AI-agent",
+          list: [
+            "La agenten finne og sammenligne, og betal selv. Det gir deg mest av gevinsten med minst risiko.",
+            "Skal agenten betale, bruk et virtuelt kort eller en betalingsmåte med lav grense, og aldri hovedkortet ditt.",
+            "Be om lenker til produktene og prisene den har funnet, så du kan sjekke selv.",
+            "Se over handlekurven før du betaler: forhåndsavkryssede tillegg, dyrere frakt og abonnement som følger med.",
+            "Ikke gi agenten passord, BankID eller kortnummer i chatten.",
+          ],
+          after: [
+            "Norges Bank peker på det samme i et blogginnlegg fra oktober 2026: dagens betalingsløsninger er laget for mennesker som godkjenner hvert kjøp selv. Brukerne må kunne sette grenser for beløp, mottakere og kjøpsvilkår før agenter kan handle fritt.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Hva er agentisk handel?",
+          a: "Netthandel der en AI-agent gjør hele eller deler av jobben for deg: finner varer, sammenligner pris og kvalitet, og i noen tilfeller kjøper innenfor grenser du har satt.",
+        },
+        {
+          q: "Kan ChatGPT kjøpe ting for meg?",
+          a: "ChatGPT kan hjelpe deg å finne og sammenligne produkter. Per 22. desember 2026 skjer kjøpet som regel i butikkens egen kasse. Kjøp direkte i chatten ble lansert i USA i 2025, men OpenAI har siden lagt mer vekt på produktsøk.",
+        },
+        {
+          q: "Kan jeg handle med KI i Vipps?",
+          a: "Vipps har en shoppe-assistent i appen som hjelper deg å finne og sammenligne produkter. Kjøpet skjer fortsatt i nettbutikken.",
+        },
+        {
+          q: "Er det trygt å la en AI-agent betale?",
+          a: "Det kommer an på løsningen. Det tryggeste i dag er å la agenten finne og sammenligne, og betale selv. Skal agenten betale, bruk et kort med lav grense og sjekk handlekurven før kjøpet.",
+        },
+      ],
+    },
+    en: {
+      title: "Agentic commerce: what AI shopping agents can buy today",
+      description:
+        "Agentic commerce for shoppers, not merchants: what AI shopping agents can find and buy today, real experiments, and how to let an agent shop safely.",
+      lead:
+        "Agentic commerce means an AI agent finds, compares and sometimes buys things for you. Most of what is written about it targets retailers. This guide looks at it from the shopper's side.",
+      sections: [
+        {
+          heading: "The short version",
+          paragraphs: [
+            "Normally you search, compare and pay yourself. With agentic commerce you give an [AI agent](/guider/hva-er-en-ai-agent/) a goal, say “find a birthday present under 30 dollars for a ten-year-old who loves football”, and it does the hunting and comparing. In some setups it can also fill the cart and pay, within limits you set.",
+            "That last step, the payment, is the genuinely new part, and it is where banks, card networks and shops are now building infrastructure.",
+          ],
+        },
+        {
+          heading: "What exists today",
+          paragraphs: ["Checked against the sources below on 22 December 2026:"],
+          list: [
+            "ChatGPT: In September 2025 OpenAI launched Instant Checkout in the US, starting with single items from Etsy sellers. In March 2026 it said that first version was not flexible enough, let merchants use their own checkout, and shifted its focus to product discovery.",
+            "Vipps (Norway): Since September 2026 its shopping assistant has been a permanent part of the app, using PriceRunner data to help people compare products, while the purchase itself still happens in the online store. Vipps also has developer docs for payments inside chats and AI assistants, marked as under development.",
+            "Browser agents and home-built agents: Tools like ChatGPT's agent mode can browse shops for you. In practice they often get stuck at checkout, as the experiments below show.",
+          ],
+        },
+        {
+          heading: "Real experiments",
+          paragraphs: [
+            "The hard part is the last step. One agent got a 25-dollar virtual card and a gift to buy. It found products and reached checkout, then CAPTCHAs and shops that block automated browsers stopped it. Where agents shine is the tedious groundwork, like checking dozens of coupon pages and keeping only the valid ones.",
+          ],
+          examples: ["ai-agent-gift-shopping-25-budget", "finn-gyldige-kuponger-automatisk", "chatgpt-agent-reise", "grok-bot-booking"],
+        },
+        {
+          heading: "How to shop safely with an AI agent",
+          list: [
+            "Let the agent research and compare, then pay yourself. That captures most of the benefit with the least risk.",
+            "If the agent does pay, use a virtual card or a payment method with a low limit, never your main card.",
+            "Ask for links to the products and prices it found, so you can check them.",
+            "Review the cart before paying: pre-ticked add-ons, pricier shipping and subscriptions that sneak in.",
+            "Never paste passwords, one-time codes or card numbers into the chat.",
+          ],
+          after: [
+            "Norway's central bank made the same point in an October 2026 blog post: today's payment systems assume a person approves each purchase, and users need ways to cap amounts, recipients and terms before agents can buy freely.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "What is agentic commerce?",
+          a: "Online shopping where an AI agent does some or all of the work: finding products, comparing price and quality, and in some cases buying within limits you set.",
+        },
+        {
+          q: "Can ChatGPT buy things for me?",
+          a: "ChatGPT can help you find and compare products. As of 22 December 2026 the purchase usually happens in the store's own checkout. In-chat buying launched in the US in 2025, but OpenAI has since shifted its focus to product discovery.",
+        },
+        {
+          q: "What are some agentic commerce examples?",
+          a: "An agent hunting for valid coupons across a site, an agent with a 25-dollar card trying to buy a gift, and agents comparing travel options and booking a table. The research works well; the payment step is still the weak point.",
+        },
+        {
+          q: "Is it safe to let an AI shopping agent pay?",
+          a: "It depends on the setup. The safest approach today is to let the agent shortlist and pay yourself. If it pays, cap the card and check the cart first.",
         },
       ],
     },
