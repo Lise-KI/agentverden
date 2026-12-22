@@ -620,10 +620,10 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-11",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "En blogger ga ChatGPT Agent Mode i oppdrag å gå gjennom et spesifikt kupongnettsted for Great Clips. Agenten skulle finne alle kuponger som var gyldige i Austin, Texas, og ignorere alt som var utgått eller markerte som \"tilbudet er over\".",
+    "whatTheyDid": "En blogger ga ChatGPT Agent Mode i oppdrag å gå gjennom et spesifikt kupongnettsted for Great Clips. Agenten skulle finne alle kuponger som var gyldige i Austin, Texas, og ignorere alt som var utgått eller merket med «tilbudet er over».",
     "howItWent": "Agenten navigerte gjennom nettstedet, åpnet hver enkelt kupongside, sjekket utløpsdatoen og filtrerte bort duplikater. Resultatet var en ferdig, verifisert liste med rundt 50 aktive kuponger, en prosess som normalt ville tatt over en time å gjøre manuelt.",
-    "worthKnowing": "Agent Mode fungerer som en digital assistent med \"hender og øyne\" på nettet. Den kan ikke bare snakke, men også utføre komplekse logiske filtreringer på sanntidsdata fra nettsider.",
-    "promptTemplate": "I desperately need a haircut! I love Great Clips, but I'm looking for any coupon, valid in Austin, TX. On the Great Clips coupon page, a valid coupon must include the city of Austin and not include text saying \"We're sorry! This offer has ended.\" Review this site: https://greatclipcoupons.com/ Review each coupon code link. They are in the format of https://offers.greatclips.com/WFgxT1N List each coupon code link you follow and the city it is valid in, along with the expiration date. It will be listed as 'Expires DATE' on the coupon page. Highlight any coupons valid in Austin.",
+    "worthKnowing": "Agent Mode fungerer som en digital assistent med «hender og øyne» på nettet. Den kan ikke bare snakke, men også utføre komplekse logiske filtreringer på sanntidsdata fra nettsider.",
+    "promptTemplate": "Finn en gyldig rabattkupong for [butikk eller kjede] som jeg kan bruke i [by]. Start på [adressen til kupongsiden] og åpne hver kupong som ligger der. Regn bare en kupong som gyldig hvis den nevner [by] og ikke sier at tilbudet er over. Lag en kort liste over de gyldige kupongene med lenke og utløpsdato. Ikke meld meg på noe, og ikke fyll inn navn, e-post eller betalingsopplysninger noe sted.",
     "en": {
       "title": "Automatically find valid local coupons using an AI agent",
       "description": "Use ChatGPT Agent Mode to browse coupon websites, filter out expired deals, and generate a clean list of active discounts.",
