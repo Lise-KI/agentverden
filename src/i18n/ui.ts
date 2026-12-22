@@ -33,6 +33,7 @@ const no = {
   search: {
     placeholder: "Søk, for eksempel «refusjon»",
     aria: "Søk i alle eksemplene",
+    button: "Søk",
     tooShort: "Skriv minst 2 tegn for å søke.",
     none: (q: string) => `Ingen treff for «${q}»`,
   },
@@ -90,6 +91,7 @@ const en: Dict = {
   search: {
     placeholder: "Search, for example “refund”",
     aria: "Search all the examples",
+    button: "Search",
     tooShort: "Type at least 2 characters to search.",
     none: (q: string) => `No results for “${q}”`,
   },

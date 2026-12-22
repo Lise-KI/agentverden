@@ -10,7 +10,15 @@ import { UI } from "@/i18n/ui";
 // Enkelt klient-søk mot alle use cases som faktisk har en egen side.
 // Ingen backend nødvendig — nettsiden bygges statisk, så dataene ligger
 // allerede i nettleseren.
-export default function SiteSearch({ lang = "no" }: { lang?: Lang }) {
+// size="large" er det store søket på forsiden, med egen søkeknapp.
+export default function SiteSearch({
+  lang = "no",
+  size = "header",
+}: {
+  lang?: Lang;
+  size?: "header" | "large";
+}) {
+  const large = size === "large";
   const t = UI[lang].search;
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -56,7 +64,7 @@ export default function SiteSearch({ lang = "no" }: { lang?: Lang }) {
   }
 
   return (
-    <div ref={containerRef} className="search">
+    <div ref={containerRef} className={large ? "search search--large" : "search"}>
       <form onSubmit={runSearch} role="search">
         <input
           ref={inputRef}
@@ -70,6 +78,7 @@ export default function SiteSearch({ lang = "no" }: { lang?: Lang }) {
           placeholder={t.placeholder}
           aria-label={t.aria}
         />
+        {large && <button type="submit">{t.button}</button>}
       </form>
       {open && trimmed.length > 0 && (
         <div className="search__results">

@@ -3,13 +3,11 @@ import Script from "next/script";
 import { BREVO_FORM_ACTION, BREVO_FORM_ACTION_EN, BREVO_SCRIPT } from "@/config/brevo";
 import type { Lang } from "@/i18n/lang";
 
-type Variant = "newsletter" | "ebook" | "hero";
+// "promo" er skjemaet inne i e-bokfeltet på forsiden: uten egen overskrift.
+type Variant = "newsletter" | "ebook" | "promo";
 
 const headingsNo: Record<Variant, { heading: string; what: string }> = {
-  hero: {
-    heading: "Fem nye eksempler hver uke, og e-boka gratis",
-    what: "",
-  },
+  promo: { heading: "", what: "" },
   newsletter: {
     heading: "Få 5 use cases i uken",
     what: "Gratis nyhetsbrev fra Agentverden med fem nye, norske eksempler på hva folk gjør med AI-agenter, én gang i uken. Som takk får du e-boken «10 ting nordmenn kan gjøre med AI i hverdagen».",
@@ -21,10 +19,7 @@ const headingsNo: Record<Variant, { heading: string; what: string }> = {
 };
 
 const headingsEn: Record<Variant, { heading: string; what: string }> = {
-  hero: {
-    heading: "Five new examples every week, and the e-book for free",
-    what: "",
-  },
+  promo: { heading: "", what: "" },
   newsletter: {
     heading: "Get 5 use cases a week",
     what: "A free weekly newsletter from Agentverden with five new examples of what people do with AI agents. As a thank-you, you get the e-book “10 everyday things you can do with AI”.",
@@ -103,20 +98,16 @@ export default function NewsletterSignup({
   // Engelsk skjema mangler til eieren har laget det i Brevo: da vises ingenting.
   if (!t.action) return null;
   const c = t.headings[variant];
-  const boxed = variant !== "hero";
+  const promo = variant === "promo";
 
   return (
     <section
       id="nyhetsbrev"
-      aria-labelledby="signup-heading"
-      className={boxed ? "signup-box" : undefined}
+      aria-labelledby={promo ? undefined : "signup-heading"}
+      className={promo ? undefined : "signup-box"}
     >
       <div className="signup">
-        {variant === "hero" ? (
-          <h2 id="signup-heading" style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-md)", fontWeight: 700, letterSpacing: 0, marginBottom: "var(--space-xs)" }}>
-            {c.heading}
-          </h2>
-        ) : (
+        {!promo && (
           <>
             <h2 id="signup-heading">{c.heading}</h2>
             <p className="signup__what">{c.what}</p>
