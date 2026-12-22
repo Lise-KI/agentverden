@@ -36,11 +36,22 @@ export default function PersonvernPage() {
 
         <H2>Når du bare leser på siden</H2>
         <p>
-          Vi bruker ingen analyseverktøy, ingen annonsenettverk og ingen
-          sporingspiksler, og vi setter ingen informasjonskapsler (cookies)
-          selv. Siden velger lyst eller mørkt tema ut fra når solen står opp og
+          Vi bruker ingen annonsenettverk og ingen sporingspiksler, og vi
+          setter ingen informasjonskapsler (cookies). Siden velger lyst eller mørkt tema ut fra når solen står opp og
           går ned i Oslo. Det beregnes i nettleseren din, uten at vi henter
           posisjonen din.
+        </p>
+        <p>
+          <strong className="text-neutral-900">Besøksstatistikk.</strong> Vi
+          teller besøk med Cloudflare Web Analytics for å se hvor mange som
+          leser siden, hvilke sider som blir lest og hvor raskt de laster. Et
+          lite skript fra Cloudflare måler sidevisningen i nettleseren din.
+          Det bruker ikke cookies eller lokal lagring, og Cloudflare oppgir at
+          de ikke bruker IP-adressen eller andre opplysninger til å kjenne igjen
+          eller følge deg. Vi ser bare samlede tall, aldri hvem som har
+          besøkt siden. Rettslig grunnlag er vår berettigede interesse i å
+          forstå hvordan siden brukes (GDPR artikkel 6 nr. 1 bokstav f).
+          Cloudflare er også selskapet som leverer nettsiden til deg.
         </p>
         <p>
           Når du stemmer opp en artikkel, telles stemmen uten at vi lagrer noe
@@ -152,7 +163,7 @@ export default function PersonvernPage() {
         <H2>Endringer</H2>
         <p>
           Vi oppdaterer denne siden når vi endrer hvordan vi behandler
-          personopplysninger. Sist oppdatert: 18. oktober 2026.
+          personopplysninger. Sist oppdatert: 22. desember 2026.
         </p>
       </main>
     </div>
