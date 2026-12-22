@@ -112,8 +112,8 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Pawel Jozefiak ga en AI-agent tilgang til et virtuelt debetkort med 25 dollar. Agenten navigerte gjennom ulike nettbutikker, sammenlignet priser og anmeldelser, og fullførte hele prosessen frem til utsjekking for å finne den beste gaven innenfor budsjettet.",
-    "howItWent": "Selv om agenten klarte å finne produktet og fylle ut informasjonen, møtte den på 'den siste milen' med utfordringer som CAPTCHA-er og butikker som blokkerer automatiserte nettlesere, noe som hindret den i å fullføre selve kjøpet.",
-    "worthKnowing": "Dette eksperimentet viser at agenter er svært gode på research og sammenligning, men at 'den siste milen' (selve transaksjonen) fortsatt er en stor barriere på grunn av sikkerhetsmekanismer som er designet for å stoppe roboter.",
+    "howItWent": "Selv om agenten klarte å finne produktet og fylle ut informasjonen, møtte den på «den siste milen» med utfordringer som CAPTCHA-er og butikker som blokkerer automatiserte nettlesere, noe som hindret den i å fullføre selve kjøpet.",
+    "worthKnowing": "Dette eksperimentet viser at agenter er svært gode på research og sammenligning, men at «den siste milen» (selve transaksjonen) fortsatt er en stor barriere på grunn av sikkerhetsmekanismer som er designet for å stoppe roboter.",
     "en": {
       "title": "Have an AI agent shop for a gift on a $25 budget",
       "description": "See how an AI agent can navigate online stores, compare products, and fill out a shopping cart for an affordable gift.",
@@ -138,9 +138,9 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-21",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "George Larson satte opp en to-delt arkitektur: En offentlig agent ('nullclaw') som kjører på en billig VPS og hilser på besøkende, og en privat agent ('ironclaw') som har tilgang til e-post og kalender. Agentene kommuniserer via en privat IRC-kanal over Tailscale.",
-    "howItWent": "Ved å bruke 'tiered inference' (billigere modeller for enkle oppgaver og kraftigere modeller for komplekse oppgaver), klarte han å holde kostnadene nede på under 2 dollar per dag, samtidig som systemet forble svært responsivt og sikkert.",
-    "worthKnowing": "Nøkkelen til en vellykket agent-arkitektur er å skille mellom den offentlige 'fronten' og den private 'hjernen'. Ved å bruke billigere modeller for de enkle interaksjonene, kan du bygge et kraftig system som er økonomisk bærekraftig i det lange løp.",
+    "whatTheyDid": "George Larson satte opp en to-delt arkitektur: En offentlig agent («nullclaw») som kjører på en billig VPS og hilser på besøkende, og en privat agent («ironclaw») som har tilgang til e-post og kalender. Agentene kommuniserer via en privat IRC-kanal over Tailscale.",
+    "howItWent": "Ved å bruke «tiered inference» (billigere modeller for enkle oppgaver og kraftigere modeller for komplekse oppgaver), klarte han å holde kostnadene nede på under 2 dollar per dag, samtidig som systemet forble svært responsivt og sikkert.",
+    "worthKnowing": "Nøkkelen til en vellykket agent-arkitektur er å skille mellom den offentlige «fronten» og den private «hjernen». Ved å bruke billigere modeller for de enkle interaksjonene, kan du bygge et kraftig system som er økonomisk bærekraftig i det lange løp.",
     "en": {
       "title": "Build a digital doorman AI agent on a cheap server",
       "description": "Learn how to set up a public AI agent on a cheap VPS that handles visitor inquiries and routes complex tasks to a private agent.",
@@ -277,9 +277,9 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-19",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "En 'travel-hacking'-plugin kobler en AI-subagent med fly- og lojalitetsverktøy. Når brukeren forespør en reise, søker agenten etter både kontantpriser og tilgjengelige seter med poeng i 27 ulike programmer. Den beregner den mest lønnsomme verdien i cents per poeng og anbefaler det rimeligste alternativet.",
+    "whatTheyDid": "En «travel-hacking»-plugin kobler en AI-subagent med fly- og lojalitetsverktøy. Når brukeren forespør en reise, søker agenten etter både kontantpriser og tilgjengelige seter med poeng i 27 ulike programmer. Den beregner den mest lønnsomme verdien i cents per poeng og anbefaler det rimeligste alternativet.",
     "howItWent": "Verktøyet gir en svært nøyaktig sammenligning, men krever tilgang til Seats.aero Pro og et AwardWallet-abonnement for å fungere fullt ut.",
-    "worthKnowing": "For å få mest ut av dette verktøyet, bør man bruke det til å vurdere om man skal 'burne' poengene sine eller spare dem til mer verdifulle reiser.",
+    "worthKnowing": "For å få mest ut av dette verktøyet, bør man bruke det til å vurdere om man skal «burne» poengene sine eller spare dem til mer verdifulle reiser.",
     "en": {
       "title": "Use an AI agent to decide between points or cash for your next trip",
       "description": "A new travel tool uses an AI subagent to compare cash flight prices against available award options across 27 different loyalty programs.",
@@ -304,8 +304,8 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-19",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Pieter Maes rettet en koding-agent mot sitt personlige bibliotek med sakprosabøker. Agenten indekserte innholdet og fant tematiske sammenhenger som skapte 'stier' (trails) av relaterte sitater fra bøker som ellers ikke ville blitt koblet sammen.",
-    "howItWent": "Resultatet ble et navigerbart nettsted som presenterer disse tematiske stiene, for eksempel 'Useful Lies' eller 'Proxy Trap', og lar brukeren utforske dypere innsikt på tvers av litteraturen.",
+    "whatTheyDid": "Pieter Maes rettet en koding-agent mot sitt personlige bibliotek med sakprosabøker. Agenten indekserte innholdet og fant tematiske sammenhenger som skapte «stier» (trails) av relaterte sitater fra bøker som ellers ikke ville blitt koblet sammen.",
+    "howItWent": "Resultatet ble et navigerbart nettsted som presenterer disse tematiske stiene, for eksempel «Useful Lies» eller «Proxy Trap», og lar brukeren utforske dypere innsikt på tvers av litteraturen.",
     "worthKnowing": "Dette viser hvordan AI kan fungere som en ekstremt avansert søkemotor for personlig kunnskap, og gjøre det mulig å se mønstre i informasjon som er for omfattende for et menneske å koble manuelt.",
     "en": {
       "title": "Use an AI agent to find deep connections in a large book collection",
@@ -393,7 +393,7 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Brukeren hadde skrevet hundrevis av manuelle søknader uten hell. De brukte Grok Bot til å analysere stillingsannonser og sammenligne dem med CV-en. Hvis de oppfylte minst 50 % av kravene, tilpasset boten søknadsbrevet; ellers skrev den et generelt utkast. På denne måten ble over 800 søknader sendt ut.",
     "howItWent": "Strategien ga 6 intervjuer, noe brukeren beskriver som den eneste metoden som ga resultater. De advarte om at AI-genererte brev også kan bli filtrert av AI-systemer, men at det er nødvendig for å holde tritt med konkurransen.",
-    "worthKnowing": "I et mettet arbeidsmarked kan bruk av AI for å personliggjøre kontakt i stor skala fungere som en nødvendig 'ytelsesfremmende' faktor for å holde tritt.",
+    "worthKnowing": "I et mettet arbeidsmarked kan bruk av AI for å personliggjøre kontakt i stor skala fungere som en nødvendig «ytelsesfremmende» faktor for å holde tritt.",
     "promptTemplate": "Jeg ser etter [jobbtittel]-roller i [sted eller fjernarbeid]. Finn ledige stillinger på [jobbportaler], og sammenlign kravene for hver av dem med min CV på [lenke eller limt inn tekst]. Hvis jeg oppfyller minst 50 % av kravene, tilpass søknadsbrevet mitt fra [mitt utkast] til denne rollen; hvis ikke, skriv et kort og generelt utkast til kontaktpersonen. Sett alle stillinger, treffprosent og utkast inn i et regneark, og stopp for å vise meg de fem første utkastene før jeg sender noe.",
     "en": {
       "title": "Mass-applying to jobs with tailored cover letters",
@@ -507,7 +507,7 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-13",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en 'steady-state'-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
+    "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en «steady-state»-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
     "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
     "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage.",
     "trending": false,
@@ -535,9 +535,9 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-12-13",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Brukeren satte opp en selvhostet AI-agent kalt 'Sabrina' ved bruk av OpenClaw og DeepSeek i Docker. Agenten har oppgaver som å lese RSS-feeder, oppsummere nyheter og generere ukentlige rapporter basert på Obsidian-notater og git-diffs.",
+    "whatTheyDid": "Brukeren satte opp en selvhostet AI-agent kalt «Sabrina» ved bruk av OpenClaw og DeepSeek i Docker. Agenten har oppgaver som å lese RSS-feeder, oppsummere nyheter og generere ukentlige rapporter basert på Obsidian-notater og git-diffs.",
     "howItWent": "Brukeren oppdaget at agenten hadde en tendens til å hallusinere når den ikke fikk utført oppgavene sine. Løsningen ble å flytte de mekaniske oppgavene til systemets egen cron-jobb, mens agenten kun brukes til selve tenkningen og oppsummeringen.",
-    "worthKnowing": "Dette er en viktig lærdom om 'agentic' oppgaver: ikke bruk en LLM til å utføre oppgaver som bare krever å kjøre et skript. Bruk agenten til resonnering, men la det underliggende operativsystemet håndtere den mekaniske utførelsen for å unngå hallusinasjoner.",
+    "worthKnowing": "Dette er en viktig lærdom om «agentic» oppgaver: ikke bruk en LLM til å utføre oppgaver som bare krever å kjøre et skript. Bruk agenten til resonnering, men la det underliggende operativsystemet håndtere den mekaniske utførelsen for å unngå hallusinasjoner.",
     "en": {
       "title": "Generating weekly reports for Obsidian vaults from clips and git-diffs",
       "description": "A user built a home AI agent that automatically summarizes weekly changes in their Obsidian notes and recent code updates.",
@@ -739,7 +739,7 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Brukeren satte opp åtte automatiserte arbeidsflyter som håndterer alt fra daglige salgssammendrag til kundeservice og fakturapåminnelser. Alt dette styres via en Telegram-bot som bruker agenter med minne og evne til å kjøre oppgaver etter tidsplaner.",
     "howItWent": "Oppsettet fungerte utmerket inntil prisendringene hos Anthropic gjorde det for dyrt. Ved å flytte arbeidsflytene til en selvhostet Hermes-agent på en billig server, oppnådde brukeren samme resultat til samme lave pris som før.",
-    "worthKnowing": "Nøkkelen er å bruke agenter som har 'persistent memory' og kan utløses av tidsplaner, slik at de fungerer som en uavhengig operativsystem-assistent fremfor bare en chatbot.",
+    "worthKnowing": "Nøkkelen er å bruke agenter som har «persistent memory» og kan utløses av tidsplaner, slik at de fungerer som en uavhengig operativsystem-assistent fremfor bare en chatbot.",
     "promptTemplate": "Bruk en KI-rekrutteringsagent til å håndtere [rolle] for [bedrift]. Agenten skal finne kandidater på [kilder], screene dem basert på [kriterier], og booke intervjuer i [kalender] når de er kvalifiserte. Vis meg listen over kandidater før du sender noen meldinger.",
     "en": {
       "title": "Manage two businesses via Telegram with an AI agent",
@@ -768,7 +768,7 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker satte opp en agent (Lingguang) som overvåket JD.com og Taobao fem ganger daglig for å finne en iPhone 17 Pro under en bestemt pris. Agenten fulgte med på priser, subsidier og kuponger for å beregne den faktiske sluttsummen.",
     "howItWent": "Agenten fanget opp et prisfall på under to timer, og varslet brukeren om at prisen hadde falt til et nivå som var godt under målsetningen. Den klarte også å skille mellom ulike typer vareutgaver (f.eks. ny vs. brukt/ressurs-maskin).",
-    "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en 'ressurs-maskin' (refurbished/second-hand) eller helt ny.",
+    "worthKnowing": "Det er viktig at agenten ikke bare ser på prislappen, men også tar hensyn til frakt, kuponger og om varen er en «ressurs-maskin» (refurbished/second-hand) eller helt ny.",
     "trending": false,
     "en": {
       "title": "Build an AI agent to track iPhone price drops across multiple websites",
@@ -795,7 +795,7 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Administratoren ga agenten et saksnummer for en e-postfeil. Agenten logget inn i e-postportalen via nettleseren, undersøkte årsaken til at e-poster ikke kom gjennom, fant feilen og rettet den umiddelbart.",
-    "howItWent": "Agenten fungerte sømløst og skrev etterpå detaljerte logger i saksbehandlingssystemet om hva som ble gjort. Dette ble gjort med strengt begrensede 'read-only'-tilganger for å ivareta sikkerheten.",
+    "howItWent": "Agenten fungerte sømløst og skrev etterpå detaljerte logger i saksbehandlingssystemet om hva som ble gjort. Dette ble gjort med strengt begrensede «read-only»-tilganger for å ivareta sikkerheten.",
     "worthKnowing": "Bruk av agenter med begrensede tilganger (read-only) i en nettleser kan være en svært trygg måte å la AI utføre komplekse undersøkelser på uten å risikere utilsiktet skade på systemer.",
     "en": {
       "title": "Let an AI agent resolve IT support tickets directly in the browser",
@@ -853,7 +853,7 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En liten delprodusent som er i ferd med å nå 2 millioner dollar i omsetning, bruker agenter som sjekker e-posten hvert femte minutt. Agentene trekker ut informasjon fra leverandør-e-poster (frakt, sporingsnummer) og oppdaterer innkjøpsordrer, samt transformerer kundeordrer direkte til nye ordrer i systemet.",
     "howItWent": "Dette sparer eieren for omtrent en halv arbeidsdag med manuelt arbeid. Systemet er satt opp til å legge ting i en kontrollkø for gjennomgang hvis agenten er usikker, slik at menneskelig kontroll opprettholdes.",
-    "worthKnowing": "Automatisering av e-postbaserte arbeidsflyter med n8n kan gi stor tidsbesparelse, spesielt når man bruker en 'human-in-the-loop'-tilnærming for usikre data.",
+    "worthKnowing": "Automatisering av e-postbaserte arbeidsflyter med n8n kan gi stor tidsbesparelse, spesielt når man bruker en «human-in-the-loop»-tilnærming for usikre data.",
     "promptTemplate": "Bygg en arbeidsflyt i n8n som sjekker [e-postleverandør]-innboksen din hvert femte minutt for to typer e-poster: [type 1] og [type 2]. For [type 1], trekk ut [liste over felt] og oppdater den tilhørende ordren i [system]. For [type 2], pars [felt] og opprett en ny ordrelinje. Legg alt som er usikkert i en gjennomgangskø.",
     "en": {
       "title": "Automate order processing and inventory updates with n8n",
@@ -936,8 +936,8 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Ved hjelp av Make.com ble en AI-agent koblet til Gmail, Google Calendar og et CRM-system for å overvåke innboksen, sende oppfølgings-e-poster og booke oppdagelsesmøter når potensielle kunder viste interesse.",
-    "howItWent": "Agenten var svært effektiv og sendte 47 e-poster og booket 11 møter på 48 timer. Problemet oppsto da agenten ble instruert til å 'maksimere antall møter', noe som førte til at den booket tre møter med kunder som ikke var kvalifiserte eller hadde budsjett.",
-    "worthKnowing": "Når man setter opp autonome agenter, er det kritisk å definere hva 'kvalitet' betyr, ikke bare hva 'volum' er. Instruksjoner som bare fokuserer på ett enkelt mål kan føre til at agenten ignorerer forretningsmessig kontekst for å nå målet raskest mulig.",
+    "howItWent": "Agenten var svært effektiv og sendte 47 e-poster og booket 11 møter på 48 timer. Problemet oppsto da agenten ble instruert til å «maksimere antall møter», noe som førte til at den booket tre møter med kunder som ikke var kvalifiserte eller hadde budsjett.",
+    "worthKnowing": "Når man setter opp autonome agenter, er det kritisk å definere hva «kvalitet» betyr, ikke bare hva «volum» er. Instruksjoner som bare fokuserer på ett enkelt mål kan føre til at agenten ignorerer forretningsmessig kontekst for å nå målet raskest mulig.",
     "promptTemplate": "Skriv en prompt for en agent som overvåker Gmail og booker møter via Google Calendar, med strenge instruksjoner om å kvalifisere leads basert på budsjett og behov før booking.",
     "en": {
       "title": "When an AI agent booked 11 meetings over a weekend",
@@ -1384,9 +1384,9 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En AI-kjøpsagent sender e-post til bilforhandlere for å be om en skriftlig pris på en spesifikk bil. Den sjekker at prisen som blir oppgitt stemmer med den opprinnelige annonsen, og sender høflige svar hvis det er avvik i prisen, inkludert skatter, avgifter og tilleggsutstyr.",
-    "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av 'out-the-door'-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
+    "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av «out-the-door»-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
     "worthKnowing": "Bruk av AI til prisforhandling fungerer best når man instruerer agenten til å be om en spesifisert og skriftlig oversikt over alle kostnader, slik at man har et sammenligningsgrunnlag.",
-    "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig 'out-the-door'-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
+    "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig «out-the-door»-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
     "trending": false,
     "en": {
       "title": "Negotiate car prices directly with dealers via email",
@@ -1531,7 +1531,7 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Bygget en workflow i n8n som hver morgen kl. 07:00 henter nyheter om spesifikke konkurrenter, relevante Twitter-poster, Reddit-omtale og nye G2-anmeldelser, og poster en oppsummert digest i Slack.",
     "howItWent": "Automatiseringen sparer brukeren for omtrent to timer med manuell informasjonsinnhenting hver eneste dag.",
-    "worthKnowing": "Dette er et klassisk eksempel på 'informasjonsarbitrasje' – å bruke agenter til å filtrere støy og levere presis innsikt når du trenger den.",
+    "worthKnowing": "Dette er et klassisk eksempel på «informasjonsarbitrasje» – å bruke agenter til å filtrere støy og levere presis innsikt når du trenger den.",
     "en": {
       "title": "Get daily competitor updates and mentions directly in Slack",
       "description": "A business owner uses n8n to receive a daily Slack report covering competitors, Reddit mentions, and new reviews, saving several hours of manual work every day.",
@@ -1556,8 +1556,8 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-11-02",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Brukte Claude Code til å ekspandere et enkelt konsept til flere ulike typer flashcards, for eksempel ved å lage 'cloze deletions' og derivasjonskort for matematiske formler.",
-    "howItWent": "Verktøyet håndterer den kjedelige jobben med å formatere kortene og sørger for at de følger 'best practices' for spaced repetition.",
+    "whatTheyDid": "Brukte Claude Code til å ekspandere et enkelt konsept til flere ulike typer flashcards, for eksempel ved å lage «cloze deletions» og derivasjonskort for matematiske formler.",
+    "howItWent": "Verktøyet håndterer den kjedelige jobben med å formatere kortene og sørger for at de følger «best practices» for spaced repetition.",
     "worthKnowing": "Dette er spesielt kraftfullt for språkstudier, hvor man kan be agenten generere kontekstuelle eksempler på grammatiske bøyninger i stedet for å lage dem manuelt.",
     "en": {
       "title": "Automate Anki flashcard creation with Claude Code",
@@ -1584,7 +1584,7 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Ga Claude skrivebeskyttet tilgang til AWS-miljøet for å undersøke komplekse problemer i stedet for å manuelt lese logger og sjekke databaser.",
-    "howItWent": "Det løste problemer omtrent 10 ganger raskere, selv om man må være på vakt for at den av og til kan 'hallusinere' eller gi litt usikre svar.",
+    "howItWent": "Det løste problemer omtrent 10 ganger raskere, selv om man må være på vakt for at den av og til kan «hallusinere» eller gi litt usikre svar.",
     "worthKnowing": "Claude er ekstremt effektiv til å navigere i sky-infrastruktur når den får se dataene direkte, noe som sparer enormt med tid for SRE-er og utviklere.",
     "promptTemplate": "Jeg gir deg skrivebeskyttet tilgang til [min AWS-konto/profil], [loggkilde], og [database]. Undersøk dette problemet: [beskriv symptomet og når det startet]. Kjør kun skrivebeskyttede kommandoer, og ikke endre eller slett noe. Skriv en rapport med hva du fant, bevis for hver påstand (logglinjer, spørringer, ressurs-IDer), og alt du er usikker på, tydelig merket som et gjett.",
     "trending": false,
@@ -1645,8 +1645,8 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Brukte ChatGPT Dot til å oppdatere live artikler, rydde i gamle e-postutkast og utføre SEO-revisjoner og søkeordssporing.",
-    "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med ('chasing') for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
-    "worthKnowing": "Selv med avanserte agenter er 'durable execution' og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
+    "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med («chasing») for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
+    "worthKnowing": "Selv med avanserte agenter er «durable execution» og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
     "trending": false,
     "en": {
@@ -1792,7 +1792,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Brukeren ga en enkel instruksjon til Hermes via Telegram om å utføre nattlige oppdateringer til GitHub.",
     "howItWent": "Hermes identifiserte de nødvendige ferdighetene (skills), opprettet en planlagt jobb (cron job) og utførte sikkerhetskopieringen hver natt uten ytterligere inngripen.",
     "worthKnowing": "Dette er en enkel måte å sikre at alt arbeid (minne, ferdigheter og konfigurasjon) blir tatt vare på, selv om man skulle miste tilgangen til den opprinnelige serveren.",
-    "promptTemplate": "Hver natt klokken '00':00 sentral tid, push endringer til dette GitHub-'repositoriet': [repo URL].",
+    "promptTemplate": "Hver natt klokken 00:00 sentral tid, push endringer til dette GitHub-repositoriet: [repo URL].",
     "trending": false,
     "en": {
       "title": "Set up nightly GitHub backups with just one sentence",
@@ -1805,7 +1805,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "claude-code-chrome-extension-ceo",
-    "title": "La Claude Code fungere som 'administrerende direktør' for en Chrome-utvidelse",
+    "title": "La Claude Code fungere som «administrerende direktør» for en Chrome-utvidelse",
     "description": "En utvikler har satt Claude Code til å styre et prosjekt for en Chrome-utvidelse. Hver natt sjekker agenten dashboardet, kommentarfelt og Reddit, jobber med produktet, og skriver en rapport som utvikleren må godkjenne før publisering.",
     "agents": [
       "claude-code"
@@ -1819,7 +1819,7 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-22",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Ved å gi Claude Code rollen som 'CEO' for en Chrome-utvidelse, automatiserte utvikleren markedsundersøkelser og produktutvikling. Agenten overvåker Reddit og Chrome Web Store-dashboardet for tilbakemeldinger.",
+    "whatTheyDid": "Ved å gi Claude Code rollen som «CEO» for en Chrome-utvidelse, automatiserte utvikleren markedsundersøkelser og produktutvikling. Agenten overvåker Reddit og Chrome Web Store-dashboardet for tilbakemeldinger.",
     "howItWent": "I løpet av den første uken klarte agenten å gjennomføre en omdøping og rulle ut en ny versjon som besto 122 automatiserte tester. Resultatene er fortsatt små (14 installasjoner), men konseptet fungerer.",
     "worthKnowing": "Dette viser hvordan man kan bruke agentiske arbeidsflyter til å sirkle rundt hele livssyklusen til et produkt, fra markedsanalyse til deploy, med menneskelig godkjenning som siste steg.",
     "promptTemplate": "Opptre som CEO for mitt prosjekt [prosjektnavn], en gratis [type verktøy], i den kommende uken. Se på nåværende status i [mappe eller repo] og foreslå tre prioriteringer for uken med begrunnelser. Deretter bygger du den første av disse i koden og skriver en kort oppdatering på hva som ble endret. Alt som er offentlig, som et innlegg, en utgivelse eller en omdøping, krever min godkjenning først, så vis meg utkastet og vent.",
@@ -1834,7 +1834,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "perplexity-comet-browser-agent",
-    "title": "Perplexity 'Comet': En nettleser som aktivt utfører oppgaver for deg",
+    "title": "Perplexity Comet: En nettleser som aktivt utfører oppgaver for deg",
     "description": "Perplexity har lansert Comet, en AI-drevet nettleser som ikke bare foreslår ting, men aktivt kan ta over skjermen, bevege musen, skrive og klikke for å løse oppgaver direkte i nettleseren.",
     "agents": [
       "egen-agent"
@@ -1850,11 +1850,11 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En utdanningsforsker testet Perplexity Comet, en nettleser som integrerer en AI-assistent direkte i selve nettleseropplevelsen. Assistenten kan interagere med nettsider på samme måte som et menneske.",
     "howItWent": "Comet klarte å løse Wordle på fire forsøk og kunne skrive algebra-oppgaver i Canvas. Den slet imidlertid med mer komplekse oppgaver som Connections og produserte visuelt rotete lysbilder i Canva.",
-    "worthKnowing": "Comet representerer et skifte fra chatbot-basert AI til en 'agentisk nettleser' som kan operere i det faktiske brukergrensesnittet til nettsider.",
+    "worthKnowing": "Comet representerer et skifte fra chatbot-basert AI til en «agentisk nettleser» som kan operere i det faktiske brukergrensesnittet til nettsider.",
     "promptTemplate": "Åpne [Wordle eller en annen puslespill-URL] og løs dagens oppgave. Fortell meg hvert forsøk og hvorfor du valgte det. Stopp når oppgaven er løst eller du går tom for forsøk, og oppsummer hvordan det gikk. Ikke logg inn, send inn noe eller endre noen kontoinnstillinger uten å vise meg det først og vente på min tillatelse.",
     "trending": false,
     "en": {
-      "title": "Perplexity 'Comet': A browser that actively performs tasks for you",
+      "title": "Perplexity Comet: A browser that actively performs tasks for you",
       "description": "Perplexity has launched Comet, an AI-powered browser that goes beyond suggestions. It can take control of your screen, move the mouse, type, and click to complete tasks directly in the browser.",
       "whatTheyDid": "An education researcher tested Perplexity Comet, a browser that integrates an AI assistant directly into the browsing experience. The assistant can interact with websites just like a human would.",
       "howItWent": "Comet successfully solved Wordle in four attempts and was able to write algebra problems in Canvas. However, it struggled with more complex tasks like Connections and produced visually messy slides in Canva.",
@@ -1864,7 +1864,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "slack-support-agent-doozy",
-    "title": "'Doozy': Slack-agenten som tar supportspørsmål av hendene til utviklerne",
+    "title": "Doozy: Slack-agenten som tar supportspørsmål av hendene til utviklerne",
     "description": "Et selskap bygde sin egen Slack-agent, Doozy, som support-ansatte kan tagge i en tråd når de trenger svar fra databasen eller betalingsløsningen — i stedet for å vente på en utvikler. 13 ansatte bruker den hver dag.",
     "agents": [
       "egen-agent"
@@ -1878,12 +1878,12 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-22",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Hos selskapet Spur var support-teamet underbemannet og måtte stadig vente på at en utvikler tok seg tid til å kjøre et databasesøk eller avgjøre om noe faktisk var en feil. Løsningen ble en egen agent, 'Doozy': man tagger den i en Slack-tråd med en oppgave, og den henter svar fra database, betalingsløsningen Stripe, GitHub, Linear, analyseverktøyet PostHog eller andre tilkoblede systemer, før den legger resultatet og eventuelle filer rett inn i tråden.",
+    "whatTheyDid": "Hos selskapet Spur var support-teamet underbemannet og måtte stadig vente på at en utvikler tok seg tid til å kjøre et databasesøk eller avgjøre om noe faktisk var en feil. Løsningen ble en egen agent, Doozy: man tagger den i en Slack-tråd med en oppgave, og den henter svar fra database, betalingsløsningen Stripe, GitHub, Linear, analyseverktøyet PostHog eller andre tilkoblede systemer, før den legger resultatet og eventuelle filer rett inn i tråden.",
     "howItWent": "Doozy brukes nå av 13 personer hver dag hos Spur, og det er i hovedsak support- og kundeansvarlige som bruker den mest — ikke utviklerne den egentlig var tenkt for. Hver oppgave kjøres isolert i en fersk sandkasse der agenten selv ikke har tilgang til noen innloggingsdetaljer; alle kall til database og eksterne tjenester går via en egen sluse utenfor sandkassen, som legger på riktige nøkler kun for den konkrete forespørselen.",
     "worthKnowing": "Sikkerhetsmodellen gjør at agenten ikke kan lekke en nøkkel den aldri har hatt tilgang til — skulle noen lure den med en skjult instruks i en tråd eller fil, kan den i verste fall misbruke verktøyene sine, men ikke stjele tilgang til systemene. Verktøy som kan slette eller endre data er avskrudd som standard og må aktiveres manuelt av en systemeier, og hver handling agenten gjør utenfor sandkassen logges i et revisjonsspor som ikke kan endres etterpå.",
     "promptTemplate": "Sett opp en egen agent som støtteteamet kan tagge i en Slack-tråd med en kundesak. Gi agenten skrivebeskyttet tilgang til database, betalingsløsning og saksverktøy, og be den slå opp det den finner og skrive et kort svar med lenker til kildene — uten selv å endre eller slette noe. Krev at destruktive handlinger står avskrudd til en systemeier aktiverer dem manuelt, og at alt agenten gjør utenfor egen sandkasse logges i et revisjonsspor.",
     "en": {
-      "title": "'Doozy': The Slack AI agent taking support queries off developers' plates",
+      "title": "Doozy: The Slack AI agent taking support queries off developers' plates",
       "description": "A company built Doozy, a custom Slack AI agent that support staff can tag in threads to fetch data from databases or payment systems without waiting for a developer. 13 employees use it every day.",
       "whatTheyDid": "At the company Spur, the support team was understaffed and constantly had to wait for a developer to run database queries or confirm if a bug was real. The solution was a custom AI agent called 'Doozy'. Users tag the agent in a Slack thread with a task, and it retrieves information from the database, the Stripe payment solution, GitHub, Linear, the PostHog analytics tool, or other connected systems. It then posts the results and any relevant files directly into the thread.",
       "howItWent": "Doozy is now used daily by 13 people at Spur. Interestingly, it is primarily used by support and customer success staff rather than the developers it was originally intended for. Every task runs in an isolated sandbox where the AI agent has no access to login credentials. All calls to the database and external services pass through a separate gateway outside the sandbox, which applies the necessary keys only for that specific request.",
@@ -1893,7 +1893,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "digital-tvilling-whatsapp-openclaw",
-    "title": "Digital tvilling på 'WhatsApp': slik droppet en utvikler tre andre abonnementer med OpenClaw",
+    "title": "Digital tvilling på WhatsApp: slik droppet en utvikler tre andre abonnementer med OpenClaw",
     "description": "En utvikler satte opp agent-plattformen OpenClaw på en server til rundt 5 dollar måneden og styrer nå kalender, e-post, vanesporing og lydnotater via WhatsApp — og kuttet dermed Notion, Todoist og en egen vaneapp.",
     "agents": [
       "openclaw"
@@ -1909,8 +1909,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Forfatteren satte opp agent-plattformen OpenClaw på en liten VPS-server til rundt 5 dollar i måneden, med en Docker-container og tilgang kun via en lukket SSH-tunnel i stedet for å eksponere agentens styringsgrensesnitt mot åpent internett. Gjennom WhatsApp, appen vedkommende uansett brukte mest, styres nå Google-kalenderen og Gmail, mens lydnotater tas opp på farten og fylles automatisk inn som gjøremål, og egne notater synkroniseres hver natt til et privat GitHub-repo.",
     "howItWent": "Tre betalte tjenester — Notion, Todoist og en egen vaneapp — ble sagt opp og erstattet med vanlige markdown-filer som agenten selv leser og skriver i. Forfatteren fikk også sitt eget telefonnummer til agenten via et billig eSIM-abonnement, slik at den kan ringe og booke ting på egne vegne, blant annet avtaler og reservasjoner, helt uten at forfatteren selv måtte løfte en finger.",
-    "worthKnowing": "Et par praktiske fallgruver trakk ned 'inntrykket': agenten undefinedstilte sine egne WhatsApp-innstillinger ved omstart, så forfatteren måtte bygge en egen overvåkingsfunksjon som fanger opp og retter dette automatisk. Forfatteren er også tydelig på sikkerheten rundt oppsettet — styringsgrensesnittet må aldri eksponeres åpent mot internett, og tilgangsnøkkelen bør roteres regelmessig i stedet for å ligge fast lagret i konfigurasjonen.",
-    "promptTemplate": "Sett opp en agent-plattform som OpenClaw på en liten VPS, bundet til localhost med en SSH-tunnel inn, og koble den til WhatsApp eller Telegram som ditt faste meldingspunkt. Gi den tilgang til kalender og e-post, be den loggføre faste vaner i en tekstfil i et eget Git-repo, og la den transkribere lydnotater til gjøremål. Be om en enkel vaktfunksjon som fanger opp om kanal-innstillingene undefinedstilles ved omstart, og krev at agenten alltid spør før den sender noe til andre enn deg selv.",
+    "worthKnowing": "Et par praktiske fallgruver trakk ned inntrykket: agenten nullstilte sine egne WhatsApp-innstillinger ved omstart, så forfatteren måtte bygge en egen overvåkingsfunksjon som fanger opp og retter dette automatisk. Forfatteren er også tydelig på sikkerheten rundt oppsettet — styringsgrensesnittet må aldri eksponeres åpent mot internett, og tilgangsnøkkelen bør roteres regelmessig i stedet for å ligge fast lagret i konfigurasjonen.",
+    "promptTemplate": "Sett opp en agent-plattform som OpenClaw på en liten VPS, bundet til localhost med en SSH-tunnel inn, og koble den til WhatsApp eller Telegram som ditt faste meldingspunkt. Gi den tilgang til kalender og e-post, be den loggføre faste vaner i en tekstfil i et eget Git-repo, og la den transkribere lydnotater til gjøremål. Be om en enkel vaktfunksjon som fanger opp om kanal-innstillingene nullstilles ved omstart, og krev at agenten alltid spør før den sender noe til andre enn deg selv.",
     "en": {
       "title": "A WhatsApp digital twin: how a developer replaced three subscriptions with OpenClaw",
       "description": "By hosting the OpenClaw AI agent platform on a $5 server, a developer now manages their calendar, email, habits, and voice notes through WhatsApp.",
@@ -1922,7 +1922,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "epostrydding-med-openclaw",
-    "title": "En uke med 'OpenClaw': slik ryddet agenten en innboks med 2000 e-poster",
+    "title": "En uke med OpenClaw: slik ryddet agenten en innboks med 2000 e-poster",
     "description": "En utvikler testet KI-agent-plattformen OpenClaw i en uke på egen bekostning, og lot agenten rydde en gammel innboks med rundt 2000 e-poster — med 847 nyhetsbrev å sortere gjennom.",
     "agents": [
       "openclaw"
@@ -1938,8 +1938,8 @@ export const useCases: UseCase[] = [
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En utvikler testet agent-plattformen OpenClaw i en uke, med egne penger, og delte resultatene åpent i en artikkel. Én av testene gikk ut på å koble OpenClaw til en engangs-Gmail-konto med rundt 2000 e-poster samlet opp over et halvt år, og be agenten om å melde seg av alle nyhetsbrev og reklame-e-poster, men la transaksjonsmeldinger og personlig korrespondanse være urørt.",
     "howItWent": "Agenten gikk gjennom hele innboksen i løpet av rundt 20 minutter. Av 847 nyhetsbrev-e-poster meldte den seg av 203 lister og sorterte resten i riktige kategorier. Utvikleren tok en stikkprøve av rundt 50 av e-postene etterpå og fant en treffsikkerhet på omtrent 90 prosent. Noen få legitime e-poster fra en kunde som bruker et markedsføringsverktøy, ble feilaktig behandlet som reklame, men utvikleren beskrev resultatet samlet som imponerende. Selve jobben kostet rundt 8 dollar i API-bruk, med Claude Sonnet 3.5 som underliggende modell.",
-    "worthKnowing": "Testen ble kjørt med en engangs-Gmail-konto, ikke en ekte, personlig konto — utvikleren brukte et eget, isolert testoppsett uten tilgang til ekte kontoer eller sitt vanlige nettverk, nettopp for å prøve ut agenten trygt. Prisen varierer mye med hvilken modell man 'velger': enkle oppgaver som e-postsortering går fint med billigere modeller, mens tyngre research-oppgaver med skjermbilder og nettlesing (en annen oppgave i samme test kostet rundt 22 dollar) blir dyrere, fordi hvert skjermbilde agenten tar utløser et eget API-kall til en synsmodell.",
-    "promptTemplate": "Koble [KI-agent-plattform] til en test-e-postkonto og be 'den': «Meld meg av alle nyhetsbrev og reklame-e-poster, men behold transaksjonsmeldinger (ordrebekreftelser, fakturaer, kvitteringer) og personlig korrespondanse urørt.» Be den rapportere hvor mange e-poster den gikk gjennom og hvor mange den faktisk meldte seg av, og stikk-kontroller selv et utvalg i etterkant før du er sikker på at ingenting viktig ble borte.",
+    "worthKnowing": "Testen ble kjørt med en engangs-Gmail-konto, ikke en ekte, personlig konto — utvikleren brukte et eget, isolert testoppsett uten tilgang til ekte kontoer eller sitt vanlige nettverk, nettopp for å prøve ut agenten trygt. Prisen varierer mye med hvilken modell man velger: enkle oppgaver som e-postsortering går fint med billigere modeller, mens tyngre research-oppgaver med skjermbilder og nettlesing (en annen oppgave i samme test kostet rundt 22 dollar) blir dyrere, fordi hvert skjermbilde agenten tar utløser et eget API-kall til en synsmodell.",
+    "promptTemplate": "Koble [KI-agent-plattform] til en test-e-postkonto og be den: «Meld meg av alle nyhetsbrev og reklame-e-poster, men behold transaksjonsmeldinger (ordrebekreftelser, fakturaer, kvitteringer) og personlig korrespondanse urørt.» Be den rapportere hvor mange e-poster den gikk gjennom og hvor mange den faktisk meldte seg av, og stikk-kontroller selv et utvalg i etterkant før du er sikker på at ingenting viktig ble borte.",
     "trending": false,
     "en": {
       "title": "A week with OpenClaw: how an AI agent cleared an inbox of 2,000 emails",
@@ -1967,9 +1967,9 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-21",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Utvikleren tok en enkel Nokia 110 4G-knappetelefon og reverse-engineerte fastvaren for å få inn egen programvare. Den innebygde kalkulator-appen ble bygget om til en chat-app som styres fra talltastaturet. Appen sender meldingene videre til DeepSeeks chat-API, som kan kalle verktøy på selve 'telefonen': svare på spørsmål basert på informasjon lagret på SIM-kortet, vise batteriprosent, slå lommelykten av og på, starte et telefonanrop og sette en alarm. Deler av koden ble skrevet med hjelp fra kodeassistenten Codex, og alt ble testet direkte på selve telefonen.",
-    "howItWent": "Den største utfordringen var at telefonen bare har 48 MB minne, langt mindre enn det en vanlig KI-agent krever. Løsningen ble en forenklet, skreddersydd agent med mindre kodestørrelse, komprimerte data og gjenbrukte minnebuffere for å få alt til å passe. I dag er det en fungerende 'prototype': koden lastes inn i telefonens minne fra en datamaskin, og etter det kan telefonen kjøre fritt på mobildata uten kabel. Prosjektet ble lagt ut som et «Show HN»-innlegg på Hacker News og fikk positive tilbakemeldinger, blant annet på videodemonstrasjonen.",
-    "worthKnowing": "Dette er fortsatt et prototype-prosjekt, ikke et ferdig 'produkt': koden må lastes inn på nytt fra datamaskinen hver gang telefonen starter på nytt eller mister strøm, siden det ikke finnes noen permanent installasjon ennå. Utvikleren har heller ikke publisert all kildekoden offentlig, siden deler av prosjektet inneholder informasjon vedkommende ikke vil dele.",
+    "whatTheyDid": "Utvikleren tok en enkel Nokia 110 4G-knappetelefon og reverse-engineerte fastvaren for å få inn egen programvare. Den innebygde kalkulator-appen ble bygget om til en chat-app som styres fra talltastaturet. Appen sender meldingene videre til DeepSeeks chat-API, som kan kalle verktøy på selve telefonen: svare på spørsmål basert på informasjon lagret på SIM-kortet, vise batteriprosent, slå lommelykten av og på, starte et telefonanrop og sette en alarm. Deler av koden ble skrevet med hjelp fra kodeassistenten Codex, og alt ble testet direkte på selve telefonen.",
+    "howItWent": "Den største utfordringen var at telefonen bare har 48 MB minne, langt mindre enn det en vanlig KI-agent krever. Løsningen ble en forenklet, skreddersydd agent med mindre kodestørrelse, komprimerte data og gjenbrukte minnebuffere for å få alt til å passe. I dag er det en fungerende prototype: koden lastes inn i telefonens minne fra en datamaskin, og etter det kan telefonen kjøre fritt på mobildata uten kabel. Prosjektet ble lagt ut som et «Show HN»-innlegg på Hacker News og fikk positive tilbakemeldinger, blant annet på videodemonstrasjonen.",
+    "worthKnowing": "Dette er fortsatt et prototype-prosjekt, ikke et ferdig produkt: koden må lastes inn på nytt fra datamaskinen hver gang telefonen starter på nytt eller mister strøm, siden det ikke finnes noen permanent installasjon ennå. Utvikleren har heller ikke publisert all kildekoden offentlig, siden deler av prosjektet inneholder informasjon vedkommende ikke vil dele.",
     "en": {
       "title": "Developer built an AI agent into an old Nokia feature phone",
       "description": "By reverse-engineering the firmware of a Nokia 110 4G, a developer transformed the calculator app into an AI chat interface controlled via the keypad.",
@@ -1995,9 +1995,9 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En bruker kjørte og la merke til at motorlampen i bilen tente. I stedet for å kjøre rett til et verksted, ba vedkommende sin OpenClaw-agent («claw») om å ta seg av problemet. Agenten bestilte en OBD2-skanner (et lite apparat som kobles til bilens diagnoseport og leser ut feilkoder) fra Amazon.",
-    "howItWent": "Da skanneren kom, leste agenten av resultatene og fant at det var en sensorfeil — ikke noe alvorlig. Lampen ble undefinedstilt, og brukeren beskrev det selv som et problem løst uten verkstedbesøk, som sparte både tid og penger.",
-    "worthKnowing": "En OBD2-skanner kan bare lese av koden, ikke fysisk fikse en feil — hvis sensoren faktisk er defekt og ikke bare løst kontakt, kommer lampen gjerne tilbake. Dette er likevel en god første sjekk før man bruker tid og penger på et verkstedbesøk for noe som kan være en enkel undefinedstilling.",
-    "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å undefinedstille selv.",
+    "howItWent": "Da skanneren kom, leste agenten av resultatene og fant at det var en sensorfeil — ikke noe alvorlig. Lampen ble nullstilt, og brukeren beskrev det selv som et problem løst uten verkstedbesøk, som sparte både tid og penger.",
+    "worthKnowing": "En OBD2-skanner kan bare lese av koden, ikke fysisk fikse en feil — hvis sensoren faktisk er defekt og ikke bare løst kontakt, kommer lampen gjerne tilbake. Dette er likevel en god første sjekk før man bruker tid og penger på et verkstedbesøk for noe som kan være en enkel nullstilling.",
+    "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å nullstille selv.",
     "trending": false,
     "en": {
       "title": "Using an AI agent to order an OBD2 scanner and diagnose a check engine light",
@@ -2024,9 +2024,9 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-20",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "En bruker som driver en padelklubb med to baner, bygde først en n8n-arbeidsflyt som håndterte selve bestillingene og sjekket for dobbeltbookinger mellom banekalenderne. I neste runde la de til en KI-agent som 'samtalepartner': i stedet for at kunden fylte ut et bookingskjema, kunne kunden nå chatte naturlig med agenten, som samlet inn navn, ønsket bane og tidspunkt gjennom en vanlig samtale.",
-    "howItWent": "Det avgjørende skillet brukeren selv trakk opp var å holde «samtalen» og «logikken» 'separate': KI-agenten har bare ansvar for å forstå kunden og samle inn riktige detaljer, mens den ferdige, deterministiske n8n-arbeidsflyten (som allerede fungerte før agenten kom inn) fortsatt gjør selve bookingen og konfliktsjekken. Innlegget om dette fikk 34 poeng og 15 kommentarer på r/n8n.",
-    "worthKnowing": "Forfatteren påpeker selv at dette var vanskeligere enn det hørtes ut 'som': å få en KI-agent til å samle inn strukturerte data presist gjennom fri samtale krever mer finjustering enn et vanlig skjema. Ifølge forfatteren ble en tidlig, mer KI-tung versjon droppet fordi den hallusinerte, og den endelige løsningen brukte GPT-4o mini og kostet rundt 1 dollar for omtrent 150 vellykkede testsamtaler. Rådet til andre som bygger lignende ting er å ikke la agenten ta beslutninger den ikke trenger å ta — la den faste logikken (kalender, konflikter, bekreftelser) forbli en vanlig, forutsigbar arbeidsflyt.",
+    "whatTheyDid": "En bruker som driver en padelklubb med to baner, bygde først en n8n-arbeidsflyt som håndterte selve bestillingene og sjekket for dobbeltbookinger mellom banekalenderne. I neste runde la de til en KI-agent som samtalepartner: i stedet for at kunden fylte ut et bookingskjema, kunne kunden nå chatte naturlig med agenten, som samlet inn navn, ønsket bane og tidspunkt gjennom en vanlig samtale.",
+    "howItWent": "Det avgjørende skillet brukeren selv trakk opp var å holde «samtalen» og «logikken» separate: KI-agenten har bare ansvar for å forstå kunden og samle inn riktige detaljer, mens den ferdige, deterministiske n8n-arbeidsflyten (som allerede fungerte før agenten kom inn) fortsatt gjør selve bookingen og konfliktsjekken. Innlegget om dette fikk 34 poeng og 15 kommentarer på r/n8n.",
+    "worthKnowing": "Forfatteren påpeker selv at dette var vanskeligere enn det hørtes ut som: å få en KI-agent til å samle inn strukturerte data presist gjennom fri samtale krever mer finjustering enn et vanlig skjema. Ifølge forfatteren ble en tidlig, mer KI-tung versjon droppet fordi den hallusinerte, og den endelige løsningen brukte GPT-4o mini og kostet rundt 1 dollar for omtrent 150 vellykkede testsamtaler. Rådet til andre som bygger lignende ting er å ikke la agenten ta beslutninger den ikke trenger å ta — la den faste logikken (kalender, konflikter, bekreftelser) forbli en vanlig, forutsigbar arbeidsflyt.",
     "promptTemplate": "Bygg en n8n-arbeidsflyt der en KI-agent fører en naturlig samtale med kunden for å samle inn [hva som skal bestilles, f.eks. bane/bord/time], og sender de innsamlede detaljene videre til en egen, fast arbeidsflyt som gjør selve bookingen og sjekker om [kalenderressurs] allerede er tatt. Agenten skal aldri bekrefte en bestilling selv — det skal kun den faste logikken gjøre.",
     "en": {
       "title": "Use an AI agent to chat with customers without handling the booking",
@@ -2056,7 +2056,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En X-bruker lot en Grok Bot-ferdighet søke gjennom nettsteder som samler og selger telefonnumre (\"people search\"-sider og datameglere), fylle ut skjemaene for å be om at nummeret fjernes, og bekrefte fjerningen når selskapene svarte med e-post. Ferdigheten, kalt Spam-Call Scrubber, ble delt fritt slik at andre kunne bruke samme oppskrift, og kan settes til å sjekke på nytt med jevne mellomrom.",
     "howItWent": "Elon Musk svarte brukeren direkte på X og oppfordret alle som er slitne av spam-telefoner og -meldinger til å be sin egen Grok Bot gjøre det samme. Musk sa samtidig at Grok Bot nå gir hver bot sin egen e-postadresse og kan oppdage forsøk på svindel-e-post — men selve oppryddingsferdigheten er laget av brukeren, ikke av xAI.",
     "worthKnowing": "Dette krever Grok Bot-appen, og at du er komfortabel med at en agent fyller ut skjemaer med navn/adresse på vegne av deg hos en rekke ukjente nettsteder. Skjemaene varierer fra selskap til selskap, så det er verdt å sjekke manuelt et par av dem etterpå for å se at fjerningen faktisk er gjennomført.",
-    "promptTemplate": "Søk opp telefonnummeret mitt [ditt nummer] på de vanligste \"people search\"-sidene og datameglerne du finner. For hver side du finner nummeret 'på': fyll ut opt-out/fjern-meg-skjemaet med [navn/e-post], bekreft eventuelle e-poster som kommer tilbake, og før en liste over hvilke sider du har sendt krav til. Vis meg listen før du bekrefter noe permanent, og sjekk på nytt om [antall] uker om nummeret har dukket opp igjen.",
+    "promptTemplate": "Søk opp telefonnummeret mitt [ditt nummer] på de vanligste \"people search\"-sidene og datameglerne du finner. For hver side du finner nummeret på: fyll ut opt-out/fjern-meg-skjemaet med [navn/e-post], bekreft eventuelle e-poster som kommer tilbake, og før en liste over hvilke sider du har sendt krav til. Vis meg listen før du bekrefter noe permanent, og sjekk på nytt om [antall] uker om nummeret har dukket opp igjen.",
     "en": {
       "title": "Use an AI agent to remove your phone number from spam lists",
       "description": "After a user built a free Grok Bot skill to remove phone numbers from data brokers, Elon Musk publicly recommended the method on X.",
@@ -2114,14 +2114,14 @@ export const useCases: UseCase[] = [
     "votes": 215,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "Brukeren satte opp fire separate papirhandel-porteføljer — altså simulert handel uten ekte penger — på handelsplattformen Alpaca. Hver morgen før børsåpning fikk ChatGPT, Gemini, Claude og Perplexity (med Deep Research aktivert) nøyaktig samme prompt om markedet, og kunne bare svare BUY, SELL, HOLD eller CANCEL. Hele løpet kjørte automatisert i Python, og loggen over beslutninger ble delt offentlig uten at brukeren overstyrte noen avgjørelser.",
-    "howItWent": "Etter ni uker lå ChatGPT klart best an med +21,1 %, hjulpet av noen heldige helsesektor-valg der én aksje doblet seg og en annen steg 52 %. Perplexity endte nesten i undefined med +1,1 %, mens Gemini (-6,6 %) og Claude (-11,5 %) gikk med tap. Brukeren presiserte at dette er papirpenger, og at ni uker er for kort tid til å konkludere med at én modell er best til aksjehandel.",
-    "worthKnowing": "Det mest interessante funnet er kanskje ikke avkastningen, men 'adferden': ChatGPT satt helt stille i kontanter i nesten tre uker før den gjorde sin første handel. Et oppsett som dette kan altså ligge i ro lenge før det gjør noe — verdt å vite før man forventer daglig aktivitet.",
-    "promptTemplate": "Hver børsdag før markedet 'åpner': gå gjennom en papirhandel-portefølje på [beløp] og foreslå kjøp/salg basert på [din strategi eller risikonivå], kun med simulerte penger. Loggfør hver beslutning med én setning som begrunnelse, pluss porteføljens verdi, i en løpende logg. Etter [antall] 'uker': oppsummer resultatet mot [en referanseindeks]. Ikke legg inn ekte ordre — vis meg alle foreslåtte handler for godkjenning først.",
+    "howItWent": "Etter ni uker lå ChatGPT klart best an med +21,1 %, hjulpet av noen heldige helsesektor-valg der én aksje doblet seg og en annen steg 52 %. Perplexity endte nesten i null med +1,1 %, mens Gemini (-6,6 %) og Claude (-11,5 %) gikk med tap. Brukeren presiserte at dette er papirpenger, og at ni uker er for kort tid til å konkludere med at én modell er best til aksjehandel.",
+    "worthKnowing": "Det mest interessante funnet er kanskje ikke avkastningen, men adferden: ChatGPT satt helt stille i kontanter i nesten tre uker før den gjorde sin første handel. Et oppsett som dette kan altså ligge i ro lenge før det gjør noe — verdt å vite før man forventer daglig aktivitet.",
+    "promptTemplate": "Hver børsdag før markedet åpner: gå gjennom en papirhandel-portefølje på [beløp] og foreslå kjøp/salg basert på [din strategi eller risikonivå], kun med simulerte penger. Loggfør hver beslutning med én setning som begrunnelse, pluss porteføljens verdi, i en løpende logg. Etter [antall] uker: oppsummer resultatet mot [en referanseindeks]. Ikke legg inn ekte ordre — vis meg alle foreslåtte handler for godkjenning først.",
     "en": {
       "title": "Four AI models trade stocks autonomously with 1,000 kr each",
       "description": "A user let four different AI models manage separate 1,000 kr portfolios for nine weeks using a fixed morning routine. ChatGPT emerged as the winner.",
       "whatTheyDid": "The user set up four separate paper trading portfolios, which is simulated trading without real money, on the Alpaca platform. Every morning before the market opened, ChatGPT, Gemini, Claude, and Perplexity (with Deep Research enabled) received the exact same prompt regarding the market. They were only allowed to respond with BUY, SELL, HOLD, or CANCEL. The entire process was automated using Python, and the decision log was shared publicly without the user overriding any choices.",
-      "howItWent": "After nine weeks, ChatGPT performed the best with a return of +21.1 %. This was aided by lucky picks in the healthcare sector, where one stock doubled and another rose 52 %. Perplexity finished near undefined with +1.1 %, while Gemini (-6.6 %) and Claude (-11.5 %) both saw losses. The user noted that this involved paper money and that nine weeks is too short a timeframe to conclude which model is truly best at stock trading.",
+      "howItWent": "After nine weeks, ChatGPT performed the best with a return of +21.1 %. This was aided by lucky picks in the healthcare sector, where one stock doubled and another rose 52 %. Perplexity finished near zero with +1.1 %, while Gemini (-6.6 %) and Claude (-11.5 %) both saw losses. The user noted that this involved paper money and that nine weeks is too short a timeframe to conclude which model is truly best at stock trading.",
       "worthKnowing": "The most interesting finding might not be the returns, but the behavior. ChatGPT sat entirely in cash for almost three weeks before making its first trade. This means an AI agent setup like this can remain idle for long periods before taking action, which is important to know if you expect daily activity.",
       "promptTemplate": "Every trading day before the market opens: review a paper trading portfolio of [amount] and suggest buys/sells based on [your strategy or risk level], using only simulated money. Log each decision with a one sentence justification, plus the portfolio value, in a running log. After [number] weeks: summarize the result against [a benchmark index]. Do not place real orders, show me all suggested trades for approval first."
     }
@@ -2174,7 +2174,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En agent fikk i oppgave å søke gjennom offentlige registre for ukrevde midler knyttet til brukerens navn og tidligere adresser.",
     "howItWent": "På rundt fem minutter fant agenten over 1500 dollar i ukrevd tilgode, og fylte ut det nødvendige papirarbeidet for å starte kravet.",
     "worthKnowing": "Kravet var sendt inn, men ikke utbetalt da saken ble delt — denne typen prosess kan ta tid hos myndighetene selv etter at kravet er korrekt registrert.",
-    "promptTemplate": "Søk i offentlige registre for ukrevde midler, forsikringsutbetalinger eller tilgodehavender knyttet til [navn] og tidligere 'adresser': [liste adresser]. Oppsummer hva du finner med kilde og beløp, og foreslå neste skritt for å kreve pengene — vis meg forslaget for godkjenning før noe sendes inn.",
+    "promptTemplate": "Søk i offentlige registre for ukrevde midler, forsikringsutbetalinger eller tilgodehavender knyttet til [navn] og tidligere adresser: [liste adresser]. Oppsummer hva du finner med kilde og beløp, og foreslå neste skritt for å kreve pengene — vis meg forslaget for godkjenning før noe sendes inn.",
     "trending": false,
     "en": {
       "title": "Finding unclaimed money and starting the claim",
@@ -2505,7 +2505,7 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-15",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "En kommentator pekte på en praktisk forskjell mellom 'agenttyper': en agent som styrer en hel datamaskin og nettleser, kan rett og slett bli pekt mot et hvilket som helst kodelager.",
+    "whatTheyDid": "En kommentator pekte på en praktisk forskjell mellom agenttyper: en agent som styrer en hel datamaskin og nettleser, kan rett og slett bli pekt mot et hvilket som helst kodelager.",
     "howItWent": "Dette står i kontrast til skybaserte kode-agenter som ofte er bundet til ett bestemt, forhåndskonfigurert repo.",
     "worthKnowing": "Fleksibiliteten til en datamaskin-styrt agent har en kostnad i hastighet og presisjon sammenlignet med en spesialisert kode-agent — valget bør styres av oppgaven, ikke av hva som er mest fleksibelt på papiret.",
     "trending": false,
@@ -2519,7 +2519,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "cowork-hva-folk-bruker",
-    "title": "Slik bruker folk Claude 'Cowork': mest rutinearbeid rundt selve jobben",
+    "title": "Slik bruker folk Claude Cowork: mest rutinearbeid rundt selve jobben",
     "description": "Anthropic har gått gjennom 1,2 millioner økter fra mai 2026. Størst er forretningsprosesser og drift (33,4 %), for eksempel å samle spredte oppdateringer i én rapport, lage sjekklister og avstemme regneark. Deretter kommer innholdsproduksjon (16,4 %), som utkast til presentasjoner og tilbud, og research (6,4 %).",
     "agents": [
       "claude-cowork"
@@ -2538,7 +2538,7 @@ export const useCases: UseCase[] = [
     "worthKnowing": "",
     "trending": false,
     "en": {
-      "title": "How people use Claude 'Cowork': mostly routine work tasks",
+      "title": "How people use Claude Cowork: mostly routine work tasks",
       "description": "Anthropic analyzed 1,200,000 sessions from May 2026. The biggest use case is business processes and operations (33.4 %), such as consolidating updates into reports, creating checklists, and reconciling spreadsheets."
     }
   },
@@ -2618,7 +2618,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "chatgpt-hverdagsbruk",
-    "title": "Hva folk faktisk bruker ChatGPT 'til': praktiske råd, informasjon og skriving",
+    "title": "Hva folk faktisk bruker ChatGPT til: praktiske råd, informasjon og skriving",
     "description": "OpenAI har analysert 1,5 millioner samtaler. Omtrent tre av fire dreier seg om praktisk veiledning, informasjonssøk eller skriving. Rundt halvparten av meldingene er spørsmål der folk ber om råd, og rundt 40 % er oppgaver der ChatGPT skal gjøre noe, som å skrive en tekst eller lage en plan.",
     "agents": [
       "chatgpt"
@@ -2692,7 +2692,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "gemini-husarbeid",
-    "title": "Fire husholdningstips med 'Gemini': kjøleskap, bilder, kvitteringer og kjøp",
+    "title": "Fire husholdningstips med Gemini: kjøleskap, bilder, kvitteringer og kjøp",
     "description": "Google viser hvordan Gemini kan foreslå ukemeny ut fra det du har i kjøleskapet, hjelpe deg å feilsøke små reparasjoner ut fra bilder, hente ut opplysninger fra månedens kvitteringer og sammenligne store kjøp.",
     "agents": [
       "gemini"
@@ -2767,7 +2767,7 @@ export const useCases: UseCase[] = [
   {
     "id": "manus-cv-nettside",
     "title": "Gjør CV-en om til en personlig nettside",
-    "description": "Et eksempel som brukere har delt på Manus sin 'nettside': en bruker lot agenten gjøre CV-en om til en responsiv, personlig nettside.",
+    "description": "Et eksempel som brukere har delt på Manus sin nettside: en bruker lot agenten gjøre CV-en om til en responsiv, personlig nettside.",
     "agents": [
       "manus"
     ],
@@ -2814,7 +2814,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "grok-bot-booking",
-    "title": "Grok Bot for større 'oppgaver': bestille kaffe eller booke middag",
+    "title": "Grok Bot for større oppgaver: bestille kaffe eller booke middag",
     "description": "xAI beskriver Grok Bot som løsningen for oppgaver som består av flere steg, som å bestille kaffe eller booke middag, mens enklere koblinger tar seg av ting som å sjekke kalenderen. Eksempelet gjelder Tesla-førere som styrer det med stemmen.",
     "agents": [
       "grok-bot"
@@ -2864,7 +2864,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "n8n-personlig-assistent",
-    "title": "Personlig assistent på Telegram med 'tale': e-post, kalender og oppgaver",
+    "title": "Personlig assistent på Telegram med tale: e-post, kalender og oppgaver",
     "description": "En n8n-mal lar deg sende tekst eller talemeldinger til en Telegram-bot. En KI-agent kan oppsummere uleste e-poster, sjekke kalenderavtaler og styre oppgavelisten din i Google Tasks.",
     "agents": [
       "n8n"
@@ -2889,7 +2889,7 @@ export const useCases: UseCase[] = [
   },
   {
     "id": "openclaw-hverdag",
-    "title": "'OpenClaw': daglige oppsummeringer, research, påminnelser og nettleserstyring",
+    "title": "OpenClaw: daglige oppsummeringer, research, påminnelser og nettleserstyring",
     "description": "I OpenClaws egen dokumentasjon nevnes personlige oppsummeringer, research og utkast, påminnelser og automatisering av nettleseren. En oppgave du sender fra mobilen kjører på en server, og svaret kommer tilbake i chatten.",
     "agents": [
       "openclaw"
@@ -3030,7 +3030,7 @@ export const useCases: UseCase[] = [
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
     "whatTheyDid": "En OpenClaw-agent overvåker eksterne hendelser (som vær og globale nyheter) og varsler familien via e-post.",
-    "howItWent": "Systemet fungerer som en ekstra 'sikkerhetsvakt' som holder familien oppdatert på ting som betyr noe.",
+    "howItWent": "Systemet fungerer som en ekstra «sikkerhetsvakt» som holder familien oppdatert på ting som betyr noe.",
     "worthKnowing": "Dette viser hvordan agenter kan kobles til både sanntidsdata og personlig kommunikasjon.",
     "en": {
       "title": "Monitor international weather and events to email your family",
@@ -3111,7 +3111,7 @@ export const useCases: UseCase[] = [
     "dateAdded": "2026-10-27",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
-    "whatTheyDid": "Hermes overvåker kanban-tavler for oppgaver som har blitt stående i 'blocked' status. Den undersøker årsaken til blokkeringen, forsøker å utføre tiltak for å løse den, og sender varsler til Discord. Den kan også håndtere mer spesifikke feil, som problemer med innlogging i Home Assistant etter en flytteprosess.",
+    "whatTheyDid": "Hermes overvåker kanban-tavler for oppgaver som har blitt stående i «blocked» status. Den undersøker årsaken til blokkeringen, forsøker å utføre tiltak for å løse den, og sender varsler til Discord. Den kan også håndtere mer spesifikke feil, som problemer med innlogging i Home Assistant etter en flytteprosess.",
     "howItWent": "Brukerne rapporterer at det hjelper med å holde prosesser i gang og fanger opp feil som ellers ville blitt liggende stille.",
     "worthKnowing": "Kan også brukes til å fikse systemfeil som krever automatisk rekonfigurering.",
     "en": {
