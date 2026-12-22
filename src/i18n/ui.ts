@@ -18,6 +18,7 @@ const no = {
   footerAbout: "Om Agentverden",
   footer: {
     about: "Om",
+    guides: "Guider",
     news: "Nytt",
     ebook: "Gratis e-bok",
     submit: "Send inn en erfaring",
@@ -76,6 +77,7 @@ const en: Dict = {
   footerAbout: "About Agentverden",
   footer: {
     about: "About",
+    guides: "Guides",
     news: "Latest",
     ebook: "Free e-book",
     submit: "Share an experience (Norwegian)",

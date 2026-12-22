@@ -8,6 +8,7 @@ import { pageLd } from "@/lib/pageLd";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import UseCaseGrid from "@/components/UseCaseGrid";
 import { agents, agentSeo } from "@/data/agents";
+import { guides } from "@/data/guides";
 import { categories } from "@/data/categories";
 import { useCases, hasPage, isReviewed } from "@/data/useCases";
 import { agentName, categoryText, ucText } from "@/i18n/content";
@@ -262,6 +263,22 @@ export function AgentView({ slug, lang }: { slug: string; lang: Lang }) {
           <UseCaseGrid items={items} lang={lang} />
         ) : (
           <p className="text-sm text-neutral-500">{t.noneForAgent}</p>
+        )}
+        {guides.some((g) => g.agents.includes(slug)) && (
+          <section className="section">
+            <h2 className="section-title">{lang === "no" ? "Les også" : "Read next"}</h2>
+            <ul className="guide-list">
+              {guides
+                .filter((g) => g.agents.includes(slug))
+                .map((g) => (
+                  <li key={g.slug}>
+                    <Link href={localePath(lang, `/guider/${g.slug}/`)} className="prose-link">
+                      {g[lang].title}
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+          </section>
         )}
         {lang === "no" && (
           <div className="section">

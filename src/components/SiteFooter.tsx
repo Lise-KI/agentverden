@@ -44,6 +44,7 @@ export default function SiteFooter({ lang }: { lang: Lang }) {
           <h2>Agentverden</h2>
           <ul>
             <li><Link href={href("/om")}>{t.footer.about}</Link></li>
+            <li><Link href={href("/guider")}>{t.footer.guides}</Link></li>
             <li><Link href={href("/nytt")}>{t.footer.news}</Link></li>
             <li><Link href={href("/ebok")}>{t.footer.ebook}</Link></li>
             <li><Link href="/send-inn">{t.footer.submit}</Link></li>

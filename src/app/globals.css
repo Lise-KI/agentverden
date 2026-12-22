@@ -343,6 +343,23 @@ a { text-underline-offset: 0.16em; }
 .aside-box { display: grid; gap: var(--space-sm); padding: var(--space-lg); background: var(--paper-2); border-radius: var(--radius-card); }
 .aside-box h2 { font-size: var(--text-lg); }
 .aside-box p { font-size: var(--text-sm); color: var(--ink-2); }
+.card h2 a { color: var(--ink); text-decoration: none; }
+.card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card h2 a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.card h2 { line-height: 1.15; }
+.card p { color: var(--ink-2); }
+
+/* Guider */
+.guide-list { list-style: disc; margin: var(--space-sm) 0 0; padding-left: 1.25rem; display: grid; gap: var(--space-xs); color: var(--ink-2); }
+.guide-list li::marker { color: var(--accent); }
+.article__section .guide-list + p, .article__section p + .guide-list { margin-top: var(--space-sm); }
+.guide-examples { margin-top: var(--space-md); }
+.guide-examples .cards { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .guide-examples .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.guide-examples .card h3 { font-size: var(--text-lg); }
+.faq { margin: var(--space-sm) 0 0; display: grid; gap: var(--space-md); }
+.faq dt { font-weight: 600; color: var(--ink); }
+.faq dd { margin: var(--space-2xs, 0.25rem) 0 0; color: var(--ink-2); }
 
 .faq details { border-top: 1px solid var(--rule); }
 .faq details:last-of-type { border-bottom: 1px solid var(--rule); }

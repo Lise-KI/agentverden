@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { agents } from "@/data/agents";
 import { categories } from "@/data/categories";
 import { articles } from "@/data/articles";
+import { guides } from "@/data/guides";
 import { useCases } from "@/data/useCases";
 import { BASE_URL, hasEnglish, localePath } from "@/i18n/lang";
 
@@ -40,6 +41,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/personvern/", undefined],
     ["/ansvarsfraskrivelse/", undefined],
     ["/ebok/", undefined],
+    ["/guider/", newest(guides.map((g) => ({ dateAdded: g.updated })))],
+    ...guides.map((g): [string, string | undefined] => [`/guider/${g.slug}/`, g.updated]),
     ...agents.map((a): [string, string | undefined] => [
       `/agenter/${a.slug}/`,
       newest(useCases.filter((u) => u.agents.includes(a.slug))),
