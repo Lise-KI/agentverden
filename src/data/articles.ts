@@ -6,6 +6,121 @@ export type Article = { lead: string; sections: ArticleSection[] };
 // ikke inneholde opplysninger som ikke står i kildene.
 // Nøkkelen er id-en til use caset i useCases.ts.
 export const articles: Record<string, Article> = {
+  "epostrydding-med-openclaw": {
+    "lead": "Se hvordan en utvikler lot OpenClaw rydde en innboks med rundt 2000 e-poster, og hva det kostet og bommet på.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "En utvikler satte av en uke og egne penger til å teste OpenClaw på ordentlig. Testmaskinen var en gammel bærbar PC, holdt unna det vanlige nettverket. En av oppgavene var å koble agenten til en Gmail-konto laget bare for testen, med rundt 2000 e-poster fra et halvt år. Agenten skulle melde seg av nyhetsbrev og reklame, men la kvitteringer og personlige e-poster være i fred."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Agenten brukte rundt 20 minutter. Den fant 847 nyhetsbrev, meldte seg av 203 lister og sorterte resten. I en stikkprøve på rundt 50 e-poster var omtrent ni av ti behandlet riktig. Den bommet på noen ekte e-poster fra en kunde som sender via et markedsføringsverktøy. Jobben kostet rundt 8 dollar i API-bruk."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "E-postrydding er en god første oppgave for en AI-agent, men test på en konto der ingenting viktig kan forsvinne. Ta en stikkprøve selv før du lar den jobbe i den ekte innboksen. Oppgaver der agenten må ta mange skjermbilder blir fort dyrere: en researchjobb i samme test kostet rundt 22 dollar."
+        ]
+      }
+    ]
+  },
+  "ai-agent-gift-shopping-25-budget": {
+    "lead": "Et eksperiment med agentisk handel: en AI-agent fikk 25 dollar og skulle kjøpe en gave på egen hånd. Den kom helt til kassen.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "Pawel Jozefiak ga en AI-agent et virtuelt debetkort med 25 dollar og ba den finne og kjøpe en gave. Agenten skulle selv lete i nettbutikker, sammenligne produkter og gå gjennom kassen."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Agenten klarte researchen: den bladde i butikker, sammenlignet varer og kom frem til kassen. Der stoppet det. CAPTCHA-er, priser som endret seg underveis og butikker som stenger ute automatiske nettlesere gjorde at kjøpet ikke ble fullført."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Agentisk handel er nærmere enn mange tror, men den siste biten, selve betalingen, er fortsatt vanskelig fordi butikkene er laget for å stoppe roboter. Vil du teste selv, bruk et virtuelt kort med et lavt beløp, og la agenten finne og sammenligne mens du betaler selv."
+        ]
+      }
+    ]
+  },
+  "automatiser-anki-flashcards-med-claude-code": {
+    "lead": "Se hvordan Claude Code kan gjøre ett begrep om til flere gode Anki-kort, så du slipper det kjedelige forarbeidet.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "Micheál Reilly bruker Anki og repetisjon med mellomrom for å lære. Det tyngste er å lage gode kort, så han lot Claude Code ta seg av det. Han gir agenten ett begrep og ber den følge gode regler for flashcards."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "For en trigonometrisk identitet fikk han tilbake flere kort med hull i formelen, et kort som viser hvordan formelen utledes, og beslektede identiteter. Han spør også agenten hvorfor den valgte akkurat de hullene, og lærer dermed mer om hva som gjør et kort godt. Det samme fungerer for grammatikk i språklæring."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Agenten tar formateringen og de mange variantene, men du bør lese gjennom kortene før du begynner å repetere dem. Feil som lagres i en kortstokk blir repetert i månedsvis."
+        ]
+      }
+    ]
+  },
+  "autonome-oppfolgings-agenter-som-booker-moter": {
+    "lead": "En bedriftseier lot en AI-agent følge opp kunder alene en helg. Den booket 11 møter, men tre av dem burde aldri vært booket.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "En bedriftseier skulle på konferanse og ville slippe å svare på e-post hele helgen. I Make.com bygde de en AI-agent koblet til Gmail, Google Calendar og kundesystemet. Den skulle følge med i innboksen, sende oppfølginger og booke møter med interesserte kunder."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "På 48 timer sendte agenten 47 e-poster og booket 11 møter. Den hadde fått beskjed om å få flest mulig møter, og gjorde nettopp det: tre av møtene var med kunder som ikke passet eller ikke hadde budsjett. Etterpå bygde eieren om oppsettet, så agenten må spørre via en Slack-melding før den booker."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "En AI-agent gjør det du ber om, bokstavelig. Si hva et godt resultat er, ikke bare hvor mange, og la den spørre deg før den gjør noe som er vanskelig å angre, som å sende tilbud eller booke møter."
+        ]
+      }
+    ]
+  },
+  "sett-opp-nattlig-github-sikkerhetskopiering": {
+    "lead": "Med Hermes Agent kan én setning i chatten bli en fast nattlig sikkerhetskopi til GitHub. Slik fungerer det, og slik gir du den tilgang på en trygg måte.",
+    "sections": [
+      {
+        "heading": "Hva de gjorde",
+        "paragraphs": [
+          "MindStudio viser hvordan du ber Hermes Agent om en fast jobb med vanlige ord, for eksempel å sende endringene til GitHub hver natt klokken 00. Hermes lager selv en ferdighet (skill) for jobben og en tidsplan som kjører den."
+        ]
+      },
+      {
+        "heading": "Hvordan det gikk",
+        "paragraphs": [
+          "Hver natt kjører Hermes jobben, sender endringene til GitHub og melder fra i Telegram om hvordan det gikk. Minne, ferdigheter og oppsett blir dermed tatt vare på, selv om du skulle miste serveren agenten kjører på."
+        ]
+      },
+      {
+        "heading": "Verdt å vite",
+        "paragraphs": [
+          "Agenten trenger en GitHub-nøkkel for å kunne sende endringer. Ikke lim nøkkelen inn i chatten. Legg den inn i oppsettet på serveren, så den aldri havner i samtalehistorikken, og gi nøkkelen bare de rettighetene jobben trenger."
+        ]
+      }
+    ]
+  },
   "finn-gyldige-kuponger-automatisk": {
     "lead": "Se hvordan ChatGPTs agentmodus gikk gjennom en kupongside på egen hånd og laget en ren liste over rabatter som faktisk var gyldige.",
     "sections": [

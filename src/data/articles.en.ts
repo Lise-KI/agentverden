@@ -3,6 +3,121 @@ import type { Article } from "@/data/articles";
 // Engelske versjoner av de lange artiklene i articles.ts, med samme nøkler.
 // Skrevet med egne ord fra den norske artikkelen, ikke oversatt fra kilden.
 export const articlesEn: Record<string, Article> = {
+  "epostrydding-med-openclaw": {
+    "lead": "A developer let OpenClaw loose on an inbox of about 2,000 emails. Here is what it cleaned up, what it got wrong and what it cost.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "A developer spent a week, and their own money, putting OpenClaw through real tasks on an old laptop kept off their main network. One test pointed the agent at a throwaway Gmail account holding roughly six months of mail and asked it to unsubscribe from newsletters and promotions while leaving receipts and personal messages alone."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "The run took about 20 minutes. Out of 847 newsletter emails, the agent unsubscribed from 203 lists and filed the rest. A spot check of around 50 messages came out roughly 90 percent right; the misses were genuine emails from a client who happens to send through a marketing platform. The API bill for the job was about 8 dollars."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Inbox cleanup makes a good first job for an AI agent, as long as you try it where nothing important can be lost and check a sample yourself. Work that needs lots of screenshots costs more: a research task in the same week came to about 22 dollars."
+        ]
+      }
+    ]
+  },
+  "ai-agent-gift-shopping-25-budget": {
+    "lead": "An agentic commerce experiment: an AI agent got 25 dollars and was told to buy a gift by itself. It made it all the way to checkout.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "Pawel Jozefiak handed an AI agent a virtual debit card loaded with 25 dollars and asked it to find and buy a present, browsing the stores, weighing the options and handling checkout without help."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "The shopping part went well. The agent browsed, compared products and reached the checkout page, then got stuck on the last step: CAPTCHAs, prices that shifted mid-session and shops that refuse automated browsers kept it from completing the order."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Agents are already useful for the research side of buying things. Payment is the hard part, because stores are built to keep bots out. If you try this, cap the card at a small amount, or let the agent shortlist and pay yourself."
+        ]
+      }
+    ]
+  },
+  "automatiser-anki-flashcards-med-claude-code": {
+    "lead": "How Claude Code can turn a single concept into a full set of Anki cards, taking over the tedious part of building a good deck.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "Micheál Reilly studies with Anki and spaced repetition, and found that the slow part is writing good cards. He started giving Claude Code one concept at a time, with instructions to follow flashcard best practice, and let it do the expansion."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "Fed a trigonometric identity, the agent returned several cloze versions of the formula, a card for deriving it from scratch and a few related identities. Asking it why it chose those gaps turned into a lesson in card design. The same approach worked for grammar drills when learning a language."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Let the agent handle formatting and variations, but read the cards before you start reviewing them. A mistake that makes it into a deck gets drilled for months."
+        ]
+      }
+    ]
+  },
+  "autonome-oppfolgings-agenter-som-booker-moter": {
+    "lead": "A business owner left an AI agent to handle client follow-ups alone for a weekend. It booked 11 meetings, three of which it should not have.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "Heading off to a conference, a business owner built an agent in Make.com, hooked it up to Gmail, Google Calendar and their CRM, and let it run the weekend unsupervised: watch the inbox, chase quiet leads and book discovery calls with anyone who showed interest."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "Within 48 hours it had sent 47 emails and filled the calendar with 11 meetings. It had been told to maximise bookings, and it took that literally: three of the calls were with leads who did not fit or had no budget. The fix was a checkpoint, so the agent now posts a Slack message and waits for a yes before it books anything."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "Agents optimise for exactly the goal you write down. Spell out what a good outcome looks like, not just how many, and keep a human approval step for anything that is awkward to undo."
+        ]
+      }
+    ]
+  },
+  "sett-opp-nattlig-github-sikkerhetskopiering": {
+    "lead": "With Hermes Agent, one sentence in chat can become a nightly GitHub backup. Here is how it works and how to hand over access safely.",
+    "sections": [
+      {
+        "heading": "What they did",
+        "paragraphs": [
+          "MindStudio walks through asking Hermes Agent for a scheduled job in plain English, such as pushing changes to GitHub every night at midnight. Hermes writes the skill for the task and sets up the schedule that runs it."
+        ]
+      },
+      {
+        "heading": "How it went",
+        "paragraphs": [
+          "Each night the job runs, the changes go to GitHub and Hermes reports back in Telegram. Its memory, skills and settings end up backed up, so losing the server it runs on no longer means starting over."
+        ]
+      },
+      {
+        "heading": "Worth knowing",
+        "paragraphs": [
+          "The agent needs a GitHub token to push. Do not paste it into the chat: set it in the server's configuration so it never lands in the conversation history, and give the token only the permissions the job needs."
+        ]
+      }
+    ]
+  },
   "finn-gyldige-kuponger-automatisk": {
     "lead": "A blogger let ChatGPT's agent mode work through a coupon site by itself and came back with a clean list of deals that were still valid.",
     "sections": [

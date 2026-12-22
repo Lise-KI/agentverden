@@ -4,6 +4,17 @@
 import type { Lang } from "@/i18n/lang";
 
 export const seoTitles: Record<string, Partial<Record<Lang, string>>> = {
+  "epostrydding-med-openclaw": {
+    no: "Rydd innboksen med en AI-agent: en uke med OpenClaw",
+    en: "OpenClaw test: an AI agent cleans a 2,000-email inbox",
+  },
+  "ai-agent-gift-shopping-25-budget": {
+    no: "Agentisk handel: AI-agenten som skulle kjøpe en gave",
+    en: "Agentic commerce test: an AI agent buys a $25 gift",
+  },
+  "sett-opp-nattlig-github-sikkerhetskopiering": {
+    no: "Nattlig GitHub-backup med AI-agenten Hermes",
+  },
   "finn-gyldige-kuponger-automatisk": {
     no: "Finn gyldige rabattkuponger med en AI-agent",
   },

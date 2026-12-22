@@ -100,11 +100,11 @@ export const useCases: UseCase[] = [
     "title": "La en AI-agent handle en gave med et budsjett på 25 dollar",
     "description": "Se hvordan en agent kan navigere i nettbutikker, sammenligne produkter og fylle ut handlekurven for en billig gave.",
     "agents": [
-      "chatgpt-agent"
+      "egen-agent"
     ],
     "category": "shopping-errend",
     "source": "Pawel Jozefiak",
-    "sourceDate": "januar 2026",
+    "sourceDate": "mars 2026",
     "sourceUrl": "https://wiz.jock.pl/articles/ai-agent-shopping-experiment-real-money-2026/",
     "sourceChecked": true,
     "isNew": true,
@@ -1549,7 +1549,7 @@ export const useCases: UseCase[] = [
     ],
     "category": "innhold-kreativt",
     "source": "ActuallyMaybe",
-    "sourceDate": "Oktober 2026",
+    "sourceDate": "januar 2026",
     "sourceUrl": "https://actuallymaybe.com/blog/agentic-ai-anki-flashcard-creation/",
     "sourceChecked": true,
     "isNew": false,
@@ -1782,7 +1782,7 @@ export const useCases: UseCase[] = [
     ],
     "category": "programvare-devops",
     "source": "MindStudio",
-    "sourceDate": "oktober 2026",
+    "sourceDate": "mai 2026",
     "sourceUrl": "https://www.mindstudio.ai/blog/hermes-agent-cron-jobs-plain-english-github-backup",
     "sourceChecked": true,
     "isNew": false,
