@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import SiteSearch from "@/components/SiteSearch";
 import CategoryTiles from "@/components/CategoryTiles";
 import EbookPromo from "@/components/EbookPromo";
+import { AdBanner, PartnerRow, SponsoredExampleCard } from "@/components/Ads";
+import { ads } from "@/data/sponsors";
 import TrendingGrid from "@/components/TrendingGrid";
 import UseCaseCard from "@/components/UseCaseCard";
 import { useCases, hasPage } from "@/data/useCases";
@@ -53,14 +55,18 @@ export function homeMetadata(lang: Lang): Metadata {
   return { alternates: canonicalFor(lang, "/") };
 }
 
-export default function HomeView({ lang }: { lang: Lang }) {
+// adPreview=true viser alle annonseplassene som tomme, merkede plasser.
+// Brukes bare av forhåndsvisningen /sponsor/plasser/.
+export default function HomeView({ lang, adPreview = false }: { lang: Lang; adPreview?: boolean }) {
   const t = T[lang];
   // Påmeldingen vises på engelsk når det engelske Brevo-skjemaet finnes.
   const signup = lang === "no" || Boolean(BREVO_FORM_ACTION_EN);
   const href = (p: string) => localePath(lang, p);
   const withPage = [...useCases].sort(byNewest).filter(hasPage);
   const trending = useCases.filter((u) => u.trending);
-  const latest = withPage.slice(0, 7);
+  // Et sponset eksempel tar plassen til det sjuende kortet, så rutenettet går opp.
+  const showSponsored = adPreview || Boolean(ads.sponsetEksempel);
+  const latest = withPage.slice(0, showSponsored ? 6 : 7);
 
   const siteLd = {
     "@context": "https://schema.org",
@@ -87,8 +93,9 @@ export default function HomeView({ lang }: { lang: Lang }) {
 
   return (
     <main className="home">
-      <JsonLd data={siteLd} />
+      {!adPreview && <JsonLd data={siteLd} />}
       <div className="container">
+        <AdBanner slot="topp" lang={lang} preview={adPreview} />
         <section className="home-search" aria-labelledby="home-h1">
           <h1 id="home-h1">{t.h1}</h1>
           <SiteSearch lang={lang} size="large" />
@@ -112,13 +119,21 @@ export default function HomeView({ lang }: { lang: Lang }) {
           </section>
         )}
 
+        <AdBanner slot="midt" lang={lang} preview={adPreview} />
+
         <section className="home-section" aria-labelledby="nyeste">
           <div className="home-section__head">
             <h2 id="nyeste">{t.latest}</h2>
             <Link href={href("/nytt")}>{t.seeAll}</Link>
           </div>
           <ul className="cards cards--four">
-            {latest.map((u) => (
+            {latest.slice(0, 2).map((u) => (
+              <li key={u.id} style={{ display: "grid" }}>
+                <UseCaseCard item={u} lang={lang} />
+              </li>
+            ))}
+            <SponsoredExampleCard lang={lang} preview={adPreview} />
+            {latest.slice(2).map((u) => (
               <li key={u.id} style={{ display: "grid" }}>
                 <UseCaseCard item={u} lang={lang} />
               </li>
@@ -147,6 +162,8 @@ export default function HomeView({ lang }: { lang: Lang }) {
             <figcaption>{t.letterCaption}</figcaption>
           </figure>
         </section>
+
+        <PartnerRow lang={lang} preview={adPreview} />
 
         <p className="home-safe">
           <strong>{t.safe[0]}</strong> {t.safe[1]}

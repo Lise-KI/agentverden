@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Public_Sans } from "next/font/google";
-import SponsorBar from "@/components/SponsorBar";
+import { SponsorBar } from "@/components/Ads";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { sunThemeScript } from "@/lib/sunTheme";
@@ -48,7 +48,7 @@ export default function RootShell({ lang, children }: { lang: Lang; children: Re
       <head>
         <script dangerouslySetInnerHTML={{ __html: sunThemeScript }} />
       </head>
-      <body className="flex min-h-full flex-col pb-[var(--sponsor-bar-height)]">
+      <body className="flex min-h-full flex-col">
         <a className="skip" href="#innhold">
           {UI[lang].skip}
         </a>
