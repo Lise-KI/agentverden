@@ -42,6 +42,22 @@ const SRC_CLAUDE = {
   checked: CHECKED,
 };
 
+const SRC_COWORK_START = {
+  label: { no: "Kom i gang med Claude Cowork (support.claude.com)", en: "Get started with Claude Cowork (support.claude.com)" },
+  url: "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+  checked: CHECKED,
+};
+const SRC_COWORK_DOCS = {
+  label: { no: "Claude Cowork og chat i én samtale (claude.com)", en: "Claude Cowork and chat in one conversation (claude.com)" },
+  url: "https://claude.com/docs/cowork/overview",
+  checked: CHECKED,
+};
+const SRC_COWORK_MERGE = {
+  label: { no: "Claude Cowork og chat er nå én Claude (claude.com, 16.09.2026)", en: "Claude Cowork and chat are now one Claude (claude.com, 16 Sep 2026)" },
+  url: "https://claude.com/resources/articles/cowork-is-now-claude",
+  checked: CHECKED,
+};
+
 export const guides: Guide[] = [
   /* ------------------------------------------------------------------ */
   {
@@ -695,6 +711,174 @@ export const guides: Guide[] = [
         {
           q: "Are there free AI agents?",
           a: "Several assistants with agent features have free plans with limits, and open-source tools like OpenClaw can be run yourself. Paid plans usually raise the limits.",
+        },
+      ],
+    },
+  },
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "hva-er-claude-cowork",
+    published: CHECKED,
+    updated: CHECKED,
+    agents: ["claude-cowork", "claude", "claude-code"],
+    sources: [SRC_COWORK_START, SRC_COWORK_DOCS, SRC_COWORK_MERGE, SRC_CLAUDE],
+    no: {
+      title: "Hva er Claude Cowork? Slik bruker du det",
+      seoTitle: "Hva er Claude Cowork? Forklart på norsk",
+      description:
+        "Claude Cowork forklart på norsk: hva det er, hva det koster, hvordan du kommer i gang og hva folk faktisk bruker det til. Med råd om trygg bruk.",
+      lead:
+        "Claude Cowork er den delen av Claude som gjør oppgaver for deg i stedet for bare å svare. Du beskriver hva du vil ha, og Claude jobber seg gjennom stegene selv, og leverer ferdige filer.",
+      sections: [
+        {
+          heading: "Kort forklart",
+          paragraphs: [
+            "Anthropic beskriver Cowork som den samme agent-teknologien som driver kodeverktøyet Claude Code, men laget for vanlig kontorarbeid og uten at du trenger et terminalvindu. I stedet for ett svar om gangen kan Claude ta på seg en oppgave med mange steg: søke på nettet, lese filene dine, regne og sette sammen resultatet.",
+            "Det gjør Cowork til en [AI-agent](/guider/hva-er-en-ai-agent/): et verktøy som handler på dine vegne, ikke bare skriver tekst.",
+          ],
+        },
+        {
+          heading: "Hva du kan be Cowork om",
+          list: [
+            "Research som tar tid, for eksempel en sammenligning av verktøy for et lite team. Oppgaven fortsetter i skyen selv om du lukker PC-en.",
+            "Ferdige filer: dokumenter, regneark med formler som virker og presentasjoner du kan åpne i PowerPoint.",
+            "Gjennomgang av egne notater eller dokumenter, som å trekke ut hovedtemaer fra fem intervjuer med et sitat til hvert.",
+            "Faste oppgaver på timeplan, for eksempel et sammendrag av nye meldinger hver morgen når et verktøy som Slack er koblet til.",
+          ],
+          after: ["Du kan også følge med på en oppgave fra mobilen, svare på spørsmål fra Claude og styre arbeidet underveis."],
+        },
+        {
+          heading: "Hva folk faktisk bruker det til",
+          paragraphs: [
+            "Anthropic har gått gjennom 1,2 millioner Cowork-økter. Den største gruppen var rutinearbeid rundt selve jobben, som rapporter, sjekklister og regneark (33,4 prosent). Deretter fulgte utkast til tekst og presentasjoner (16,4 prosent) og research (6,4 prosent).",
+          ],
+          examples: ["cowork-hva-folk-bruker"],
+        },
+        {
+          heading: "Pris og hvem som får det",
+          paragraphs: ["Sjekket på Anthropics egne sider 22. desember 2026:"],
+          list: [
+            "Cowork følger bare med betalte planer: Pro, Max, Ultra, Team og Enterprise. Gratisversjonen av Claude har det ikke.",
+            "Pro kostet 20 dollar i måneden ved månedlig betaling, eller 17 dollar i måneden ved årlig betaling. Max kostet fra 100 dollar og Ultra 200 dollar.",
+            "Lengre oppgaver som søker, kjører kode eller lager filer bruker mer av kvoten din enn et vanlig spørsmål.",
+          ],
+          after: ["Priser og planer endrer seg ofte. Se kildene nederst før du bestemmer deg."],
+        },
+        {
+          heading: "Slik kommer du i gang",
+          list: [
+            "Cowork finnes i Claude-appen for Mac og Windows (Linux i beta), på nett, i mobilappen og i sidepanelet i Chrome.",
+            "Fra 16. september 2026 begynte Anthropic å slå sammen chat og Cowork til én Claude på Pro, Max og Ultra. Har du den nye versjonen, skriver du bare oppgaven i den vanlige meldingsboksen. Ellers velger du «Cowork» før du skriver.",
+            "Oppgaver som trenger filer eller programmer på din egen maskin, krever at Claude-appen er åpen.",
+          ],
+        },
+        {
+          heading: "Bruk det trygt",
+          paragraphs: [
+            "Anthropic skriver selv at Cowork har egne risikoer fordi det handler på egen hånd og har tilgang til internett. Noen enkle råd:",
+          ],
+          list: [
+            "Sjekk tillatelsesmodusen før du starter. I «Auto» jobber Claude uten å spørre ved hvert steg. I «Manual» spør den før den tar i bruk nye verktøy eller åpner nye nettsteder.",
+            "Gi bare tilgang til de mappene og appene oppgaven trenger, og prøv deg frem med noe som ikke er viktig først.",
+            "Les gjennom filene før du sender dem videre. Du kan slette en oppgave når som helst. Ifølge Anthropic forsvinner den fra lagringen deres innen 30 dager.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Er Claude Cowork gratis?",
+          a: "Nei. Per 22. desember 2026 krever Cowork en betalt Claude-plan. Den billigste er Pro til 20 dollar i måneden ved månedlig betaling.",
+        },
+        {
+          q: "Hva er forskjellen på Claude Cowork og Claude Code?",
+          a: "Begge bygger på den samme agent-teknologien. Claude Code er laget for programmering og brukes gjerne fra terminalen, mens Cowork er laget for vanlig kontorarbeid som research, dokumenter, regneark og presentasjoner.",
+        },
+        {
+          q: "Kan Claude Cowork norsk?",
+          a: "Du kan skrive oppgaven på norsk og be om svar og filer på norsk. Menyene i appen er på engelsk.",
+        },
+        {
+          q: "Må PC-en være på mens Cowork jobber?",
+          a: "Nei, ikke for oppgaver som kjører i skyen. Oppgaver som bruker filer eller programmer på din egen maskin krever at Claude-appen er åpen.",
+        },
+      ],
+    },
+    en: {
+      title: "Claude Cowork use cases: what it is and what people do with it",
+      seoTitle: "Claude Cowork use cases: what people actually use it for",
+      description:
+        "What Claude Cowork is, which plans include it, how to start and what people actually use it for, based on Anthropic's data, with tips for safe use.",
+      lead:
+        "Claude Cowork is the part of Claude that does the work rather than just answering. You describe the result you want, Claude works through the steps and hands back finished files.",
+      sections: [
+        {
+          heading: "The short version",
+          paragraphs: [
+            "Anthropic built Cowork on the same agent setup behind Claude Code, its coding tool, but pointed it at everyday knowledge work and removed the need for a terminal. Instead of replying one prompt at a time, Claude can take a multi-step job, search the web, read your files, run calculations and assemble the result.",
+            "That makes it an [AI agent](/guider/hva-er-en-ai-agent/) in the plain sense of the word: software that acts for you, not just a chatbot.",
+          ],
+        },
+        {
+          heading: "Use cases you can try",
+          list: [
+            "Longer research, such as comparing project tools for a small team. The task keeps going in the cloud after you close your laptop.",
+            "Finished files: documents, spreadsheets with working formulas and slide decks that open in PowerPoint.",
+            "Working through your own material, for instance pulling the main themes out of five interview notes with a supporting quote for each.",
+            "Recurring jobs on a schedule, like a summary of new team messages every weekday morning once Slack is connected.",
+          ],
+          after: ["Tasks also show up on your phone, so you can check progress, answer Claude's questions and steer the work while you are away."],
+        },
+        {
+          heading: "What people actually use it for",
+          paragraphs: [
+            "Anthropic looked at 1.2 million Cowork sessions. The biggest share, 33.4 percent, was the routine work around a job: status reports, onboarding checklists, reconciling spreadsheets. Drafting content came next at 16.4 percent, followed by research at 6.4 percent.",
+          ],
+          examples: ["cowork-hva-folk-bruker"],
+        },
+        {
+          heading: "Plans and pricing",
+          paragraphs: ["Checked on Anthropic's own pages on 22 December 2026:"],
+          list: [
+            "Cowork comes with paid plans only: Pro, Max, Ultra, Team and Enterprise. Claude's free tier does not include it.",
+            "Pro was 20 dollars a month billed monthly, or 17 dollars a month billed annually. Max started at 100 dollars and Ultra was 200 dollars.",
+            "Long tasks that search, run code or build files use more of your plan's limits than a quick question.",
+          ],
+          after: ["Plans change often, so check the sources below before you sign up."],
+        },
+        {
+          heading: "Getting started",
+          list: [
+            "Cowork runs in the Claude desktop app for Mac and Windows (Linux in beta), on the web, in the mobile apps and in the Chrome side panel.",
+            "On 16 September 2026 Anthropic started merging chat and Cowork into a single Claude on Pro, Max and Ultra. With the new version you simply type the task in the normal message box; otherwise pick Cowork first.",
+            "Anything that touches files or apps on your own computer needs the desktop app to stay open.",
+          ],
+        },
+        {
+          heading: "Using it safely",
+          paragraphs: ["Anthropic itself notes that Cowork carries its own risks because it acts on its own and can reach the internet. A few habits help:"],
+          list: [
+            "Check the permission mode before you start. Auto keeps going without asking at each step; Manual asks before using new tools or opening new sites.",
+            "Grant access only to the folders and apps the task needs, and try it on something unimportant first.",
+            "Read the output before you pass it on. You can delete a task at any time, and Anthropic says it is removed from its storage within 30 days.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Is Claude Cowork free?",
+          a: "No. As of 22 December 2026 Cowork needs a paid Claude plan. The cheapest is Pro at 20 dollars a month billed monthly.",
+        },
+        {
+          q: "What is the difference between Claude Cowork and Claude Code?",
+          a: "They share the same agent technology. Claude Code is aimed at programming and is often used from a terminal, while Cowork is aimed at everyday work such as research, documents, spreadsheets and presentations.",
+        },
+        {
+          q: "Does my computer need to stay on while Cowork works?",
+          a: "Not for tasks that run in the cloud. Tasks that use files or apps on your own machine need the Claude desktop app to be open.",
+        },
+        {
+          q: "What are good first Claude Cowork use cases?",
+          a: "Start with something low-risk that takes you an hour by hand: a research summary, turning notes into a report, or cleaning up a spreadsheet. Check the result before relying on it.",
         },
       ],
     },
