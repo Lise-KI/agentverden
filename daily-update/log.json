@@ -2599,6 +2599,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-22",
+      "addedUseCases": [
+        {
+          "id": "triage-kundeklager-og-logg-sentiment",
+          "title": "La en AI-agent håndtere kundeklager og logge sentiment automatisk",
+          "category": "salg-markedsforing",
+          "sourcePrimaryUrl": "https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "codex-styrer-android-lokalt",
+          "title": "La Codex styre en Android-telefon lokalt via en egen app",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/codex/comments/1x1djre/i_built_computer_use_for_android_with_codex",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "selg-brukte-ting",
+        "codex-nettleserspill"
+      ],
+      "trendingReplaced": [
+        "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
+        "n8n-epost-godkjenning"
+      ],
+      "selfApprovalChecks": {
+        "triage-kundeklager-og-logg-sentiment": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "codex-styrer-android-lokalt": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

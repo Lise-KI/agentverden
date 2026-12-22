@@ -38,6 +38,64 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "triage-kundeklager-og-logg-sentiment",
+    "title": "La en AI-agent håndtere kundeklager og logge sentiment automatisk",
+    "description": "En automatisering som leser 500 daglige kundeklager, kategoriserer dem og logger sentiment til et regneark.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Make.com",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-22",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker brukte Make.com til å lage en arbeidsflyt som overvåker en support-postkasse. Agenten leser hver e-post, identifiserer klagetype og om kunden er fornøyd eller ikke, og skriver dette direkte inn i Google Sheets. Ved negative klager kan den også opprette saker i GitHub eller sende varsler til Slack.",
+    "howItWent": "Arbeidsflyten håndterte 500 e-poster daglig uten menneskelig innblanding, noe som ga raskere respons og bedre oversikt over kundetilfredshet.",
+    "worthKnowing": "Dette er en enkel måte å skalere kundestøtte på uten å øke bemanningen, ved å bruke eksisterende verktøy som Make.com og Google Sheets.",
+    "promptTemplate": "Lag en Make.com-arbeidsflyt som overvåker [e-postadresse]. For hver ny e-post, bruk en AI-modul til å klassifisere klagen som [kategori] og vurdere om sentimentet er [positivt/nøytralt/negativt]. Logg alle detaljene i [Google Sheets-ark]. Hvis sentimentet er negativt, opprett en sak i [verktøy for saksbehandling] og send en beskjed til [Slack-kanal].",
+    "en": {
+      "title": "Automate Customer Complaint Triage and Sentiment Logging",
+      "description": "An automation that reads 500 daily customer complaints, categorizes them, and logs sentiment into a spreadsheet.",
+      "whatTheyDid": "A developer has set up an automated workflow via Make.com to monitor a support email account. The AI agent inspects each message to determine the issue type and the user's sentiment, then records the information in a Google Sheet. It can also trigger alerts in Slack or create tickets in GitHub when it detects negative sentiment.",
+      "howItWent": "The workflow processed 500 emails daily without manual intervention, providing faster response times and better insight into customer satisfaction.",
+      "worthKnowing": "This is a simple way to scale customer support without increasing headcount by leveraging existing tools like Make.com and Google Sheets.",
+      "promptTemplate": "Create a Make.com workflow that monitors [email address]. For each new email, use an AI module to classify the complaint as [category] and assess if the sentiment is [positive/neutral/negative]. Log all details into [Google Sheets sheet]. If the sentiment is negative, create a ticket in [ticketing tool] and send a message to [Slack channel]."
+    }
+  },
+  {
+    "id": "codex-styrer-android-lokalt",
+    "title": "La Codex styre en Android-telefon lokalt via en egen app",
+    "description": "En utvikler bygde en app som gjør det mulig for en AI-agent å bruke en Android-telefon som en lokal MCP-server.",
+    "agents": [
+      "codex"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/codex/comments/1x1djre/i_built_computer_use_for_android_with_codex",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-22",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Utvikleren laget en Android-app kalt \"Buddy\" som bruker tilgjengelighetstjenester for å eksponere telefonen som en lokal MCP-server. Ved å kjøre Codex CLI i Termux kan agenten utføre handlinger som å trykke, scrolle, skrive og ta skjermbilder uten behov for en PC eller root-tilgang.",
+    "howItWent": "I den første testen åpnet agenten Amazon, fant en Nintendo Switch 2 og la den i handlekurven, alt mens eieren fulgte med live og hadde kontroll over kjøp.",
+    "worthKnowing": "Dette viser hvordan man kan bringe avansert \"computer use\"-funksjonalitet til mobile enheter uten komplisert oppsett.",
+    "promptTemplate": "Hjelp meg med å bygge en Android-app som lar en AI-agent operere telefonen den kjører på, ved å bruke Androids tilgjengelighets-API-er i stedet for adb. Implementer en grunnleggende handlingssløyfe og bygg en debug APK. Stopp når jeg kan installere den og la agenten utføre en enkel oppgave som [eksempeloppgave, f.eks. åpne innstillinger og aktivere mørk modus].",
+    "en": {
+      "title": "Run Codex on an Android Phone Locally via a Custom App",
+      "description": "A developer built an app that allows an AI agent to use an Android phone as a local MCP server.",
+      "whatTheyDid": "A developer has created an Android application named Buddy. It leverages accessibility features to transform the smartphone into a local MCP server. This allows agents to interact with the device by performing tasks like tapping, scrolling, and typing, all without needing root or a connected PC.",
+      "howItWent": "In the first test, the agent opened Amazon, found a Nintendo Switch 2, and added it to the cart, all while the owner watched live and maintained control over purchases.",
+      "worthKnowing": "This demonstrates how to bring advanced \"computer use\" capabilities to mobile devices without complex setups.",
+      "promptTemplate": "Help me build an Android app that lets an AI agent operate the phone it runs on, using Android's accessibility APIs instead of adb. Implement a basic action loop and build a debug APK. Stop when I can install it and have the agent complete a simple task like [example task, e.g., open settings and turn on dark mode]."
+    }
+  },
+  {
     "id": "ai-agent-gift-shopping-25-budget",
     "title": "La en AI-agent handle en gave med et budsjett på 25 dollar",
     "description": "Se hvordan en agent kan navigere i nettbutikker, sammenligne produkter og fylle ut handlekurven for en billig gave.",
@@ -947,7 +1005,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "For these types of tasks, it is essential that the AI agent can read attachments like PDFs and has access to your calendar. It is also wise to require the AI agent to show you what it has found before it sends out any invitations.",
       "promptTemplate": "I am going to give you some household tasks. First, read through the attached [school email or PDF] and add all dates for holidays or early dismissals to my Google Calendar. Also, invite [partner's email] to these events. Next, find [number] vendors for [task, e.g., a birthday party] near [city], email them to check availability and pricing, and create a list of their responses and potential options. Show me all email drafts and invitations before you send them, and wait for my approval."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot",
@@ -2374,7 +2432,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "A user tested an AI agent mode to manage the online sale of their unused belongings over a period of approximately ten days.",
       "howItWent": "The AI agent managed communications with interested buyers and adjusted the price during the process. This required very little manual follow-up from the user.",
       "worthKnowing": "Even with automated price adjustments, it is important to set clear limits on how low the AI agent is allowed to drop the price before letting it manage a sale."
-    }
+    },
+    "trending": true
   },
   {
     "id": "finn-salgsmuligheter",
@@ -2625,7 +2684,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Turn a game idea into a finished browser game",
       "description": "Codex can take a brief game concept, create a plan, build a browser game, and then test it in a real browser. OpenAI describes this as an example of use outside of traditional software development."
@@ -2801,7 +2860,7 @@ export const useCases: UseCase[] = [
       "title": "Reply to emails with AI, but approve every response via Telegram first",
       "description": "An n8n template monitors your inbox to identify emails needing replies and drafts responses. You receive a preview on Telegram, and nothing is sent until you give your approval. Pending requests expire automatically after five minutes."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "n8n-personlig-assistent",
