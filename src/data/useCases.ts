@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "affiliate-side-med-under-agenter",
+    "title": "Bygg en affiliate-side som styres av spesialiserte under-agenter",
+    "description": "En bruker bygde en nettside med 729 sider som ble styrt helt av AI-agenter, og tjente over 1400 dollar på bare 30 dager.",
+    "agents": [
+      "grok-bot"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Substack",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://solopreneurcode.substack.com/p/how-my-ai-built-and-runs-a-business",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-23",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren ga en AI-agent i oppgave å designe, bygge og drifte en business som kunne generere inntekter uten at han selv måtte bruke tid. Agenten brukte spesialiserte under-agenter for research, skriving, SEO og publisering av sider.",
+    "howItWent": "Resultatet var nettstedet Agent Stories, som ble en fullstendig automatisert affiliate-maskin. På 30 dager genererte siden 1 422 USD i inntekter, og driftsoppgavene ble i hovedsak håndtert av AI-teamet.",
+    "worthKnowing": "Start med et klart mål og definer nøyaktig hvilke oppgaver agenten skal ta seg av og hvilke beslutninger som krever menneskelig godkjenning.",
+    "promptTemplate": "Bygg og kjør en affiliate-side om [niche] ved å bruke spesialiserte under-agenter for research, skriving, SEO og publisering. Utarbeid sidene og en publiseringsplan, og vis meg hver batch for godkjenning før noe går live eller en affiliate-konto blir opprettet.",
+    "en": {
+      "title": "Build an affiliate site managed by specialized sub-agents",
+      "description": "A user built a 729-page website fully managed by AI agents, generating over ,400 in just 30 days.",
+      "whatTheyDid": "The user tasked an AI agent with designing, building, and running a business that could generate revenue with minimal human input. The agent used specialized sub-agents for research, writing, SEO, and publishing pages.",
+      "howItWent": "The result was the Agent Stories website, which became a fully automated affiliate machine. Within 30 days, the site generated ,422 in revenue, with most operations handled by the AI team.",
+      "worthKnowing": "Start with a clear objective and define exactly which tasks the agent should handle and which decisions require human approval.",
+      "promptTemplate": "Build and run an affiliate site about [niche] using specialized sub-agents for research, writing, SEO and publishing. Draft the pages and a publishing plan, and show me each batch for approval before anything goes live or any affiliate account is signed up for."
+    }
+  },
+  {
     "id": "triage-kundeklager-og-logg-sentiment",
     "title": "La en AI-agent håndtere kundeklager og logge sentiment automatisk",
     "description": "En automatisering som leser 500 daglige kundeklager, kategoriserer dem og logger sentiment til et regneark.",
@@ -287,7 +316,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The tool provides highly accurate comparisons, but it requires a Seats.aero Pro access and an AwardWallet subscription to function fully.",
       "worthKnowing": "To get the most out of this tool, use it to decide whether to burn your points now or save them for more valuable future travel."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
@@ -1222,7 +1251,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En forelder bygde \"Parent Helper\", en open-source Claude Code-skill som bruker familie-data for å koordinere hvem som gjør hva i uken.",
     "howItWent": "Systemet kan planlegge måltider basert på hvem som faktisk har tid til å lage mat den kvelden, optimalisere matinnkjøp på tvers av flere butikker for å spare penger, og gi varsler om logistikk-konflikter.",
     "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Automate family logistics with a personal AI assistant",
       "description": "Use Claude Code to manage unpredictable weekly schedules, meal planning, and school or daycare pickups.",
@@ -1539,7 +1568,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "They built a workflow in n8n that runs every morning at 07:00. The AI agent gathers news about specific competitors, relevant Twitter posts, Reddit mentions, and new G2 reviews, then posts a summarized digest into Slack.",
       "howItWent": "This automation saves the user approximately two hours of manual information gathering every single day.",
       "worthKnowing": "This is a classic example of information arbitrage. It involves using an AI agent to filter out the noise and deliver precise insights exactly when you need them."
-    }
+    },
+    "trending": true
   },
   {
     "id": "automatiser-anki-flashcards-med-claude-code",
@@ -2911,7 +2941,7 @@ export const useCases: UseCase[] = [
       "title": "OpenClaw: daily summaries, research, reminders, and browser control",
       "description": "OpenClaw handles personal summaries, research, drafts, reminders, and browser automation. Tasks sent from a mobile device run on a server, with the results sent back via chat."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "egen-agent-telegram",
