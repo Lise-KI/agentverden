@@ -365,6 +365,29 @@
       "seoTaskToday": "h: sokeord",
       "seoTaskResult": "Lagt til 6 nye SEO-relaterte søkefraser",
       "notes": "Tema: AI-agenter for SEO og innholdsproduksjon"
+    },
+    {
+      "date": "2026-12-23",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 26,
+          "status": 200
+        }
+      },
+      "seoTaskToday": "i: seo-forslag",
+      "seoTaskResult": "Fant 12 sider som mangler og:image",
+      "notes": "Forslag skrevet til seo-forslag.md"
     }
   ]
 }
