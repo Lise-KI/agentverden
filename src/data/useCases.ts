@@ -286,7 +286,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "A travel-hacking plugin connects an AI subagent with flight and loyalty tools. When a user requests a trip, the agent searches for both cash prices and available award seats across 27 different programs. It calculates the most profitable value in cents per point and recommends the most cost-effective option.",
       "howItWent": "The tool provides highly accurate comparisons, but it requires a Seats.aero Pro access and an AwardWallet subscription to function fully.",
       "worthKnowing": "To get the most out of this tool, use it to decide whether to burn your points now or save them for more valuable future travel."
-    }
+    },
+    "trending": true
   },
   {
     "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
@@ -387,7 +388,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=50587443",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-17",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -416,7 +417,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=50626741",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-17",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -445,7 +446,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://www.reddit.com/r/openclaw/comments/1qyvy7u/applying_an_agent_armed_with_the_scary_ability_to",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-17",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -2433,7 +2434,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent managed communications with interested buyers and adjusted the price during the process. This required very little manual follow-up from the user.",
       "worthKnowing": "Even with automated price adjustments, it is important to set clear limits on how low the AI agent is allowed to drop the price before letting it manage a sale."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "finn-salgsmuligheter",
@@ -2684,7 +2685,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Turn a game idea into a finished browser game",
       "description": "Codex can take a brief game concept, create a plan, build a browser game, and then test it in a real browser. OpenAI describes this as an example of use outside of traditional software development."
@@ -2909,7 +2910,8 @@ export const useCases: UseCase[] = [
     "en": {
       "title": "OpenClaw: daily summaries, research, reminders, and browser control",
       "description": "OpenClaw handles personal summaries, research, drafts, reminders, and browser automation. Tasks sent from a mobile device run on a server, with the results sent back via chat."
-    }
+    },
+    "trending": true
   },
   {
     "id": "egen-agent-telegram",

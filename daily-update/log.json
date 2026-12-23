@@ -2644,6 +2644,44 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-23",
+      "addedUseCases": [],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "triage-kundeklager-og-logg-sentiment",
+          "title": "La en AI-agent håndtere kundeklager og logge sentiment automatisk",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        },
+        {
+          "id": "codex-styrer-android-lokalt",
+          "title": "La Codex styre en Android-telefon lokalt via en egen app",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 3 saker. Trending rotert.",
+      "trendingSelected": [
+        "velg-mellom-reise-poeng-eller-kontanter-med-ai",
+        "openclaw-hverdag"
+      ],
+      "trendingReplaced": [
+        "selg-brukte-ting",
+        "codex-nettleserspill"
+      ],
+      "selfApprovalChecks": {},
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
