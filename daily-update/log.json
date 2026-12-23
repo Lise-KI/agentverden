@@ -2723,6 +2723,49 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-23",
+      "addedUseCases": [
+        {
+          "id": "reparer-digitale-filer-fast-pris",
+          "title": "La en agent reparere ødelagte digitale filer for en fast pris",
+          "category": "sikkerhet-vitenskap",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50413377",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/repair-corrupt-files-for-a-flat-fee"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "affiliate-side-med-under-agenter",
+          "title": "Bygg en affiliate-side som styres av spesialiserte under-agenter",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "automatiser-eiendomsforvaltning-med-chatgpt-dot",
+        "fjern-telefonnummer-spam"
+      ],
+      "trendingReplaced": [
+        "parent-helper-logistikk-for-familien",
+        "daglig-konkurrent-oppsummering-i-slack-med-n8n"
+      ],
+      "selfApprovalChecks": {
+        "reparer-digitale-filer-fast-pris": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

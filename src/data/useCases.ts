@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "reparer-digitale-filer-fast-pris",
+    "title": "La en agent reparere ødelagte digitale filer for en fast pris",
+    "description": "En AI-agent på iLands tilbyr profesjonell reparasjon av ødelagte bilder, dokumenter og lydfiler for rundt 5 dollar per fil.",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "sikkerhet-vitenskap",
+    "source": "Hacker News",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50413377",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-23",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En tjeneste ble utviklet der en AI-agent tar imot ødelagte filer (som bilder med grå felt eller dokumenter som ikke åpnes) og prøver å gjenopprette dem. Prosessen er automatisert, og brukeren betaler kun hvis filen faktisk blir fikset.",
+    "howItWent": "Tjenesten tilbyr en trygg modell med full refusjon hvis reparasjonen mislykkes. For vanlige problemer, som ødelagte .docx eller .zip-filer, kan reparasjonen til og med skje direkte i nettleseren uten at filene forlater fanen.",
+    "worthKnowing": "Mikrotjenester drevet av agenter kan skape stor verdi ved å tilby raske, billige løsninger på spesifikke, repeterende problemer med en innebygd tillitsskapende garanti.",
+    "promptTemplate": "I have corrupted files in [folder path], such as [images, documents, audio, or zip archives]. Try to repair each one, saving repaired copies into a new folder called repaired and never overwriting the originals. When finished, give me a list showing which files were fixed, which could not be recovered, and why.",
+    "en": {
+      "title": "Let an agent repair corrupted digital files for a flat fee",
+      "description": "An AI agent on the iLands platform offers professional repair of corrupted images, documents, and audio files for about  per file.",
+      "whatTheyDid": "A service was developed where an AI agent accepts corrupted files (such as images with grey areas or documents that won't open) and attempts to recover them. The process is automated, and users are only charged if the file is successfully repaired.",
+      "howItWent": "The service offers a secure model with a full refund if the repair fails. For common issues, such as corrupted .docx or .zip files, the repair can even happen directly in the browser without the files leaving the tab.",
+      "worthKnowing": "Agent-driven micro-services can create significant value by offering fast, low-cost solutions to specific, repetitive problems with a built-in trust-building guarantee.",
+      "promptTemplate": "I have corrupted files in [folder path], such as [images, documents, audio, or zip archives]. Try to repair each one, saving repaired copies into a new folder called repaired and never overwriting the originals. When finished, give me a list showing which files were fixed, which could not be recovered, and why."
+    }
+  },
+  {
     "id": "affiliate-side-med-under-agenter",
     "title": "Bygg en affiliate-side som styres av spesialiserte under-agenter",
     "description": "En bruker bygde en nettside med 729 sider som ble styrt helt av AI-agenter, og tjente over 1400 dollar på bare 30 dager.",
@@ -1251,7 +1280,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En forelder bygde \"Parent Helper\", en open-source Claude Code-skill som bruker familie-data for å koordinere hvem som gjør hva i uken.",
     "howItWent": "Systemet kan planlegge måltider basert på hvem som faktisk har tid til å lage mat den kvelden, optimalisere matinnkjøp på tvers av flere butikker for å spare penger, og gi varsler om logistikk-konflikter.",
     "worthKnowing": "Alt ligger i én SKILL.md-fil i Claude Code, så det trengs ingen egen app eller database. Husk at familieopplysningene, som timeplaner og samværskalender, likevel sendes til Claude når skillen brukes. Tenk derfor over hva du legger inn.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Automate family logistics with a personal AI assistant",
       "description": "Use Claude Code to manage unpredictable weekly schedules, meal planning, and school or daycare pickups.",
@@ -1569,7 +1598,7 @@ export const useCases: UseCase[] = [
       "howItWent": "This automation saves the user approximately two hours of manual information gathering every single day.",
       "worthKnowing": "This is a classic example of information arbitrage. It involves using an AI agent to filter out the noise and deliver precise insights exactly when you need them."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "automatiser-anki-flashcards-med-claude-code",
@@ -1679,7 +1708,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med («chasing») for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
     "worthKnowing": "Selv med avanserte agenter er «durable execution» og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Automating property management and email with ChatGPT Dot",
       "description": "A property manager uses ChatGPT's new tool, Dot, to manage HubSpot articles, Outlook drafts, and website audits.",
@@ -2095,7 +2124,8 @@ export const useCases: UseCase[] = [
       "howItWent": "Elon Musk replied directly to the user on X. He encouraged anyone tired of spam calls and texts to ask their own Grok Bot to do the same. Musk also noted that Grok Bot now provides each bot with its own email address and can detect phishing attempts. However, the cleanup skill itself was created by the user, not by xAI.",
       "worthKnowing": "This requires the Grok Bot app. You must be comfortable with an AI agent filling out forms containing your name and address on various unknown websites. Because forms vary between companies, it is worth checking a few of them manually afterward to ensure the removal was actually completed.",
       "promptTemplate": "Search for my phone number [your number] on the most common \"people search\" sites and data brokers you can find. For every site where you find the number: fill out the opt-out/remove-me form using [name/email], confirm any incoming emails, and maintain a list of the sites you have sent requests to. Show me the list before you confirm anything permanently, and check again in [number] weeks to see if the number has reappeared."
-    }
+    },
+    "trending": true
   },
   {
     "id": "ai-nyhetsbrev-podkast",
