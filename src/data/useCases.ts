@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "test-apper-og-overvak-deployeringer-med-grok-bot",
+    "title": "Test apper og overvåk deployeringer med Grok Bot",
+    "description": "Bruk AI-agenter som digitale testere for å finne feil i brukergrensesnittet og sjekke om nye utrullinger av programvare har feilet.",
+    "agents": [
+      "grok-bot"
+    ],
+    "category": "programvare-devops",
+    "source": "LogRocket",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://blog.logrocket.com/grok-bot-testing-friends/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-24",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En utvikler brukte Grok Bot til å utføre omfattende brukertesting av sin nye app. Ved å sette opp flere agenter med ulike roller, kunne de simulere ekte brukere, finne feil i designet og til og med fikse koden automatisk via en dedikert «kodemonkey»-agent.",
+    "howItWent": "Systemet oppdaget både visuelle feil, som knapper som overlappet hverandre, og tekniske feil i utrullingen (deployments). Dette gjorde at utvikleren kunne fikse problemene raskere uten å måtte bruke tid på manuelt arbeid eller be venner om hjelp til testing.",
+    "worthKnowing": "Ved å kombinere flere agenter i en arbeidsflyt — for eksempel en som tester, en som sjekker deployeringer og en som koder — kan du skape et nesten fullstendig autonomt team for programvareutvikling og kvalitetssikring.",
+    "promptTemplate": "Utfør en kvalitetssjekk av appen min på [app-URL] ved å logge inn med testkontoen [innloggingsinfo] og gå gjennom disse prosessene: [liste over funksjoner]. Sjekk også [hosting-tjeneste, f.eks. Vercel eller GitHub Actions] for feilede utrullinger i [prosjektnavn] og les loggene. Lag en rapport som lister alle funn med steg for å gjenskape dem, samt årsaken til eventuelle feilede utrullinger. Ikke gjør endringer eller utfør betalinger uten min godkjenning.",
+    "en": {
+      "title": "Perform app testing and deployment monitoring with Grok Bot",
+      "description": "Leverage AI agents as digital testers to identify UI bugs and monitor whether new software deployments have failed.",
+      "whatTheyDid": "A developer utilized Grok Bot to conduct thorough user testing on their new application. By deploying multiple agents with distinct roles, they were able to simulate real user behavior, uncover design flaws, and even automate code fixes through a dedicated coding agent.",
+      "howItWent": "The multi-agent system identified visual inconsistencies, such as overlapping labels, as well as technical deployment errors. This enabled the developer to resolve issues much faster than through manual testing or by asking friends for help.",
+      "worthKnowing": "By integrating multiple agents into a single workflow — such as testers, deployment checkers, and coders — you can build a nearly autonomous team for software development and quality assurance.",
+      "promptTemplate": "Conduct a QA pass on my app at [app URL] by logging in with the test credentials [login info] and walking through these flows: [list of flows]. Additionally, monitor [hosting service, e.g., Vercel or GitHub Actions] for any failed deployments in [project name] and review the logs. Provide a report listing each bug found with reproduction steps and the likely cause of any deployment failures. Do not make any changes or process payments without my prior approval."
+    }
+  },
+  {
     "id": "reparer-digitale-filer-fast-pris",
     "title": "La en agent reparere ødelagte digitale filer for en fast pris",
     "description": "En AI-agent på iLands tilbyr profesjonell reparasjon av ødelagte bilder, dokumenter og lydfiler for rundt 5 dollar per fil.",
@@ -387,7 +416,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2025",
     "sourceUrl": "https://www.reddit.com/r/n8n/comments/1nm12ah/made_my_first_n8n_workflow",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-18",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -417,7 +446,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "oktober 2025",
     "sourceUrl": "https://www.wtoc.com/2025/10/22/asked-answered-is-artificial-intelligence-changing-future-car-buying/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-18",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -1708,7 +1737,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med («chasing») for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
     "worthKnowing": "Selv med avanserte agenter er «durable execution» og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Automating property management and email with ChatGPT Dot",
       "description": "A property manager uses ChatGPT's new tool, Dot, to manage HubSpot articles, Outlook drafts, and website audits.",
@@ -2125,7 +2154,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "This requires the Grok Bot app. You must be comfortable with an AI agent filling out forms containing your name and address on various unknown websites. Because forms vary between companies, it is worth checking a few of them manually afterward to ensure the removal was actually completed.",
       "promptTemplate": "Search for my phone number [your number] on the most common \"people search\" sites and data brokers you can find. For every site where you find the number: fill out the opt-out/remove-me form using [name/email], confirm any incoming emails, and maintain a list of the sites you have sent requests to. Show me the list before you confirm anything permanently, and check again in [number] weeks to see if the number has reappeared."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "ai-nyhetsbrev-podkast",
@@ -2403,7 +2432,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte en reiseagent til å overvåke en populær restaurant for en ledig bordplass til to personer.",
     "howItWent": "Så snart en plass ble ledig, bestilte agenten bordet automatisk og sendte en tekstmelding til brukeren med bekreftelse på tidspunktet.",
     "worthKnowing": "Denne typen automatisk overvåking fungerer best for populære steder med høy etterspørsel, der manuell sjekking ville krevd stadig tilbakevending til samme side.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Monitor and book a hard-to-get restaurant table",
       "description": "A user set a travel AI agent to watch for openings at a popular restaurant. The agent booked a table for two and sent a text message confirmation.",
@@ -2942,7 +2971,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Personal Telegram assistant with voice: email, calendar, and tasks",
       "description": "Use an n8n template to send text or voice notes to a Telegram bot. An AI agent can summarize unread emails, check calendar appointments, and manage your Google Tasks list."

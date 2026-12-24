@@ -2766,6 +2766,47 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-24",
+      "addedUseCases": [
+        {
+          "id": "test-apper-og-overvak-deployeringer-med-grok-bot",
+          "title": "Test apper og overvåk deployeringer med Grok Bot",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://blog.logrocket.com/grok-bot-testing-friends/",
+          "curatedFromListingUrl": "https://agentusecases.ai/new"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "spar-tusenvis-pa-flyreiser-med-en-reiseagent",
+          "title": "Spar tusenvis på flyreiser med en AI-reiseagent",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "n8n-personlig-assistent",
+        "overvak-restaurantbord"
+      ],
+      "trendingReplaced": [
+        "automatiser-eiendomsforvaltning-med-chatgpt-dot",
+        "fjern-telefonnummer-spam"
+      ],
+      "selfApprovalChecks": {
+        "test-apper-og-overvak-deployeringer-med-grok-bot": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
