@@ -388,6 +388,29 @@
       "seoTaskToday": "i: seo-forslag",
       "seoTaskResult": "Fant 12 sider som mangler og:image",
       "notes": "Forslag skrevet til seo-forslag.md"
+    },
+    {
+      "date": "2026-12-24",
+      "subscriberCount": null,
+      "subscribersNo": null,
+      "subscribersEn": null,
+      "parkedSuspicious": null,
+      "deltaSinceYesterday": null,
+      "deltaSinceStart": null,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "h: sokeord",
+      "seoTaskResult": "6 nye sokefraser for emnet 'AI-agenter i kundestøtte' lagt til i sokeord.md",
+      "notes": "Brevo svarte 522 for liste 3; Brukte eksisterende sak om kundeservice-agent på nettsiden som referanse."
     }
   ]
 }
