@@ -54,5 +54,33 @@
     },
     "queuedAt": "2026-12-21",
     "curatedFromListingUrl": null
+  },
+  {
+    "id": "meta-muse-fant-over-15000-kr-i-uavklarte-midler",
+    "title": "Meta Muse fant over 15 000 kr i uavklarte midler for bruker",
+    "description": "En investeringsanalytiker brukte Metas nye AI-agent, Muse, til å finne og starte kravprosessen for uavklarte midler på bare fem minutter.",
+    "agents": [
+      "meta-muse"
+    ],
+    "category": "penger-regninger",
+    "source": "ColombiaOne",
+    "sourceDate": "september 2026",
+    "sourceUrl": "https://colombiaone.com/2026/09/29/meta-muse-ai-agent/",
+    "sourceChecked": true,
+    "dateAdded": "2026-12-25",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Nick Grous, analytiker i ARK Invest, ba Meta Muse om å søke etter penger som måtte tilhøre ham på nett. Agenten returnerte en liste over uavklarte midler knyttet til navnet hans i løpet av få minutter, og hjalp ham deretter med å fylle ut nødvendig papirarbeid for å sende inn kravet.",
+    "howItWent": "Det var en stor suksess; agenten identifiserte midlene raskt og forenklet den byråkratiske prosessen med skjemaer. Grous uttalte at han nå er en \"livslang bruker\" av tjenesten.",
+    "worthKnowing": "Meta Muse skiller seg fra vanlige chatboter ved at den kan utføre handlinger som å åpne nettlesere og fylle ut skjemaer på vegne av brukeren. Den kjører i en sikker, isolert virtuell maskin for å beskytte personopplysninger.",
+    "en": {
+      "title": "Meta's Muse agent found over $1,500 in unclaimed funds",
+      "description": "A financial professional leveraged Meta's latest AI tool, Muse, to quickly identify and initiate claims for forgotten assets in under five minutes.",
+      "whatTheyDid": "While working at ARK Invest, analyst Nick Grous utilized Meta Muse to scan the web for potential personal assets. The agent rapidly produced a summary of unclaimed property linked to his identity and guided him through the necessary documentation to submit his request.",
+      "howItWent": "The attempt proved highly effective, as the AI streamlined the search and helped navigate complex government forms. Following the experience, Grous expressed extreme satisfaction, calling himself a lifelong user.",
+      "worthKnowing": "Unlike standard conversational bots, Meta Muse is capable of executing real-world tasks, such as browsing the web and completing official applications. To ensure user safety, it operates within a protected and isolated virtual environment."
+    },
+    "queuedAt": "2026-12-25",
+    "curatedFromListingUrl": "https://agentusecases.ai/use-case/find-unclaimed-money-and-start-the-claim"
   }
 ]

@@ -428,7 +428,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "Pieter Maes directed a coding AI agent toward his personal collection of non-fiction books. The AI agent indexed the content and identified thematic connections. This created \"trails\" of related quotes from books that otherwise would never have been linked together.",
       "howItWent": "The project resulted in a navigable website that presents these thematic trails, such as \"Useful Lies\" or \"Proxy Trap.\" This allows the user to explore deep insights across their entire literature collection.",
       "worthKnowing": "This demonstrates how AI can act as an incredibly advanced search engine for personal knowledge. It makes it possible to spot patterns in information that is too vast for a human to connect manually."
-    }
+    },
+    "trending": true
   },
   {
     "id": "automatiser-svar-pa-prosjektstatus-med-n8n",
@@ -796,7 +797,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Agenten fungerte utmerket og leverte en svært velformatert og teknisk rapport, selv om brukeren nevnte at de nådde bruksgrensene for modellen som følge av den omfattende oppgaven.",
     "worthKnowing": "Ved å bruke spesifikke oppgaver (task function) i modeller som Gemini Flash, kan man få svært detaljerte og strukturerte svar som går langt utover en enkel chat-respons.",
     "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Researching whether a product is worth buying",
       "description": "A user employed an AI agent to investigate a specific lip balm. The agent generated a 21-page technical report arguing against the purchase and suggesting better alternatives.",
@@ -2494,7 +2495,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent continued its monitoring in the background after the first booking was made, requiring no further instructions from the user.",
       "worthKnowing": "The difference between this and a standard booking service is that the AI agent does not stop after the first result. It stays on the task over time."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "flytt-ferdigheter",
@@ -2654,7 +2655,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "How people use Claude Cowork: mostly routine work tasks",
       "description": "Anthropic analyzed 1,200,000 sessions from May 2026. The biggest use case is business processes and operations (33.4 %), such as consolidating updates into reports, creating checklists, and reconciling spreadsheets."
