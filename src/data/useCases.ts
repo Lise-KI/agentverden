@@ -38,6 +38,33 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "bygg-smart-handleliste-pa-kjoleskapet-med-ai-firmware",
+    "title": "Bygg en smart handleliste på kjøleskapet med AI-generert firmware",
+    "description": "En utvikler brukte Claude Code til å skrive over 2400 linjer med C++-kode for en e-ink-skjerm som fungerer som en smart handleliste på kjøleskapet.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "hus-hverdag",
+    "source": "Hacker News",
+    "sourceDate": "september 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49875801",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-25",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Ved hjelp av Claude Code utviklet en programmerer \"PaperMono\", en liten e-ink-skjerm (ESP32-S3) som fungerer som en handleliste magnet på kjøleskapet. Enheten synkroniseres med en mobil web-app via Wi-Fi og ble i stor grad bygget gjennom \"vibe-coding\" uten tradisjonell manuell programmering.",
+    "howItWent": "Prosjektet ble en suksess og viser at AI-agenter kan håndtere komplekse oppgaver som å skrive firmware for spesifikk maskinvare.",
+    "worthKnowing": "Dette er et eksempel på hvordan koding-agenter kan brukes til å bygge fysiske produkter (hardware) ved å generere lavnivå-kode (C++) som er skreddersydd for mikrokontrollere.",
+    "en": {
+      "title": "Build a smart fridge shopping list with AI-generated firmware",
+      "description": "A developer used Claude Code to write over 2,400 lines of C++ code for an e-ink display that serves as a smart shopping list on the fridge.",
+      "whatTheyDid": "Using Claude Code, a programmer developed \"PaperMono,\" a small e-ink display (ESP32-S3) that acts as a shopping list magnet on the fridge. The device syncs with a mobile web app via Wi-Fi and was largely built through \"vibe-coding\" without traditional manual programming.",
+      "howItWent": "The project was a success and demonstrates that AI agents can handle complex tasks such as writing firmware for specific hardware.",
+      "worthKnowing": "This is an example of how coding agents can be used to build physical products (hardware) by generating low-level code (C++) tailored for microcontrollers."
+    }
+  },
+  {
     "id": "test-apper-og-overvak-deployeringer-med-grok-bot",
     "title": "Test apper og overvåk deployeringer med Grok Bot",
     "description": "Bruk AI-agenter som digitale testere for å finne feil i brukergrensesnittet og sjekke om nye utrullinger av programvare har feilet.",
@@ -360,7 +387,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "juli 2026",
     "sourceUrl": "https://github.com/borski/travel-hacking-toolkit",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-19",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -388,7 +415,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "juli 2026",
     "sourceUrl": "https://trails.pieterma.es/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-19",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -769,7 +796,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Agenten fungerte utmerket og leverte en svært velformatert og teknisk rapport, selv om brukeren nevnte at de nådde bruksgrensene for modellen som følge av den omfattende oppgaven.",
     "worthKnowing": "Ved å bruke spesifikke oppgaver (task function) i modeller som Gemini Flash, kan man få svært detaljerte og strukturerte svar som går langt utover en enkel chat-respons.",
     "promptTemplate": "Jeg vurderer å kjøpe [produkt]. Undersøk anmeldelser, ingredienser eller spesifikasjoner, prisutvikling og vanlige klager, og skriv en rapport med en klar anbefaling om jeg bør kjøpe det eller ikke. Inkluder 3 til 5 alternativer med priser og hvorfor de kan være bedre. Hold sammendraget til én side øverst, med kilder listet nederst.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Researching whether a product is worth buying",
       "description": "A user employed an AI agent to investigate a specific lip balm. The agent generated a 21-page technical report arguing against the purchase and suggesting better alternatives.",
@@ -2432,7 +2459,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En bruker satte en reiseagent til å overvåke en populær restaurant for en ledig bordplass til to personer.",
     "howItWent": "Så snart en plass ble ledig, bestilte agenten bordet automatisk og sendte en tekstmelding til brukeren med bekreftelse på tidspunktet.",
     "worthKnowing": "Denne typen automatisk overvåking fungerer best for populære steder med høy etterspørsel, der manuell sjekking ville krevd stadig tilbakevending til samme side.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Monitor and book a hard-to-get restaurant table",
       "description": "A user set a travel AI agent to watch for openings at a popular restaurant. The agent booked a table for two and sent a text message confirmation.",
@@ -2466,7 +2493,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "A travel AI agent was configured to do more than just book a table. It was set up to continuously monitor for any new availability or price drops on travel bookings after the initial task was completed.",
       "howItWent": "The AI agent continued its monitoring in the background after the first booking was made, requiring no further instructions from the user.",
       "worthKnowing": "The difference between this and a standard booking service is that the AI agent does not stop after the first result. It stays on the task over time."
-    }
+    },
+    "trending": true
   },
   {
     "id": "flytt-ferdigheter",
@@ -2971,7 +2999,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Personal Telegram assistant with voice: email, calendar, and tasks",
       "description": "Use an n8n template to send text or voice notes to a Telegram bot. An AI agent can summarize unread emails, check calendar appointments, and manage your Google Tasks list."

@@ -2807,6 +2807,47 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-25",
+      "addedUseCases": [
+        {
+          "id": "bygg-smart-handleliste-pa-kjoleskapet-med-ai-firmware",
+          "title": "Bygg en smart handleliste på kjøleskapet med AI-generert firmware",
+          "category": "hus-hverdag",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=49875801",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/build-e-ink-fridge-shopping-list-firmware"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "meta-muse-fant-over-15000-kr-i-uavklarte-midler",
+          "title": "Meta Muse fant over 15 000 kr i uavklarte midler for bruker",
+          "why": [
+            "engelsk tekst ligger for nær kilden (9 % felles fraser, 12 like ord på rad); skriv om med egne ord"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "research-whether-to-buy-a-product",
+        "overvak-bord-priser"
+      ],
+      "trendingReplaced": [
+        "overvak-restaurantbord",
+        "n8n-personlig-assistent"
+      ],
+      "selfApprovalChecks": {
+        "bygg-smart-handleliste-pa-kjoleskapet-med-ai-firmware": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
