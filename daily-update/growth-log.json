@@ -411,6 +411,29 @@
       "seoTaskToday": "h: sokeord",
       "seoTaskResult": "6 nye sokefraser for emnet 'AI-agenter i kundestøtte' lagt til i sokeord.md",
       "notes": "Brevo svarte 522 for liste 3; Brukte eksisterende sak om kundeservice-agent på nettsiden som referanse."
+    },
+    {
+      "date": "2026-12-25",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "g: review-batch",
+      "seoTaskResult": "Skrev 5 nye saker til daily-update/review-batch-2026-12-25.md",
+      "notes": "Alle sakene hadde sourceChecked: true og ingen sensitive temaer."
     }
   ]
 }
