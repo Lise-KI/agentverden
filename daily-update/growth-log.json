@@ -434,6 +434,29 @@
       "seoTaskToday": "g: review-batch",
       "seoTaskResult": "Skrev 5 nye saker til daily-update/review-batch-2026-12-25.md",
       "notes": "Alle sakene hadde sourceChecked: true og ingen sensitive temaer."
+    },
+    {
+      "date": "2026-12-26",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "i: seo-forslag",
+      "seoTaskResult": "12 sider med manglende og:image identifisert",
+      "notes": "Fungerer som oppfølging av tidligere funn."
     }
   ]
 }
