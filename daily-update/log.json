@@ -2885,6 +2885,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-26",
+      "addedUseCases": [
+        {
+          "id": "whatsapp-booking-med-n8n",
+          "title": "Booke timer via WhatsApp med en AI-agent",
+          "category": "salg-markedsforing",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=47763262",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/book-tutoring-appointments-over-whatsapp"
+        },
+        {
+          "id": "linkedin-karusell-med-claude-code",
+          "title": "Lag profesjonelle LinkedIn-karuseller med Claude Code",
+          "category": "innhold-kreativt",
+          "sourcePrimaryUrl": "https://aimaker.substack.com/p/linkedin-carousel-generator-claude-skills",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/turn-newsletters-into-branded-linkedin-carousels"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 4 saker. Trending rotert.",
+      "trendingSelected": [
+        "ai-nyhetsbrev-podkast",
+        "styr-to-bedrifter-via-telegram"
+      ],
+      "trendingReplaced": [
+        "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
+        "cowork-hva-folk-bruker"
+      ],
+      "selfApprovalChecks": {
+        "whatsapp-booking-med-n8n": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "linkedin-karusell-med-claude-code": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
