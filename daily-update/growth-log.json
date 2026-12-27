@@ -457,6 +457,29 @@
       "seoTaskToday": "i: seo-forslag",
       "seoTaskResult": "12 sider med manglende og:image identifisert",
       "notes": "Fungerer som oppfølging av tidligere funn."
+    },
+    {
+      "date": "2026-12-27",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "h: sokeord",
+      "seoTaskResult": "Utvidet sokeord-fil med 8 nye fraser om AI-agenter i arbeidslivet og rekruttering.",
+      "notes": "Brukte Google-søk for å finne relevante fraser."
     }
   ]
 }
