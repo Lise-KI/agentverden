@@ -38,6 +38,34 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "automatiser-frilans-administrasjon-med-n8n",
+    "title": "Automatiser administrativt arbeid som frilanser med en morgenbriefing-agent",
+    "description": "Bruk en agent til å håndtere morgenbriefinger, utkast til status-e-poster og oppfølging av klienter.",
+    "agents": [
+      "n8n",
+      "openclaw"
+    ],
+    "category": "jobb-drift",
+    "source": "dev.to",
+    "sourceDate": "april 2026",
+    "sourceUrl": "https://dev.to/farooqshabbir/i-built-a-247-freelance-operations-agent-with-openclaw-it-runs-my-business-while-i-sleep-4lde",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-27",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En utvikler bygde \"Claw-Ops\", en agent som håndterer tre tidstyver: en morgenbriefing via Telegram med oppgaver fra GitHub og Slack, utkast til ukentlige status-e-poster basert på ferdige oppgaver, og automatisk oppfølging av ubesvarte klient-e-poster.",
+    "howItWent": "Arbeidet ble redusert fra omtrent 9 timer i uken til bare 20 minutter. Utvikleren trenger nå bare å se over en Telegram-melding om morgenen og svare ja eller nei.",
+    "worthKnowing": "Agenten bruker ferdige ferdigheter (skills) for å koble sammen ulike verktøy som GitHub, Slack, Linear og Gmail.",
+    "en": {
+      "title": "Automate freelance admin work with a morning briefing agent",
+      "description": "Use an agent to handle morning briefings, draft client status emails, and follow up with clients.",
+      "whatTheyDid": "A developer built \"Claw-Ops\", an agent that handles three major time-wasters: a Telegram morning briefing with tasks from GitHub and Slack, drafting weekly status emails based on completed work, and automatically following up on unanswered client emails.",
+      "howItWent": "Weekly workload was reduced from about 9 hours to just 20 minutes. The developer now only needs to review a Telegram message in the morning and approve it.",
+      "worthKnowing": "The agent uses specific skills to connect different tools like GitHub, Slack, Linear, and Gmail."
+    }
+  },
+  {
     "id": "whatsapp-booking-med-n8n",
     "title": "Booke timer via WhatsApp med en AI-agent",
     "description": "En undervisningsbedrift automatiserte timebestillinger via WhatsApp, noe som kuttet utviklingstiden fra over en uke til bare to dager.",
@@ -279,7 +307,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "mars 2026",
     "sourceUrl": "https://wiz.jock.pl/articles/ai-agent-shopping-experiment-real-money-2026/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-21",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -306,7 +334,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "mars 2026",
     "sourceUrl": "https://georgelarson.me/writing/2026-03-23-nullclaw-doorman/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-21",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -923,7 +951,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "The key is to use AI agents that have persistent memory and can be triggered by schedules. This allows them to function as an independent operating system assistant rather than just a simple chatbot.",
       "promptTemplate": "Use an AI recruiting agent to handle [role] for [company]. The agent should find candidates on [sources], screen them based on [criteria], and book interviews in [calendar] when they are qualified. Show me the list of candidates before you send any messages."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "overvak-priser-pa-iphone-med-ai",
@@ -1180,7 +1208,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "For these types of tasks, it is essential that the AI agent can read attachments like PDFs and has access to your calendar. It is also wise to require the AI agent to show you what it has found before it sends out any invitations.",
       "promptTemplate": "I am going to give you some household tasks. First, read through the attached [school email or PDF] and add all dates for holidays or early dismissals to my Google Calendar. Also, invite [partner's email] to these events. Next, find [number] vendors for [task, e.g., a birthday party] near [city], email them to check availability and pricing, and create a list of their responses and potential options. Show me all email drafts and invitations before you send them, and wait for my approval."
     },
-    "trending": false
+    "trending": true
   },
   {
     "id": "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot",
@@ -2116,7 +2144,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Agenten gikk gjennom hele innboksen i løpet av rundt 20 minutter. Av 847 nyhetsbrev-e-poster meldte den seg av 203 lister og sorterte resten i riktige kategorier. Utvikleren tok en stikkprøve av rundt 50 av e-postene etterpå og fant en treffsikkerhet på omtrent 90 prosent. Noen få legitime e-poster fra en kunde som bruker et markedsføringsverktøy, ble feilaktig behandlet som reklame, men utvikleren beskrev resultatet samlet som imponerende. Selve jobben kostet rundt 8 dollar i API-bruk, med Claude Sonnet 3.5 som underliggende modell.",
     "worthKnowing": "Testen ble kjørt med en engangs-Gmail-konto, ikke en ekte, personlig konto — utvikleren brukte et eget, isolert testoppsett uten tilgang til ekte kontoer eller sitt vanlige nettverk, nettopp for å prøve ut agenten trygt. Prisen varierer mye med hvilken modell man velger: enkle oppgaver som e-postsortering går fint med billigere modeller, mens tyngre research-oppgaver med skjermbilder og nettlesing (en annen oppgave i samme test kostet rundt 22 dollar) blir dyrere, fordi hvert skjermbilde agenten tar utløser et eget API-kall til en synsmodell.",
     "promptTemplate": "Koble [KI-agent-plattform] til en test-e-postkonto og be den: «Meld meg av alle nyhetsbrev og reklame-e-poster, men behold transaksjonsmeldinger (ordrebekreftelser, fakturaer, kvitteringer) og personlig korrespondanse urørt.» Be den rapportere hvor mange e-poster den gikk gjennom og hvor mange den faktisk meldte seg av, og stikk-kontroller selv et utvalg i etterkant før du er sikker på at ingenting viktig ble borte.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "A week with OpenClaw: how an AI agent cleared an inbox of 2,000 emails",
       "description": "A developer spent a week testing the OpenClaw AI agent platform at their own expense. The goal was to clean out an old inbox containing 2,000 emails, including 847 newsletters.",
@@ -2263,7 +2291,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Etter å ha testet flere tale-løsninger landet oppsettet på en lokal, gratis talemodell som kjører på egen Mac uten nettavhengighet. Lydbriefen blir rundt 8–10 minutter, legges ut som en podkast-episode klokken 05 hver morgen, og brukeren lytter til den på morgenturen. Selve byggingen tok rundt to timer i én arbeidssesjon.",
     "worthKnowing": "Oppsettet krever en datamaskin som faktisk er på 24/7 for å kjøre den nattlige jobben, og en del prøving og feiling med valg av taleløsning før resultatet ble naturlig å høre på — brukeren beskriver det første forsøket med macOS' innebygde opplesning som \"helt robotaktig og ulyttbart\". Verdt å vite før man forventer et perfekt resultat på første forsøk.",
     "promptTemplate": "Hver natt klokken [tidspunkt]: hent nye e-poster merket [navn på merkelapp/mappe for nyhetsbrev] fra innboksen min siden forrige kjøring. Filtrer bort rene reklame-/kampanjebrev. Lag en sammenhengende, samtaleaktig lydoppsummering (ikke en punktliste) av det som faktisk er nytt eller endret siden i går, maks [lengde] minutter. Spill den inn med en norsk tale-stemme, og legg den et sted jeg kan høre på uten å måtte åpne en app for å lese.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Turn your daily AI newsletters into a morning podcast",
       "description": "Tired of reading 30+ AI newsletters every day, one user used Claude Cowork to create a nightly system that summarizes everything into a short, listenable podcast episode.",

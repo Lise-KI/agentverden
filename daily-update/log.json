@@ -2930,6 +2930,54 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-27",
+      "addedUseCases": [
+        {
+          "id": "automatiser-frilans-administrasjon-med-n8n",
+          "title": "Automatiser administrativt arbeid som frilanser med en morgenbriefing-agent",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://dev.to/farooqshabbir/i-built-a-247-freelance-operations-agent-with-openclaw-it-runs-my-business-while-i-sleep-4lde",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/automate-freelance-admin-with-a-morning-briefing-agent"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "forhandle-pris-pa-facebook-marketplace",
+          "title": "Forhandle priser på Facebook Marketplace med en agent",
+          "why": [
+            "source mangler/for kort"
+          ]
+        },
+        {
+          "id": "finn-leilighet-i-nyc-med-en-agent",
+          "title": "Finn leilighet i NYC med en agent som overvåker annonser",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "epostrydding-med-openclaw",
+        "automatiser-hushholdningsadministrasjon-med-personlige-agenter"
+      ],
+      "trendingReplaced": [
+        "styr-to-bedrifter-via-telegram",
+        "ai-nyhetsbrev-podkast"
+      ],
+      "selfApprovalChecks": {
+        "automatiser-frilans-administrasjon-med-n8n": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
