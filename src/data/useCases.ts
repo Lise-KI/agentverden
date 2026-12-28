@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "ta-bestillinger-for-en-sushikjede-med-en-agent",
+    "title": "Ta bestillinger for en sushikjede med en AI-agent",
+    "description": "En Claude-agent håndterer nå kundens bestillinger via Instagram DM for en restaurantkjede med syv lokasjoner.",
+    "agents": [
+      "claude"
+    ],
+    "category": "salg-markedsforing",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/AI_Agents/comments/1ubktm6/i_put_a_claude_agent_in_charge_of_taking_orders",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-28",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En utvikler bygde en Claude-agent (Sonnet 4.6) som overvåker Instagram-meldinger via Meta API. Agenten har full oversikt over menyen, allergener, leveringssoner, åpningstider og kampanjer. Den svarer på spørsmål, hjelper kunder med å velge retter, foreslår tillegg (som saus eller drikke), og når bestillingen er bekreftet, sender den ordren direkte til kjøkkenet og registrerer den i restaurantens CRM.",
+    "howItWent": "Ved å bruke Claude API-ets cache-funksjon, reduseres kostnadene med opptil 90 % for de store mengdene kontekst (meny/info) som må sendes med hver melding. Agenten treffer riktig i 98 % av tilfellene. For å unngå risiko, er stemmebeskjeder, bilder og telefonsamtaler fortsatt reservert for mennesker.",
+    "worthKnowing": "Bruk av kontekst-caching på Claude API gjør det ekstremt rimelig å kjøre agenter med store mengder fast informasjon, som menyer. Ved å bygge inn \"escape hatches\" for mer komplekse forespørsler, kan man oppnå høy pålitelighet uten å risikere katastrofale feil.",
+    "promptTemplate": "Handle som en bestillingsagent for [restaurantnavn], som har [antall] lokasjoner. Bruk menyen, allergeninfo, leveringssoner, åpningstider og kampanjer som jeg limer inn nedenfor for å ta imot kundeordrer. Spør om hvilken lokasjon de ønsker, advare om allergener, og bekreft at leveringsadressen er i en sone. Avslutt hver ordre ved å lese opp varene og totalbeløpet, og be kunden bekrefte før ordnen markeres som lagt inn. Her er dataene mine: [meny, allergener, soner, åpningstider, kampanjer].",
+    "en": {
+      "title": "Handling Orders for a Sushi Chain with an AI Agent",
+      "description": "A Claude agent now manages customer orders via Instagram DM for a restaurant chain with seven locations.",
+      "whatTheyDid": "A developer built a Claude agent (using Sonnet 4.6) that monitors incoming Instagram messages via the Meta API. The agent possesses complete knowledge of the menu, allergens, delivery zones, operating hours, and current promotions. It answers customer queries, assists with food selection, suggests add-ons (like sauces or drinks), and once an order is confirmed, pushes it directly to the kitchen and logs it in the restaurant's CRM.",
+      "howItWent": "By utilizing Claude API's context caching, the cost of processing the large context required for every message is reduced by up to 90%. The agent maintains a 98% accuracy rate. To mitigate risk, complex inputs like voice messages, photos, and phone calls are still handled by humans.",
+      "worthKnowing": "Using context caching on the Claude API makes it incredibly affordable to run agents that require large amounts of static information, such as menus. By implementing \"escape hatches\" for more complex requests, you can achieve high reliability without risking catastrophic errors.",
+      "promptTemplate": "Act as an order-taking agent for [restaurant name], which has [number] locations. Use the menu, allergen info, delivery zones, hours, and promotions I paste below to take customer orders, ask which location they want, warn about allergens, and confirm the delivery address is in a zone. Finish each order by reading back the items and total, and ask the customer to confirm before it's marked as placed. Here is my data: [menu, allergens, zones, hours, promos]."
+    }
+  },
+  {
     "id": "automatiser-frilans-administrasjon-med-n8n",
     "title": "Automatiser administrativt arbeid som frilanser med en morgenbriefing-agent",
     "description": "Bruk en agent til å håndtere morgenbriefinger, utkast til status-e-poster og oppfølging av klienter.",
@@ -249,7 +278,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-22",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -278,7 +307,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://www.reddit.com/r/codex/comments/1x1djre/i_built_computer_use_for_android_with_codex",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-22",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -1208,7 +1237,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "For these types of tasks, it is essential that the AI agent can read attachments like PDFs and has access to your calendar. It is also wise to require the AI agent to show you what it has found before it sends out any invitations.",
       "promptTemplate": "I am going to give you some household tasks. First, read through the attached [school email or PDF] and add all dates for holidays or early dismissals to my Google Calendar. Also, invite [partner's email] to these events. Next, find [number] vendors for [task, e.g., a birthday party] near [city], email them to check availability and pricing, and create a list of their responses and potential options. Show me all email drafts and invitations before you send them, and wait for my approval."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "bestill-varer-via-alexa-ved-hjelp-av-en-andre-bot",
@@ -2122,7 +2151,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The setup allowed the developer to cancel three paid subscriptions: Notion, Todoist, and a habit-tracking app. These were replaced by simple markdown files that the AI agent reads and writes. The developer also gave the AI agent its own phone number via a cheap eSIM. This allows the agent to make calls and handle bookings or reservations autonomously without any manual input.",
       "worthKnowing": "There were a few technical hurdles. The AI agent would reset its own WhatsApp settings upon restarting, so the developer had to build a custom monitoring function to detect and fix this automatically. Security is a major priority in this setup. The control interface must never be exposed to the internet, and access keys should be rotated regularly rather than being stored permanently in the configuration.",
       "promptTemplate": "Set up an AI agent platform like OpenClaw on a small VPS, bound to localhost with an incoming SSH tunnel, and connect it to WhatsApp or Telegram as your primary messaging interface. Grant it access to your calendar and email. Instruct it to log daily habits in a text file within a dedicated Git repository and to transcribe voice notes into actionable tasks. Include a simple monitoring function to detect if channel settings are reset upon restart, and require the AI agent to always ask for permission before sending messages to anyone other than yourself."
-    }
+    },
+    "trending": true
   },
   {
     "id": "epostrydding-med-openclaw",
@@ -2144,7 +2174,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Agenten gikk gjennom hele innboksen i løpet av rundt 20 minutter. Av 847 nyhetsbrev-e-poster meldte den seg av 203 lister og sorterte resten i riktige kategorier. Utvikleren tok en stikkprøve av rundt 50 av e-postene etterpå og fant en treffsikkerhet på omtrent 90 prosent. Noen få legitime e-poster fra en kunde som bruker et markedsføringsverktøy, ble feilaktig behandlet som reklame, men utvikleren beskrev resultatet samlet som imponerende. Selve jobben kostet rundt 8 dollar i API-bruk, med Claude Sonnet 3.5 som underliggende modell.",
     "worthKnowing": "Testen ble kjørt med en engangs-Gmail-konto, ikke en ekte, personlig konto — utvikleren brukte et eget, isolert testoppsett uten tilgang til ekte kontoer eller sitt vanlige nettverk, nettopp for å prøve ut agenten trygt. Prisen varierer mye med hvilken modell man velger: enkle oppgaver som e-postsortering går fint med billigere modeller, mens tyngre research-oppgaver med skjermbilder og nettlesing (en annen oppgave i samme test kostet rundt 22 dollar) blir dyrere, fordi hvert skjermbilde agenten tar utløser et eget API-kall til en synsmodell.",
     "promptTemplate": "Koble [KI-agent-plattform] til en test-e-postkonto og be den: «Meld meg av alle nyhetsbrev og reklame-e-poster, men behold transaksjonsmeldinger (ordrebekreftelser, fakturaer, kvitteringer) og personlig korrespondanse urørt.» Be den rapportere hvor mange e-poster den gikk gjennom og hvor mange den faktisk meldte seg av, og stikk-kontroller selv et utvalg i etterkant før du er sikker på at ingenting viktig ble borte.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "A week with OpenClaw: how an AI agent cleared an inbox of 2,000 emails",
       "description": "A developer spent a week testing the OpenClaw AI agent platform at their own expense. The goal was to clean out an old inbox containing 2,000 emails, including 847 newsletters.",
@@ -2968,7 +2998,8 @@ export const useCases: UseCase[] = [
     "en": {
       "title": "Get a travel plan and custom guidebook for Japan",
       "description": "Manus shows an example of its own, where the AI agent gathers travel information and builds a personal itinerary and a tailored guidebook for a trip to Japan."
-    }
+    },
+    "trending": true
   },
   {
     "id": "manus-cv-nettside",

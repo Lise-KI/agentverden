@@ -2978,6 +2978,70 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-28",
+      "addedUseCases": [
+        {
+          "id": "ta-bestillinger-for-en-sushikjede-med-en-agent",
+          "title": "Ta bestillinger for en sushikjede med en AI-agent",
+          "category": "salg-markedsforing",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/AI_Agents/comments/1ubktm6/i_put_a_claude_agent_in_charge_of_taking_orders",
+          "curatedFromListingUrl": "https://agentusecases.ai/new"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "forhandle-pris-pa-facebook-marketplace",
+          "title": "Forhandle priser på Facebook Marketplace med en agent",
+          "why": [
+            "source mangler/for kort"
+          ]
+        },
+        {
+          "id": "automatiser-frilans-administrasjon-med-n8n",
+          "title": "Automatiser administrativt arbeid som frilanser med en morgenbriefing-agent",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        },
+        {
+          "id": "finn-leilighet-i-nyc-med-en-agent",
+          "title": "Finn leilighet i NYC med en agent som overvåker annonser",
+          "why": [
+            "source mangler/for kort"
+          ]
+        },
+        {
+          "id": "finn-og-send-e-post-til-bedrifter-som-trenger-ai",
+          "title": "Finn og send e-post til bedrifter som trenger AI",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "manus-japan-reise",
+        "digital-tvilling-whatsapp-openclaw"
+      ],
+      "trendingReplaced": [
+        "automatiser-hushholdningsadministrasjon-med-personlige-agenter",
+        "epostrydding-med-openclaw"
+      ],
+      "selfApprovalChecks": {
+        "ta-bestillinger-for-en-sushikjede-med-en-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
