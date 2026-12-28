@@ -480,6 +480,29 @@
       "seoTaskToday": "h: sokeord",
       "seoTaskResult": "Utvidet sokeord-fil med 8 nye fraser om AI-agenter i arbeidslivet og rekruttering.",
       "notes": "Brukte Google-søk for å finne relevante fraser."
+    },
+    {
+      "date": "2026-12-28",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "i: seo-forslag",
+      "seoTaskResult": "Fant 12 sider som mangler og:image",
+      "notes": "Laget også uke-52 sosial pakke"
     }
   ]
 }
