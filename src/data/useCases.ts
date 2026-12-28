@@ -264,7 +264,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The result was the Agent Stories website, which became a fully automated affiliate machine. Within 30 days, the site generated ,422 in revenue, with most operations handled by the AI team.",
       "worthKnowing": "Start with a clear objective and define exactly which tasks the agent should handle and which decisions require human approval.",
       "promptTemplate": "Build and run an affiliate site about [niche] using specialized sub-agents for research, writing, SEO and publishing. Draft the pages and a publishing plan, and show me each batch for approval before anything goes live or any affiliate account is signed up for."
-    }
+    },
+    "trending": true
   },
   {
     "id": "triage-kundeklager-og-logg-sentiment",
@@ -741,7 +742,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en «steady-state»-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
     "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
     "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Finding a 1952 research paper with the help of AI",
       "description": "A researcher used Claude Code to locate an old solution to a complex simulation problem, saving him a significant amount of work.",
@@ -2152,7 +2153,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "There were a few technical hurdles. The AI agent would reset its own WhatsApp settings upon restarting, so the developer had to build a custom monitoring function to detect and fix this automatically. Security is a major priority in this setup. The control interface must never be exposed to the internet, and access keys should be rotated regularly rather than being stored permanently in the configuration.",
       "promptTemplate": "Set up an AI agent platform like OpenClaw on a small VPS, bound to localhost with an incoming SSH tunnel, and connect it to WhatsApp or Telegram as your primary messaging interface. Grant it access to your calendar and email. Instruct it to log daily habits in a text file within a dedicated Git repository and to transcribe voice notes into actionable tasks. Include a simple monitoring function to detect if channel settings are reset upon restart, and require the AI agent to always ask for permission before sending messages to anyone other than yourself."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "epostrydding-med-openclaw",
@@ -2999,7 +3000,7 @@ export const useCases: UseCase[] = [
       "title": "Get a travel plan and custom guidebook for Japan",
       "description": "Manus shows an example of its own, where the AI agent gathers travel information and builds a personal itinerary and a tailored guidebook for a trip to Japan."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "manus-cv-nettside",
