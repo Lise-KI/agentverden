@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "los-apne-matematikk-problemer-autonomt",
+    "title": "Løs åpne matematikk-problemer helt autonomt",
+    "description": "DeepMinds Aletheia-agent bruker Gemini Deep Think for å angripe uløste forskningsproblemer innen matematikk, fysikk og informatikk.",
+    "agents": [
+      "gemini"
+    ],
+    "category": "forskning-kunnskap",
+    "source": "Google DeepMind",
+    "sourceDate": "februar 2026",
+    "sourceUrl": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-29",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Et forskningsteam utviklet en matematisk forskningsagent kalt «Aletheia», drevet av Gemini Deep Think. Agenten bruker en naturlig språk-verifiseringsmetode for å finne logiske feil i løsningsforslag, og kan gå gjennom en iterativ prosess med å generere og forbedre løsninger. Agenten klarte til og med å innrømme når den ikke fant en løsning, noe som bidro til å øke effektiviteten i forskningsarbeidet. Den løste fire uløste spørsmål fra Bloom’s Erdős Conjectures-databasen.",
+    "howItWent": "Aletheia oppnådde svært høy kvalitet i resonneringen sin og scoret opptil 90 % på IMO-ProofBench Advanced-testen. Dette viser at modeller som bruker mer beregningstid på tenking (inference-time compute), kan ta steget fra studentnivå til ekte PhD-nivå forskning.",
+    "worthKnowing": "Bruk av «inference-time scaling» gjør at AI-modeller kan løse langt mer komplekse oppgaver ved å bruke mer tid på å tenke før de svarer. Aletheia viser hvordan man kan bygge en agent som fungerer som en ekte forskningspartner ved å inkludere selv-verifisering og evnen til å erkjenne begrensninger.",
+    "promptTemplate": "Handle som en matematisk forskningsagent. Jeg gir deg et problem: [problem]. Søk i eksisterende vitenskapelig litteratur for å se om dette problemet allerede er løst. Hvis det er løst, forklar løsningen. Hvis ikke, prøv å bygge et bevis eller finne et moteksempel. Inkluder en verifisering av hvert logiske steg for å unngå feil. Hvis du står fast, erkjenn det og prøv en annen metode. Avslutt med en klar konklusjon: løst, delvis fremgang eller fastlåst.",
+    "en": {
+      "title": "Solve open mathematical problems autonomously",
+      "description": "DeepMind's Aletheia agent leverages Gemini Deep Think to tackle unsolved research problems in mathematics, physics, and computer science.",
+      "whatTheyDid": "A research team developed a math research agent called \"Aletheia,\" powered by Gemini Deep Think. The agent uses a natural language verification method to identify flaws in candidate solutions and follows an iterative process of generating and refining them. Crucially, the agent can admit when it fails to solve a problem, which improved overall research efficiency. It successfully solved four open questions from the Bloom’s Erdős Conjectures database.",
+      "howItWent": "Aletheia demonstrated exceptional reasoning quality, scoring up to 90% on the IMO-ProofBench Advanced test. This shows that models using inference-time scaling can move beyond student-level problems to genuine PhD-level research.",
+      "worthKnowing": "Inference-time scaling allows AI models to solve significantly more complex tasks by dedicating more compute to the reasoning process. Aletheia demonstrates how to build a research partner agent by incorporating self-verification and the ability to recognize its own limits.",
+      "promptTemplate": "Act as a mathematical research agent. I am providing a problem: [problem]. Search existing scientific literature to see if this problem has been solved. If it has, explain the solution. If not, attempt to construct a proof or find a counterexample. Include a verification step for every logical move to catch errors. If you get stuck, admit it and try a different approach. End with a clear verdict: solved, partial progress, or stuck."
+    }
+  },
+  {
     "id": "kartlegg-ai-navn-med-en-sverm-av-sokeagenter",
     "title": "Kartlegg AI-navn med en sverm av søkeagenter",
     "description": "En bruker brukte en sverm av Claude-agenter til å gjennomføre over 4 600 søk for å kategorisere navn på AI-boter og analysere trender.",
@@ -546,7 +575,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The tool provides highly accurate comparisons, but it requires a Seats.aero Pro access and an AwardWallet subscription to function fully.",
       "worthKnowing": "To get the most out of this tool, use it to decide whether to burn your points now or save them for more valuable future travel."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
@@ -892,7 +921,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent navigated the website, opened every individual coupon page, checked the expiration dates, and filtered out duplicates. This resulted in a verified list of approximately 50 active coupons, a task that would normally take over an hour to complete manually.",
       "worthKnowing": "Agent Mode acts like a digital assistant with \"hands and eyes\" on the web. It can do more than just talk; it can perform complex logical filtering on real-time data from websites.",
       "promptTemplate": "Find me a working coupon for [store or chain] that I can use in [city]. Start at [coupon page address] and open every coupon link on it. Only count a coupon as valid if it names [city] and does not say that the offer has ended. Give me a short list of the valid ones with their links and expiry dates. Do not sign up for anything, and do not enter my name, email or payment details anywhere."
-    }
+    },
+    "trending": true
   },
   {
     "id": "bygg-fysikk-motor-med-coding-agenter",
@@ -1911,7 +1941,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med («chasing») for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
     "worthKnowing": "Selv med avanserte agenter er «durable execution» og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Automating property management and email with ChatGPT Dot",
       "description": "A property manager uses ChatGPT's new tool, Dot, to manage HubSpot articles, Outlook drafts, and website audits.",
@@ -3221,7 +3251,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Brukeren brukte Cowork til å lese gjennom komplekse RFQ- og BOQ-dokumenter og automatisk trekke ut viktige krav til et Excel-ark.",
     "howItWent": "Prosessen sparte brukeren for mye manuelt arbeid med å lete gjennom PDF-vedlegg.",
     "worthKnowing": "Cowork er svært effektiv for dokument-analyse med mange vedlegg.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Extract RFQ and BOQ requirements into Excel",
       "description": "One user uses Cowork to read RFQs and BOQs with attachments to extract requirements into Excel, while another uses it to organize folders.",

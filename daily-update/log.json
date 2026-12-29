@@ -3119,6 +3119,49 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-29",
+      "addedUseCases": [
+        {
+          "id": "los-apne-matematikk-problemer-autonomt",
+          "title": "Løs åpne matematikk-problemer helt autonomt",
+          "category": "forskning-kunnskap",
+          "sourcePrimaryUrl": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "kartlegg-ai-navn-med-en-sverm-av-sokeagenter",
+          "title": "Kartlegg AI-navn med en sverm av søkeagenter",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "finn-gyldige-kuponger-automatisk",
+        "extract-rfq-boq-requirements-into-excel"
+      ],
+      "trendingReplaced": [
+        "velg-mellom-reise-poeng-eller-kontanter-med-ai",
+        "automatiser-eiendomsforvaltning-med-chatgpt-dot"
+      ],
+      "selfApprovalChecks": {
+        "los-apne-matematikk-problemer-autonomt": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
