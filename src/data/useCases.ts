@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "kartlegg-ai-navn-med-en-sverm-av-sokeagenter",
+    "title": "Kartlegg AI-navn med en sverm av søkeagenter",
+    "description": "En bruker brukte en sverm av Claude-agenter til å gjennomføre over 4 600 søk for å kategorisere navn på AI-boter og analysere trender.",
+    "agents": [
+      "claude"
+    ],
+    "category": "forskning-kunnskap",
+    "source": "Hacker News",
+    "sourceDate": "november 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50045468",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-29",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En bruker satte i gang en sverm av Claude-agenter som utførte totalt 4 654 søk for å lage en katalog over navn på AI-boter. Agentene samlet inn navn, kilde og attributter (som kjønn, bransje og årstall), for så å analysere mønstrene i det innsamlede datasettet.",
+    "howItWent": "Analysen avdekket interessante trender, for eksempel at de fleste AI-er med menneskelige navn har feminine navn, og hvordan dette endrer seg på tvers av ulike bransjer. Dette ble gjort uten manuelt arbeid, kun ved å orkestrere agentene.",
+    "worthKnowing": "Dette er et eksempel på kraften i en «sverm-tilnærming», der mange agenter jobber parallelt for å utføre massive datainnsamlingsoppgaver som ville tatt mennesker uker eller måneder å fullføre.",
+    "promptTemplate": "Jeg vil undersøke [en kategori av navn, f.eks. AI-produktnavn] og finne trender basert på [dimensjoner, f.eks. kjønn, bransje, årstall]. Bruk en sverm av agenter til å utføre mange nettsøk i parallell for å samle inn så mange eksempler som mulig. Registrer hvert navn med sin kilde og tilhørende attributter. Til slutt, analyser dataene og lag en tabell som viser hovedtrendene og eventuelle hull i dekningen.",
+    "en": {
+      "title": "Survey AI product names with a swarm of search agents",
+      "description": "A user deployed a swarm of Claude agents to perform over 4,600 searches to catalog AI bot names and analyze naming trends.",
+      "whatTheyDid": "A user launched a swarm of Claude agents to execute a total of 4,654 searches to create a catalog of AI bot names. The agents collected names, sources, and attributes (such as gender, industry, and year) and then analyzed the patterns in the resulting dataset.",
+      "howItWent": "The analysis revealed interesting trends, such as the fact that most AI with human names has a feminine name, and how this shifts across different industries. This was achieved entirely through agent orchestration.",
+      "worthKnowing": "This demonstrates the power of a \"swarm approach,\" where multiple agents work in parallel to handle massive data collection tasks that would take humans weeks or months to complete.",
+      "promptTemplate": "I want to survey [a category of names, e.g., AI product names] and find naming trends based on [dimensions, e.g., gender, industry, year]. Use a swarm of agents to perform many web searches in parallel to collect as many examples as possible. Record each name with its source and attributes. Finally, analyze the data and produce a table showing the main trends and any gaps in coverage."
+    }
+  },
+  {
     "id": "ta-bestillinger-for-en-sushikjede-med-en-agent",
     "title": "Ta bestillinger for en sushikjede med en AI-agent",
     "description": "En Claude-agent håndterer nå kundens bestillinger via Instagram DM for en restaurantkjede med syv lokasjoner.",
@@ -220,7 +249,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=50413377",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-23",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -249,7 +278,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "november 2026",
     "sourceUrl": "https://solopreneurcode.substack.com/p/how-my-ai-built-and-runs-a-business",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-23",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -265,7 +294,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "Start with a clear objective and define exactly which tasks the agent should handle and which decisions require human approval.",
       "promptTemplate": "Build and run an affiliate site about [niche] using specialized sub-agents for research, writing, SEO and publishing. Draft the pages and a publishing plan, and show me each batch for approval before anything goes live or any affiliate account is signed up for."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "triage-kundeklager-og-logg-sentiment",
@@ -517,7 +546,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The tool provides highly accurate comparisons, but it requires a Seats.aero Pro access and an AwardWallet subscription to function fully.",
       "worthKnowing": "To get the most out of this tool, use it to decide whether to burn your points now or save them for more valuable future travel."
     },
-    "trending": false
+    "trending": true
   },
   {
     "id": "finn-tematiske-sammenhenger-i-en-stor-boksamling-med-ai",
@@ -742,7 +771,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Forskeren Ken Caldeira utviklet en modell og brukte Claude Code til å lete gjennom forskningslitteraturen. Agenten pekte ham mot et spesifikt forskningspapir fra 1952 som inneholdt en «steady-state»-løsning som var langt mer effektiv enn hans egen tidsavhengige tilnærming.",
     "howItWent": "Agenten klarte å finne den rette referansen som forskeren ellers ikke ville ha funnet på egen hånd. Det var imidlertid en liten hindring: han måtte be agenten spesifikt om selve siteringen etter at den hadde funnet løsningsmetoden.",
     "worthKnowing": "Dette understreker hvordan AI-agenter kan fungere som kraftige verktøy for litteratursøk i vitenskapelig forskning, ved å koble sammen komplekse problemer med historiske løsninger som ellers ville vært vanskelige å oppdage.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Finding a 1952 research paper with the help of AI",
       "description": "A researcher used Claude Code to locate an old solution to a complex simulation problem, saving him a significant amount of work.",
@@ -1882,7 +1911,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det sparer mye tid, men krever fortsatt at man følger med («chasing») for å sikre at agenten ikke har mistet oversikten eller gjort feil.",
     "worthKnowing": "Selv med avanserte agenter er «durable execution» og verifisering av status avgjørende for å sikre at man ikke må bruke tiden sin på å rette opp feil i stedet for å spare tid.",
     "promptTemplate": "Hjelp meg med administrasjon og markedsføring for min [type virksomhet]. Først, oppdater [den aktive artikkelen eller siden på URL] med [beskriv endringene], og vis meg endringene før du publiserer. Gå deretter gjennom mine [e-postkonto] utkast som er eldre enn [antall] dager, sjekk om det allerede er svart på dem, og list opp de du vil slette slik at jeg kan godkjenne før noe fjernes. Til slutt, sett opp [nettstedrevisjon eller søkeordssporing for domene/søkeord] og send meg et kort sammendrag av hva du har endret og hva som eventuelt står uavklart.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Automating property management and email with ChatGPT Dot",
       "description": "A property manager uses ChatGPT's new tool, Dot, to manage HubSpot articles, Outlook drafts, and website audits.",
