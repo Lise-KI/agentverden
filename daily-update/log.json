@@ -3162,6 +3162,40 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-30",
+      "addedUseCases": [],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "bestill-lunsj-med-et-trykk",
+          "title": "Bestill lunsj på Uber Eats med bare ett trykk",
+          "why": [
+            "ukjent kategori 'produktivitet'"
+          ]
+        },
+        {
+          "id": "fyll-ut-50-skjemaer-automatisk",
+          "title": "Fyll ut 50 skjemaer på få minutter med AI",
+          "why": [
+            "ukjent kategori 'produktivitet'"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 1 saker. Trending rotert.",
+      "trendingSelected": [
+        "triage-kundeklager-og-logg-sentiment",
+        "skjerm-jobbkandidater-med-parallelle-ai-agenter"
+      ],
+      "trendingReplaced": [
+        "finn-gyldige-kuponger-automatisk",
+        "extract-rfq-boq-requirements-into-excel"
+      ],
+      "selfApprovalChecks": {},
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

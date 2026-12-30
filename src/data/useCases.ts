@@ -249,7 +249,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "desember 2026",
     "sourceUrl": "https://blog.logrocket.com/grok-bot-testing-friends/",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-24",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -352,7 +352,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The workflow processed 500 emails daily without manual intervention, providing faster response times and better insight into customer satisfaction.",
       "worthKnowing": "This is a simple way to scale customer support without increasing headcount by leveraging existing tools like Make.com and Google Sheets.",
       "promptTemplate": "Create a Make.com workflow that monitors [email address]. For each new email, use an AI module to classify the complaint as [category] and assess if the sentiment is [positive/neutral/negative]. Log all details into [Google Sheets sheet]. If the sentiment is negative, create a ticket in [ticketing tool] and send a message to [Slack channel]."
-    }
+    },
+    "trending": true
   },
   {
     "id": "codex-styrer-android-lokalt",
@@ -547,7 +548,8 @@ export const useCases: UseCase[] = [
       "howItWent": "The entire process took about 13 minutes and cost $65 (roughly 57 cents per candidate). It produced a ranked list complete with justifications for each score.",
       "worthKnowing": "By using a \"dynamic workflow\" (code that orchestrates the AI agents) instead of a single chat session, they avoided score inflation and ensured consistent evaluations across all candidates.",
       "promptTemplate": "I have [number] job candidates in a [Notion database/spreadsheet] for a [role] position. Here is my evaluation rubric: [paste criteria]. Run one sub-agent per candidate to check their data and public evidence, such as [GitHub/portfolio], against the rubric. Then, create a ranked shortlist with a short justification for each. Do not contact the candidates or modify any records. You are finished when I have the ranked list and the cost overview for the run."
-    }
+    },
+    "trending": true
   },
   {
     "id": "velg-mellom-reise-poeng-eller-kontanter-med-ai",
@@ -922,7 +924,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "Agent Mode acts like a digital assistant with \"hands and eyes\" on the web. It can do more than just talk; it can perform complex logical filtering on real-time data from websites.",
       "promptTemplate": "Find me a working coupon for [store or chain] that I can use in [city]. Start at [coupon page address] and open every coupon link on it. Only count a coupon as valid if it names [city] and does not say that the offer has ended. Give me a short list of the valid ones with their links and expiry dates. Do not sign up for anything, and do not enter my name, email or payment details anywhere."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "bygg-fysikk-motor-med-coding-agenter",
@@ -3251,7 +3253,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "Brukeren brukte Cowork til å lese gjennom komplekse RFQ- og BOQ-dokumenter og automatisk trekke ut viktige krav til et Excel-ark.",
     "howItWent": "Prosessen sparte brukeren for mye manuelt arbeid med å lete gjennom PDF-vedlegg.",
     "worthKnowing": "Cowork er svært effektiv for dokument-analyse med mange vedlegg.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Extract RFQ and BOQ requirements into Excel",
       "description": "One user uses Cowork to read RFQs and BOQs with attachments to extract requirements into Excel, while another uses it to organize folders.",
