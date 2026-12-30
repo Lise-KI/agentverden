@@ -526,6 +526,29 @@
       "seoTaskToday": "g: review-batch",
       "seoTaskResult": "Laget review-batch-2026-12-29.md med 5 saker",
       "notes": "Valgte saker som var sourceChecked: true og manglet artikkel."
+    },
+    {
+      "date": "2026-12-30",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "h: sokeord",
+      "seoTaskResult": "Lagt til 6 nye søkefraser for Claude AI og produktivitet",
+      "notes": "Fokus på produktivitet og Claude vs ChatGPT"
     }
   ]
 }
