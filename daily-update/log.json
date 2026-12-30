@@ -3196,6 +3196,51 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-30",
+      "addedUseCases": [
+        {
+          "id": "bestill-lunsj-med-et-trykk",
+          "title": "Bestill lunsj på Uber Eats med bare ett trykk",
+          "category": "hus-hverdag",
+          "sourcePrimaryUrl": "https://bsky.app/profile/colin-fraser.net/post/3mysgiwoy6k2f",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "fyll-ut-50-skjemaer-automatisk",
+          "title": "Fyll ut 50 skjemaer på få minutter med AI",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/ClaudeAI/comments/1ut4jv0/claude_did_a_task_for_me_at_work_that_made_me",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "bygg-smart-handleliste-pa-kjoleskapet-med-ai-firmware",
+        "paralell-claude-testing-med-adb"
+      ],
+      "trendingReplaced": [
+        "triage-kundeklager-og-logg-sentiment",
+        "skjerm-jobbkandidater-med-parallelle-ai-agenter"
+      ],
+      "selfApprovalChecks": {
+        "bestill-lunsj-med-et-trykk": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "fyll-ut-50-skjemaer-automatisk": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

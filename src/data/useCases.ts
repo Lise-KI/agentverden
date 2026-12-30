@@ -38,6 +38,64 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "bestill-lunsj-med-et-trykk",
+    "title": "Bestill lunsj på Uber Eats med bare ett trykk",
+    "description": "En utvikler har brukt en AI-agent til å bekjempe beslutningsvegring ved å bygge en enkel \"lunsj-app\".",
+    "agents": [
+      "egen-agent"
+    ],
+    "category": "hus-hverdag",
+    "source": "Bluesky",
+    "sourceDate": "oktober 2026",
+    "sourceUrl": "https://bsky.app/profile/colin-fraser.net/post/3mysgiwoy6k2f",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-30",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Utvikleren bygde en web-app som viser bilder av faste lunsjretter. Ved å trykke på et bilde, aktiveres en underagent som åpner Uber Eats, finner retten og legger den i handlekurven.",
+    "howItWent": "Det fungerer sømløst og sparer tid. Etter en oppgradering til et mer avansert resonnerings-system (Sol 6.1), er sikkerheten for personlig informasjon også ivaretatt.",
+    "worthKnowing": "Dette er et praktisk eksempel på hvordan agenter kan fjerne små, men krevende beslutningsprosesser i hverdagen.",
+    "promptTemplate": "Bygg en enkel personlig 'Lunch'-webapp som viser bilder av mine [antall] vanlige lunsjbestillinger fra [restaurantnavn eller retter]. Når jeg trykker på et bilde, skal en hjelpeagent åpne Uber Eats i en nettleser og legge varen i handlekurven for levering til [min leveringsadresse]. Oppgaven er fullført når trykket på bildet pålitelig fører til riktig vare i kassen; stopp og vis meg handlekurven, totalen og adressen før bestillingen gjennomføres.",
+    "en": {
+      "title": "One-Tap Lunch Ordering with AI Agents",
+      "description": "Combat decision fatigue by using a custom-built AI agent to handle food orders.",
+      "whatTheyDid": "The creator developed a web-based application that displays images of preferred meals. Selecting an image launches a specialized sub-agent which navigates to Uber Eats, selects the matching item, and populates the shopping cart.",
+      "howItWent": "The system works reliably. After upgrading the backend to a high-reasoning model, the agent's handling of sensitive user data has become highly secure.",
+      "worthKnowing": "This illustrates how agents can automate micro-decisions to streamline daily routines.",
+      "promptTemplate": "Create a personal web app for lunch selection that presents photos of my [number] go-to meals from [restaurant names]. Upon selecting an image, a helper agent should navigate to Uber Eats and add that specific item to my cart for delivery to [address]. The process should conclude by showing the cart contents, total price, and address for final approval before any payment occurs."
+    }
+  },
+  {
+    "id": "fyll-ut-50-skjemaer-automatisk",
+    "title": "Fyll ut 50 skjemaer på få minutter med AI",
+    "description": "Bruk av Claude til å automatisere kjedelig papirarbeid ved å hente informasjon fra åpne kilder.",
+    "agents": [
+      "claude"
+    ],
+    "category": "jobb-drift",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1ut4jv0/claude_did_a_task_for_me_at_work_that_made_me",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-30",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren brukte Claude til å fylle ut 50 individuelle arbeidsformularer. Informasjonen som trengtes, ble hentet fra offentlig tilgjengelige nettsider.",
+    "howItWent": "Oppgaven tok bare 5 minutter, mot over en time hvis det ble gjort manuelt. Brukeren bekreftet at alle skjemaene var nøyaktige etter en kontroll.",
+    "worthKnowing": "Agenter er ekstremt effektive til å koble sammen datainnsamling fra nett med utfylling av dokumenter, noe som sparer mye administrativ tid.",
+    "promptTemplate": "Jeg har en mal for et skjema på [filsti] og trenger [antall] kopier utfylt, én for hver enhet i [liste eller regneark]. Bruk kun offentlig informasjon fra [kilder, f.eks. bedriftens nettsider] for å fylle dem ut, og flagg alle felt du ikke kan verifisere fremfor å gjette. Oppgaven er ferdig når alle skjemaene er lagret i [ut-mappe] sammen med et sammendrag av de flaggede feltene. Ikke send inn eller send noen skjema; bare lagre dem for min kontroll.",
+    "en": {
+      "title": "Automate Massive Form-Filling Tasks with Claude",
+      "description": "Streamline repetitive administrative work by using AI to gather public data and fill out documents.",
+      "whatTheyDid": "A user leveraged Claude to complete 50 unique work forms. The agent was tasked with extracting necessary details from various public websites to populate each document accurately.",
+      "howItWent": "The entire process was finished in five minutes, a significant improvement over the hour it would have taken manually. The user confirmed the accuracy through a final review.",
+      "worthKnowing": "Agents excel at bridging the gap between web-based information retrieval and structured data entry, making them ideal for high-volume admin tasks.",
+      "promptTemplate": "Using the template at [file path], generate [number] filled versions for each entry in [list or spreadsheet]. Fetch the required data solely from public sources like [sources], and ensure any unverifiable information is flagged instead of guessed. Once complete, save all forms to [output folder] and provide a summary of any flagged fields. Do not submit the forms; keep them ready for my review."
+    }
+  },
+  {
     "id": "los-apne-matematikk-problemer-autonomt",
     "title": "Løs åpne matematikk-problemer helt autonomt",
     "description": "DeepMinds Aletheia-agent bruker Gemini Deep Think for å angripe uløste forskningsproblemer innen matematikk, fysikk og informatikk.",
@@ -235,7 +293,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "Using Claude Code, a programmer developed \"PaperMono,\" a small e-ink display (ESP32-S3) that acts as a shopping list magnet on the fridge. The device syncs with a mobile web app via Wi-Fi and was largely built through \"vibe-coding\" without traditional manual programming.",
       "howItWent": "The project was a success and demonstrates that AI agents can handle complex tasks such as writing firmware for specific hardware.",
       "worthKnowing": "This is an example of how coding agents can be used to build physical products (hardware) by generating low-level code (C++) tailored for microcontrollers."
-    }
+    },
+    "trending": true
   },
   {
     "id": "test-apper-og-overvak-deployeringer-med-grok-bot",
@@ -353,7 +412,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "This is a simple way to scale customer support without increasing headcount by leveraging existing tools like Make.com and Google Sheets.",
       "promptTemplate": "Create a Make.com workflow that monitors [email address]. For each new email, use an AI module to classify the complaint as [category] and assess if the sentiment is [positive/neutral/negative]. Log all details into [Google Sheets sheet]. If the sentiment is negative, create a ticket in [ticketing tool] and send a message to [Slack channel]."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "codex-styrer-android-lokalt",
@@ -549,7 +608,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "By using a \"dynamic workflow\" (code that orchestrates the AI agents) instead of a single chat session, they avoided score inflation and ensured consistent evaluations across all candidates.",
       "promptTemplate": "I have [number] job candidates in a [Notion database/spreadsheet] for a [role] position. Here is my evaluation rubric: [paste criteria]. Run one sub-agent per candidate to check their data and public evidence, such as [GitHub/portfolio], against the rubric. Then, create a ranked shortlist with a short justification for each. Do not contact the candidates or modify any records. You are finished when I have the ranked list and the cost overview for the run."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "velg-mellom-reise-poeng-eller-kontanter-med-ai",
@@ -1741,7 +1800,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør at de kan \"fly gjennom\" oppgaver. Ved å kombinere grundig planlegging og spesifisering med direkte tilgang til maskinvare og logger, kan agenten håndtere komplekse feilsøkingskjeder mye mer effektivt enn ved bare tekstbasert koding.",
     "worthKnowing": "For å maksimere nytten av AI-agenter i app-utvikling, bør man kombinere dyp planlegging med verktøy som gir agenten tilgang til sanntidsdata, som logger og fysisk maskinvare via ADB.",
     "promptTemplate": "Jeg er i ferd med å bygge en [funksjon] i [prosjekt]. Her er spesifikasjonen: [spesifikasjon]. Vennligst planlegg implementeringen steg-for-steg. Når planen er godkjent, bruk ADB for å koble til min tilkoblede enhet, kjør appen, og utfør følgende test-scenario: [scenario]. Les loggene for å bekrefte at alt fungerer som forventet, og foreslå rettelser hvis noe feiler.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Run parallel Claude sessions to build and test apps with ADB",
       "description": "Learn how a developer uses multiple parallel Claude sessions and ADB to run mobile apps and troubleshoot in real time.",
