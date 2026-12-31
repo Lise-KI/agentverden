@@ -3241,6 +3241,61 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-31",
+      "addedUseCases": [
+        {
+          "id": "oversett-en-hel-bok-fra-engelsk-til-fransk",
+          "title": "Bruk Claude Code til å oversette en hel bok fra engelsk til fransk",
+          "category": "innhold-kreativt",
+          "sourcePrimaryUrl": "https://www.nomadbento.com/47810.htm",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "gjør-gamle-macbook-air-om-til-headless-utvidelser",
+          "title": "Gjør gamle MacBook Air-laptoper om til headless utvidelser",
+          "why": [
+            "id må være kebab-case"
+          ]
+        },
+        {
+          "id": "la-en-agent-handle-fra-en-forhåndsfylt-saldo",
+          "title": "La en agent gjennomføre kjøp fra en forhåndsfylt saldo",
+          "why": [
+            "id må være kebab-case"
+          ]
+        },
+        {
+          "id": "søk-i-sesjonslogger-og-lag-presentasjon-med-claude-code",
+          "title": "Bruk Claude Code til å analysere arbeidslogger og lage presentasjoner",
+          "why": [
+            "id må være kebab-case"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 1 saker. Trending rotert.",
+      "trendingSelected": [
+        "selg-brukte-ting",
+        "chatgpt-restaurantbord"
+      ],
+      "trendingReplaced": [
+        "bygg-smart-handleliste-pa-kjoleskapet-med-ai-firmware",
+        "paralell-claude-testing-med-adb"
+      ],
+      "selfApprovalChecks": {
+        "oversett-en-hel-bok-fra-engelsk-til-fransk": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

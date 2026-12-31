@@ -38,6 +38,35 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "oversett-en-hel-bok-fra-engelsk-til-fransk",
+    "title": "Bruk Claude Code til å oversette en hel bok fra engelsk til fransk",
+    "description": "Ved hjelp av Claude Code på lokale filer, kan en bruker oversette en hel bok. Agenten sørger for konsistens ved å lese gjennom tidligere kapitler underveis.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "innhold-kreativt",
+    "source": "Nomad Bento",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.nomadbento.com/47810.htm",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-31",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En blogger brukte Claude Code til å oversette en bok kapittel for kapittel fra engelsk til fransk. I stedet for bare å oversette én og én tekstbit, brukte agenten lokale filer og leste gjennom tidligere kapitler for å sikre at navn, begreper og tone forble konsistente gjennom hele prosjektet.",
+    "howItWent": "Prosessen fungerte som en guide for hvordan man bruker agenter til store, sammenhengende prosjekter. Ved å bygge en ordliste først og deretter kontrollere konsistens på tvers av kapitler, ble resultatet langt mer profesjonelt enn en enkel maskinoversettelse.",
+    "worthKnowing": "For store prosjekter som bøker eller teknisk dokumentasjon, er det viktig at agenten har tilgang til kontekst fra tidligere deler av arbeidet for å unngå motstridende terminologi.",
+    "promptTemplate": "Mappen [sti] inneholder min bok som [filformat]-filer, ett per kapittel, skrevet på engelsk. Oversett hvert kapittel til fransk i en ny mappe kalt 'french', og behold formateringen. Lag først en ordliste over navn, begreper og tonevalg, og les deretter gjennom tidligere kapitler etter hvert kapittel for å holde begrepene konsistente. Stopp når hvert kapittel er oversatt, og gi meg en liste over avsnitt du var usikker på. Ikke skriv over de originale filene mine.",
+    "en": {
+      "title": "Translate an entire book from English to French using Claude Code",
+      "description": "Using Claude Code on local files, a user can translate an entire book. The agent ensures consistency by re-reading previous chapters during the process.",
+      "whatTheyDid": "A blogger used Claude Code to translate a book chapter by chapter from English to French. Instead of just translating individual snippets, the agent used local files and reviewed earlier chapters to ensure that names, terms, and tone remained consistent throughout the project.",
+      "howItWent": "The process served as a guide for using agents for large, cohesive projects. By building a glossary first and then checking consistency across chapters, the result was much more professional than a simple machine translation.",
+      "worthKnowing": "For large projects like books or technical documentation, it is vital that the agent has access to context from previous parts of the work to avoid contradictory terminology.",
+      "promptTemplate": "The folder [path] contains my book as [file format] files, one per chapter, written in English. Translate each chapter into French in a new folder called french, keeping the formatting. First build a glossary of names, terms and tone decisions, then after each chapter re-read earlier chapters to keep terms consistent. Stop when every chapter is translated, and give me a list of passages you were unsure about. Don't overwrite my original files."
+    }
+  },
+  {
     "id": "bestill-lunsj-med-et-trykk",
     "title": "Bestill lunsj på Uber Eats med bare ett trykk",
     "description": "En utvikler har brukt en AI-agent til å bekjempe beslutningsvegring ved å bygge en enkel \"lunsj-app\".",
@@ -280,7 +309,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "september 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=49875801",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-25",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -294,7 +323,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The project was a success and demonstrates that AI agents can handle complex tasks such as writing firmware for specific hardware.",
       "worthKnowing": "This is an example of how coding agents can be used to build physical products (hardware) by generating low-level code (C++) tailored for microcontrollers."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "test-apper-og-overvak-deployeringer-med-grok-bot",
@@ -1800,7 +1829,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør at de kan \"fly gjennom\" oppgaver. Ved å kombinere grundig planlegging og spesifisering med direkte tilgang til maskinvare og logger, kan agenten håndtere komplekse feilsøkingskjeder mye mer effektivt enn ved bare tekstbasert koding.",
     "worthKnowing": "For å maksimere nytten av AI-agenter i app-utvikling, bør man kombinere dyp planlegging med verktøy som gir agenten tilgang til sanntidsdata, som logger og fysisk maskinvare via ADB.",
     "promptTemplate": "Jeg er i ferd med å bygge en [funksjon] i [prosjekt]. Her er spesifikasjonen: [spesifikasjon]. Vennligst planlegg implementeringen steg-for-steg. Når planen er godkjent, bruk ADB for å koble til min tilkoblede enhet, kjør appen, og utfør følgende test-scenario: [scenario]. Les loggene for å bekrefte at alt fungerer som forventet, og foreslå rettelser hvis noe feiler.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Run parallel Claude sessions to build and test apps with ADB",
       "description": "Learn how a developer uses multiple parallel Claude sessions and ADB to run mobile apps and troubleshoot in real time.",
@@ -2790,7 +2819,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent managed communications with interested buyers and adjusted the price during the process. This required very little manual follow-up from the user.",
       "worthKnowing": "Even with automated price adjustments, it is important to set clear limits on how low the AI agent is allowed to drop the price before letting it manage a sale."
     },
-    "trending": false
+    "trending": true
   },
   {
     "id": "finn-salgsmuligheter",
@@ -2967,7 +2996,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Find available restaurant tables directly in ChatGPT",
       "description": "ChatGPT can find restaurants and open time slots based on location, date, time, guest count, and preferences. Availability is retrieved from OpenTable, Resy, or Yelp. This service cannot save, modify, or cancel existing reservations and is not available on all subscription types."
