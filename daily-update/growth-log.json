@@ -549,6 +549,29 @@
       "seoTaskToday": "h: sokeord",
       "seoTaskResult": "Lagt til 6 nye søkefraser for Claude AI og produktivitet",
       "notes": "Fokus på produktivitet og Claude vs ChatGPT"
+    },
+    {
+      "date": "2026-12-31",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "i: seo-forslag",
+      "seoTaskResult": "Fant 12 sider med manglende og:image",
+      "notes": "Lagret oppdatering i daily-update/seo-forslag.md"
     }
   ]
 }
