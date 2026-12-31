@@ -3296,6 +3296,73 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2026-12-31",
+      "addedUseCases": [
+        {
+          "id": "gjore-gamle-macbook-air-om-til-headless-utvidelser",
+          "title": "Gjør gamle MacBook Air-laptoper om til headless utvidelser",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/hermesagent/comments/1usj9yh/what_have_you_done_with_hermes_agent_this_week",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "la-en-agent-handle-fra-en-forhandsfylt-saldo",
+          "title": "La en agent gjennomføre kjøp fra en forhåndsfylt saldo",
+          "category": "shopping-errend",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/AI_Agents/comments/1tt63lu/has_anyone_actually_used_an_agent_to_make_payments",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "sok-i-sesjonslogger-og-lag-presentasjon-med-claude-code",
+          "title": "Bruk Claude Code til å analysere arbeidslogger og lage presentasjoner",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.geoffreychallen.com/talks/2026-01-15-a-day-with-claude-using-and-teaching-coding-agents",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "oversett-en-hel-bok-fra-engelsk-til-fransk",
+          "title": "Bruk Claude Code til å oversette en hel bok fra engelsk til fransk",
+          "why": [
+            "id finnes fra før",
+            "tittel finnes fra før",
+            "kilden er brukt fra før"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "diagnose-aws-problemer-med-claude",
+        "forhandle-bilpriser-via-epost"
+      ],
+      "trendingReplaced": [
+        "selg-brukte-ting",
+        "chatgpt-restaurantbord"
+      ],
+      "selfApprovalChecks": {
+        "gjore-gamle-macbook-air-om-til-headless-utvidelser": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "la-en-agent-handle-fra-en-forhandsfylt-saldo": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "sok-i-sesjonslogger-og-lag-presentasjon-med-claude-code": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

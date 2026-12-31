@@ -38,6 +38,93 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "gjore-gamle-macbook-air-om-til-headless-utvidelser",
+    "title": "Gjør gamle MacBook Air-laptoper om til headless utvidelser",
+    "description": "En bruker brukte Hermes Agent til å forvandle to gamle MacBook Air-maskiner til trådløse utvidelser for en Mac mini. Dette sparer penger på serverleie ved å bruke gammel maskinvare som en del av et større system.",
+    "agents": [
+      "claude"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/hermesagent/comments/1usj9yh/what_have_you_done_with_hermes_agent_this_week",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-31",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren hadde to gamle MacBook Air-laptoper som bare støvet ned. Ved hjelp av Hermes Agent ble de satt opp som \"headless\" utvidelser (maskiner uten skjerm som styres fra avstand) for en Mac mini. Dette gjorde at de kunne fungere som ekstra kraft i et større arbeidssystem.",
+    "howItWent": "Oppsettet fungerte utmerket. Ved å bruke agenten til å generere de riktige kommandoene for fjernaksess, auto-innlogging og søvninnstillinger, ble de gamle maskinene integrert sømløst. Dette gjorde det mulig å kansellere en månedlig serverutgift på $15 ved å bruke eksisterende maskinvare i stedet.",
+    "worthKnowing": "Dette er et flott eksempel på hvordan AI-agenter kan hjelpe med kompleks systemkonfigurering som vanligvis krever mye manuelt arbeid og feilsøking. Det er en bærekraftig måte å gi nytt liv til gammel elektronikk på.",
+    "promptTemplate": "Jeg vil gjøre min gamle [modell] om til en headless utvidelse av min [hovedmaskin, f.eks. Mac mini]. Gjennomfør oppsettet steg for steg, inkludert fjernaksess, auto-innlogging, søvninnstillinger og hvordan maskinene skal dele arbeid. Skriv også en kort instruksjonstekst for agenten på hver maskin som beskriver rollen deres: [rolle for hovedmaskin], [rolle for laptop 1], [rolle for laptop 2]. Stopp før du kjører kommandoer som endrer systeminnstillinger eller sletter data.",
+    "en": {
+      "title": "Turn old MacBook Airs into headless extensions",
+      "description": "A user used Hermes Agent to transform two old MacBook Air laptops into headless extensions for a Mac mini, saving on monthly server costs by repurposing old hardware.",
+      "whatTheyDid": "The user had two old MacBook Air laptops sitting idle. Using Hermes Agent, they were set up as headless extensions (remote-controlled machines without a monitor) for a Mac mini, allowing them to function as extra computational power in a larger system.",
+      "howItWent": "The setup worked perfectly. By using the agent to generate the correct commands for remote access, auto-login, and sleep settings, the old machines were seamlessly integrated. This allowed the user to cancel a $15/month server subscription by utilizing existing hardware instead.",
+      "worthKnowing": "This is a great example of how AI agents can assist with complex system configurations that typically require significant manual effort and troubleshooting. It's a sustainable way to breathe new life into old electronics.",
+      "promptTemplate": "I want to turn my old [laptop model] into a headless extension of my [main computer, e.g. Mac mini]. Walk me through the setup step by step, covering remote access, auto-login, sleep settings, and how the machines share work. Then write a short directive text for the agent on each machine describing its role: [role of main machine], [role of laptop 1], [role of laptop 2]. Pause and show me any command that changes system settings or erases data before running it."
+    }
+  },
+  {
+    "id": "la-en-agent-handle-fra-en-forhandsfylt-saldo",
+    "title": "La en agent gjennomføre kjøp fra en forhåndsfylt saldo",
+    "description": "En bruker klarte å la en AI-agent fullføre en bestilling ved å bruke en forhåndsfylt saldo og kjøpe et gavekort for å dekke differansen.",
+    "agents": [
+      "chatgpt-agent"
+    ],
+    "category": "shopping-errend",
+    "source": "Reddit",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://www.reddit.com/r/AI_Agents/comments/1tt63lu/has_anyone_actually_used_an_agent_to_make_payments",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-31",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En kommentator lot agenten sin håndtere en betaling som ikke stemte helt med saldoen. Agenten identifiserte at ordren kostet $17.73, mens saldoen var $18. Den fant frem til et gavekort som kunne dekke differansen og fullførte kjøpet autonomt.",
+    "howItWent": "Dette viste at agenter kan håndtere mer komplekse betalingsscenarioer enn bare direkte overføringer. Ved å ta høye for beslutninger (som å be om godkjenning før betaling), demonstrerte agenten en form for praktisk problemløsning som sparer brukeren for manuelt arbeid.",
+    "worthKnowing": "Dette understreker viktigheten av å ha 'sikkerhetsventiler' når man gir agenter tilgang til økonomiske midler.",
+    "promptTemplate": "Jeg har fylt opp [konto eller saldo-navn] med [beløp]. Finn [vare som skal kjøpes] på [side eller butikk] til den beste prisen innenfor denne saldoen, og gjør alt klart for kassen. Hvis det totale beløpet ikke stemmer nøyaktig med saldoen, informer meg om alternativer som et gavekort. Stopp før eventuell betaling og vis meg varen, totalsummen og leveringsadressen for min godkjenning.",
+    "en": {
+      "title": "Let an agent make purchases from a pre-funded balance",
+      "description": "A user successfully had an AI agent complete a purchase by using a pre-funded balance and buying a gift card to cover the difference.",
+      "whatTheyDid": "A commenter had their agent handle a payment that didn't quite match the balance. The agent identified the order cost $17.73 while the balance was $18, found a gift card to cover the difference, and completed the purchase autonomously.",
+      "howItWent": "This demonstrated that agents can handle more complex payment scenarios than just direct transfers. By making smart decisions (like asking for approval before payment), the agent showed a level of practical problem-solving that saves user effort.",
+      "worthKnowing": "This highlights the importance of having 'safety valves' when giving agents access to financial funds.",
+      "promptTemplate": "I've pre-funded [account or balance name] with [amount]. Find [item to buy] from [site or store] at the best price within that balance, and get everything ready for checkout. If the exact total doesn't match the balance, tell me about options such as a gift card. Pause before any payment and show me the item, total, and shipping address for my approval."
+    }
+  },
+  {
+    "id": "sok-i-sesjonslogger-og-lag-presentasjon-med-claude-code",
+    "title": "Bruk Claude Code til å analysere arbeidslogger og lage presentasjoner",
+    "description": "En underviser brukte Claude Code til å søke gjennom en database med arbeidsøkter for å finne statistikk og tidslinjer, og brukte funnene til å lage et sett med presentasjonslysbilder.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "programvare-devops",
+    "source": "Geoffrey Challen",
+    "sourceDate": "januar 2026",
+    "sourceUrl": "https://www.geoffreychallen.com/talks/2026-01-15-a-day-with-claude-using-and-teaching-coding-agents",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2026-12-31",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En informatikkinstruktør brukte Claude Code til å utforske en database med lagrede arbeidsøkter. Han ba agenten om å finne spesifikk statistikk, som antall commits per uke og en tidslinje over prosjektet, og deretter generere et utkast til en presentasjon basert på disse dataene.",
+    "howItWent": "Dette viste hvordan agenter kan fungere som analytiske assistenter som ikke bare henter data, men også transformerer dem til et ferdig format (som lysbilder). Dette sparer tid på den manuelle prosessen med å koble data fra loggfiler til visuelle presentasjoner.",
+    "worthKnowing": "Kombinasjonen av datatilgang (via koding) og kreativ produksjon (via generering av dokumenter/lysbilder) er et kraftig bruksområde for agenter som kan kjøre kode lokalt.",
+    "promptTemplate": "Jeg har en database med lagrede arbeidssessjoner på [sti til database]. Utforsk strukturen, og svar deretter på disse spørsmålene: [f.eks. antall commits per uke, en tidslinje over prosjektet, de største endringene]. Lag deretter et sett med lysbilder for en [lengde]-minutters tale til [publikum] om [tema] ved å bruke disse funnene. Du er ferdig når jeg har tallene med en merknad om hvordan du beregnet dem, pluss en lysbildefil jeg kan åpne. Ikke endre databasen.",
+    "en": {
+      "title": "Use Claude Code to analyze work logs and create presentations",
+      "description": "A teacher used Claude Code to query a database of work sessions for statistics and timelines, then used the findings to build a slide deck.",
+      "whatTheyDid": "A computer science instructor used Claude Code to explore a database of recorded work sessions. He asked the agent to find specific statistics, such as commit counts per week and a project timeline, and then generate a draft slide deck based on those findings.",
+      "howItWent": "This demonstrated how agents can act as analytical assistants that not only retrieve data but also transform it into a finished format (like slides). This saves time on the manual process of connecting data from log files to visual presentations.",
+      "worthKnowing": "The combination of data access (via coding) and creative production (via document/slide generation) is a powerful use case for agents that can run code locally.",
+      "promptTemplate": "I have a database of recorded work sessions at [path to database]. Explore its structure, then answer these questions: [e.g. commit counts per week, a timeline of the project, the biggest changes]. Then build a slide deck for a [length]-minute talk to [audience] on [topic] using those findings. You're done when I have the numbers with a note on how you computed them, plus a slide file I can open. Don't modify the database."
+    }
+  },
+  {
     "id": "oversett-en-hel-bok-fra-engelsk-til-fransk",
     "title": "Bruk Claude Code til å oversette en hel bok fra engelsk til fransk",
     "description": "Ved hjelp av Claude Code på lokale filer, kan en bruker oversette en hel bok. Agenten sørger for konsistens ved å lese gjennom tidligere kapitler underveis.",
@@ -1769,7 +1856,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av «out-the-door»-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
     "worthKnowing": "Bruk av AI til prisforhandling fungerer best når man instruerer agenten til å be om en spesifisert og skriftlig oversikt over alle kostnader, slik at man har et sammenligningsgrunnlag.",
     "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig «out-the-door»-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Negotiate car prices directly with dealers via email",
       "description": "Learn how an AI buying agent automates car price negotiations by sending detailed inquiries and ensuring quotes match the advertisements.",
@@ -1970,7 +2057,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det løste problemer omtrent 10 ganger raskere, selv om man må være på vakt for at den av og til kan «hallusinere» eller gi litt usikre svar.",
     "worthKnowing": "Claude er ekstremt effektiv til å navigere i sky-infrastruktur når den får se dataene direkte, noe som sparer enormt med tid for SRE-er og utviklere.",
     "promptTemplate": "Jeg gir deg skrivebeskyttet tilgang til [min AWS-konto/profil], [loggkilde], og [database]. Undersøk dette problemet: [beskriv symptomet og når det startet]. Kjør kun skrivebeskyttede kommandoer, og ikke endre eller slett noe. Skriv en rapport med hva du fant, bevis for hver påstand (logglinjer, spørringer, ressurs-IDer), og alt du er usikker på, tydelig merket som et gjett.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Diagnosing AWS issues with Claude using read-only access",
       "description": "A developer uses Claude with read-only access to AWS logs and databases to resolve issues 10 times faster than manual troubleshooting.",
@@ -2819,7 +2906,7 @@ export const useCases: UseCase[] = [
       "howItWent": "The AI agent managed communications with interested buyers and adjusted the price during the process. This required very little manual follow-up from the user.",
       "worthKnowing": "Even with automated price adjustments, it is important to set clear limits on how low the AI agent is allowed to drop the price before letting it manage a sale."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "finn-salgsmuligheter",
@@ -2996,7 +3083,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Find available restaurant tables directly in ChatGPT",
       "description": "ChatGPT can find restaurants and open time slots based on location, date, time, guest count, and preferences. Availability is retrieved from OpenTable, Resy, or Yelp. This service cannot save, modify, or cancel existing reservations and is not available on all subscription types."
