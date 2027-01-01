@@ -38,6 +38,93 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "sorter-400-pdf-filer-i-mapper-med-claude-cowork",
+    "title": "Sorter 400 PDF-filer i mapper med Claude Cowork",
+    "description": "En bruker brukte Claude Cowork til å lese gjennom 400 PDF-filer og organisere dem i forskjellige undermapper basert på innholdet.",
+    "agents": [
+      "claude-cowork"
+    ],
+    "category": "programvare-devops",
+    "source": "Reddit",
+    "sourceDate": "juli 2026",
+    "sourceUrl": "https://www.reddit.com/r/claude/comments/1ur3x8a/when_or_what_to_use_cowork_for",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-01",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren la alle PDF-filene i en lokal mappe og ga Claude Cowork en instruksjon på naturlig språk om hvordan filene skulle sorteres. Agenten leste tekstbaserte PDF-er, grupperte relaterte dokumenter og flyttet dem til riktige undermapper. Etterpå kunne brukeren be agenten om å generere en XLSX-indeks over hvor alt ble plassert.",
+    "howItWent": "Prosessen fungerte utmerket for tekstbaserte dokumenter. Brukeren kunne organisere hundrevis av filer ved å bruke en enkel instruksjon, noe som sparer mye manuelt arbeid med filhåndtering.",
+    "worthKnowing": "Det er viktig å være svært eksplisitt i instruksjonene (prompten), nesten som om man gir en brief til en ny kollega. Agenten fungerer best på dokumenter med tekst fremfor rene bilder.",
+    "promptTemplate": "Les PDF-filene i [mappesti] og sorter dem i undermapper etter [kriterier, f.eks. kunde, dokumenttype eller år]. Vis meg først de foreslåtte mappenavnene og et utvalg av hvordan filene vil bli tildelt, og vent på min godkjenning. Deretter flytter du filene, aldri sletter noe, og avslutter med en liste over filer du ikke kunne klassifisere.",
+    "en": {
+      "title": "Sort 400 PDFs into folders with Claude Cowork",
+      "description": "A user used Claude Cowork to read through 400 PDF files and organize them into different subfolders based on their content.",
+      "whatTheyDid": "The user put all the PDFs in a local folder, selected that folder in Claude Cowork, and gave a plain-language instruction on how to sort the files. The agent read text-based PDFs, grouped related documents, and moved them into subfolders. Afterwards, the user could ask the agent to generate an XLSX index showing where everything was placed.",
+      "howItWent": "The process worked perfectly for text-based documents. The user was able to organize hundreds of files using a simple instruction, saving a lot of manual file management effort.",
+      "worthKnowing": "The main tip is to be very explicit in the prompt, almost like briefing a new coworker. The agent works best on text-based documents rather than pure images.",
+      "promptTemplate": "Read the PDFs in [folder path] and sort them into subfolders by [criteria, e.g. client, document type, or year]. First show me the proposed folder names and a sample of how files would be assigned, and wait for my OK. Then move the files, never delete anything, and finish with a list of any files you couldn't classify."
+    }
+  },
+  {
+    "id": "kurater-en-mubi-filmliste-med-en-ai-agent",
+    "title": "Lag en Mubi-filmliste med en AI-agent",
+    "description": "En bruker brukte ChatGPT Agent til å bla gjennom Mubi-biblioteket, finne 10 filmer som passet deres kriterier, og legge dem direkte til i deres filmliste.",
+    "agents": [
+      "chatgpt-agent"
+    ],
+    "category": "hus-hverdag",
+    "source": "Reddit",
+    "sourceDate": "juli 2025",
+    "sourceUrl": "https://www.reddit.com/r/OpenAI/comments/1m85lag/agent_mode_what_are_you_doing_with_it",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-01",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren ga ChatGPT Agent en liste over kriterier (f.eks. sjangre, tiår, land, stemning og hva man vil unngå). Agenten søkte i Mubi-biblioteket, valgte ut 10 titler som passet, ga en rask vurdering av hver, og la dem til i brukerens Mubi-watchlist etter bekreftelse.",
+    "howItWent": "Brukeren fant det svært effektivt fordi agenten håndterte selve redigeringen av listen, noe som sparte tid sammenlignet med å legge til filmene manuelt. Selv om andre verktøy kanskje kunne funnet titlene raskere, var agentens evne til å utføre handlingen (legge til i listen) den største fordelen.",
+    "worthKnowing": "Den største fordelen her er ikke bare oppdagelsen, men at agenten kan utføre selve handlingen i appen. Det sparer brukeren for den manuelle jobben med å redigere lister.",
+    "promptTemplate": "Åpne min Mubi-konto på mubi.com og bla gjennom biblioteket etter filmer som matcher disse kriteriene: [sjangre, tiår, land, lengde, stemning, ting å unngå]. Velg ut 10, gi meg en kort vurdering av hver, og vis meg listen før du legger dem til noe. Når jeg har bekreftet, legg dem til i min watchlist og stopp.",
+    "en": {
+      "title": "Curate a Mubi watchlist with an AI agent",
+      "description": "A user used ChatGPT Agent to browse the Mubi library, find 10 films matching their criteria, and add them directly to their watchlist.",
+      "whatTheyDid": "The user provided ChatGPT Agent with a set of film criteria (e.g., genres, decades, countries, mood, and things to avoid). The agent browsed Mubi's library, selected 10 matching titles, provided a quick verdict on each, and added them to the user's Mubi watchlist upon confirmation.",
+      "howItWent": "The user found it very efficient because the agent handled the actual watchlist editing, saving them from manually adding the films. While other tools might have found titles faster, the agent's ability to execute the action was the main advantage.",
+      "worthKnowing": "The biggest advantage here isn't just discovery, but the agent's ability to perform the action within the app. It saves the user the manual task of managing their lists.",
+      "promptTemplate": "Open my Mubi account at mubi.com and browse the library for films matching these criteria: [genres, decades, countries, length, mood, things to avoid]. Pick 10, give me a one-line verdict on each, and show me the list before adding anything. Once I confirm, add them to my watchlist and stop."
+    }
+  },
+  {
+    "id": "sjekk-e-postoppsett-for-domene-og-fiks-manglende-dmarc",
+    "title": "Sjekk e-postoppsett for domene og fiks manglende DMARC",
+    "description": "En agent kjører en sjekk av e-postoppsettet for et domene, finner manglende DMARC-oppføringer, og foreslår den nøyaktige TXT-oppføringen som trengs for å øke sikkerhetsskåren.",
+    "agents": [
+      "claude-code"
+    ],
+    "category": "programvare-devops",
+    "source": "OpenKrill",
+    "sourceDate": "oktober 2026",
+    "sourceUrl": "https://tools.openkrill.app/blog/cold-email-domain-check-before-after-dmarc",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-01",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "En agent utførte en sjekk av e-postoppsettet til domenet `openkrill.app`. Den fant ut at domenet manglet en DMARC-post, noe som ga en poengsum på 80/100. Etter at en enkel TXT-oppføring ble lagt til, økte poengsummen til 100. Agenten kunne også forklare nøyaktig hva som var manglet og hvordan det kunne fikses.",
+    "howItWent": "Resultatet var en umiddelbar forbedring i domenesikkerheten og leveringsevnen. Ved å automatisere denne sjekken og foreslå den nøyaktige koden, ble den tekniske terskelen for å fikse e-postoppsettet drastisk redusert.",
+    "worthKnowing": "Dette viser hvordan agenter kan brukes til å utføre kritiske tekniske revisjoner av infrastruktur (som DNS-innstillinger) og gi konkrete, handlingsorienterte råd i stedet for bare å rapportere feil.",
+    "promptTemplate": "Sjekk e-postoppsettet for domenet mitt [dittdomene.com]. Se etter SPF, DKIM, DMARC og MX-oppføringer, og fortell meg hvilke som mangler eller er svake. Hvis DMARC mangler, skriv den nøyaktige TXT-oppføringen jeg bør legge til, med en trygg startpolicy, og forklar hvor jeg skal legge den inn. Ikke gjør noen endringer i DNS-innstillingene selv. Når jeg har lagt til oppføringen, sjekk domenet på nytt og rapporter den nye statusen.",
+    "en": {
+      "title": "Check domain email records and fix missing DMARC",
+      "description": "An agent runs a check on a domain's email setup, finds missing DMARC records, and suggests the exact TXT record needed to boost the security score.",
+      "whatTheyDid": "An agent performed a check on the email setup for the domain `openkrill.app`. It found that the domain lacked a DMARC record, resulting in a score of 80/100. After a simple TXT record was added, the score rose to 100. The agent could also explain exactly what was missing and how to fix it.",
+      "howItWent": "The result was an immediate improvement in domain security and deliverability. By automating this check and suggesting the exact code, the technical barrier to fixing email setups was drastically reduced.",
+      "worthKnowing": "This shows how agents can be used to perform critical technical audits of infrastructure (like DNS settings) and provide actionable, specific advice instead of just reporting errors.",
+      "promptTemplate": "Check the email setup for my domain [yourdomain.com]. Look up its SPF, DKIM, DMARC, and MX records and tell me which are missing or weak. If DMARC is missing, write the exact TXT record I should add, with a safe starting policy, and explain where to put it. Do not change any DNS settings yourself. Once I add the record, recheck the domain and report the new status."
+    }
+  },
+  {
     "id": "gjore-gamle-macbook-air-om-til-headless-utvidelser",
     "title": "Gjør gamle MacBook Air-laptoper om til headless utvidelser",
     "description": "En bruker brukte Hermes Agent til å forvandle to gamle MacBook Air-maskiner til trådløse utvidelser for en Mac mini. Dette sparer penger på serverleie ved å bruke gammel maskinvare som en del av et større system.",
@@ -94,7 +181,7 @@ export const useCases: UseCase[] = [
       "worthKnowing": "This highlights the importance of having 'safety valves' when giving agents access to financial funds.",
       "promptTemplate": "I've pre-funded [account or balance name] with [amount]. Find [item to buy] from [site or store] at the best price within that balance, and get everything ready for checkout. If the exact total doesn't match the balance, tell me about options such as a gift card. Pause before any payment and show me the item, total, and shipping address for my approval."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "sok-i-sesjonslogger-og-lag-presentasjon-med-claude-code",
@@ -613,7 +700,7 @@ export const useCases: UseCase[] = [
       "howItWent": "By using 'tiered inference' (cheaper models for simple tasks and more powerful models for complex ones), he kept costs under $2 per day while maintaining a highly responsive and secure system.",
       "worthKnowing": "The key to a successful agent architecture is separating the public 'front end' from the private 'brain.' By using cheaper models for simple interactions, you can build a powerful system that is economically sustainable in the long run."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "personlig-helse-og-trening-agent-med-openclaw",
@@ -1122,7 +1209,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En maskiningeniør med 23 års erfaring i maskinvare brukte coding-agenter for å bygge en fysikk-motor fra bunnen av. Han brukte en pipeline med 89 steg der agentene formulerte symbolske ligninger som en deterministisk solver deretter regnet ut.",
     "howItWent": "Prosjektet vokste til over 300 000 linjer med kode gjennom mer enn 1000 økter. Da nyere AI-modeller ble tilgjengelige, kunne han forenkle hele prosessen fra 89 steg til bare 15 steg, og slette 100 000 linjer med unødvendig kode samtidig som motoren ble sterkere.",
     "worthKnowing": "Selv om agenter kan generere enorme mengder kode, er \"arkitektonisk drift\" (at agentene mister oversikten over den overordnede designen over tid) en stor utfordring. Det er viktig å bruke kraftige modeller til å refaktorere og rydde opp i arbeidet som tidligere agenter har utført.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Building a complex physics engine with coding AI agents",
       "description": "An engineer used AI agents to develop an extensive physics engine consisting of over 300,000 lines of code.",
@@ -3262,7 +3349,8 @@ export const useCases: UseCase[] = [
     "en": {
       "title": "Turn your CV into a personal website",
       "description": "A user shared this example on Manus's website. They used an AI agent to transform their CV into a responsive, personal website."
-    }
+    },
+    "trending": true
   },
   {
     "id": "meta-ai-dagsbrief",

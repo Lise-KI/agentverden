@@ -3397,6 +3397,63 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2027-01-01",
+      "addedUseCases": [
+        {
+          "id": "sorter-400-pdf-filer-i-mapper-med-claude-cowork",
+          "title": "Sorter 400 PDF-filer i mapper med Claude Cowork",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/claude/comments/1ur3x8a/when_or_what_to_use_cowork_for",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "kurater-en-mubi-filmliste-med-en-ai-agent",
+          "title": "Lag en Mubi-filmliste med en AI-agent",
+          "category": "hus-hverdag",
+          "sourcePrimaryUrl": "https://www.reddit.com/r/OpenAI/comments/1m85lag/agent_mode_what_are_you_doing_with_it",
+          "curatedFromListingUrl": null
+        },
+        {
+          "id": "sjekk-e-postoppsett-for-domene-og-fiks-manglende-dmarc",
+          "title": "Sjekk e-postoppsett for domene og fiks manglende DMARC",
+          "category": "programvare-devops",
+          "sourcePrimaryUrl": "https://tools.openkrill.app/blog/cold-email-domain-check-before-after-dmarc",
+          "curatedFromListingUrl": null
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 0 saker. Trending rotert.",
+      "trendingSelected": [
+        "bygg-fysikk-motor-med-coding-agenter",
+        "manus-cv-nettside"
+      ],
+      "trendingReplaced": [
+        "la-en-agent-handle-fra-en-forhandsfylt-saldo",
+        "digital-doorman-agent-cheap-vps"
+      ],
+      "selfApprovalChecks": {
+        "sorter-400-pdf-filer-i-mapper-med-claude-cowork": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "kurater-en-mubi-filmliste-med-en-ai-agent": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "sjekk-e-postoppsett-for-domene-og-fiks-manglende-dmarc": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
