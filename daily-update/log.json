@@ -3363,6 +3363,40 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2027-01-01",
+      "addedUseCases": [],
+      "pendingReview": [],
+      "rejected": [
+        {
+          "id": "automatiser-salgsteam-fra-research-til-bookede-demoer",
+          "title": "Automatisert salgsteam: Fra research til bookede demoer",
+          "why": [
+            "source mangler/for kort"
+          ]
+        },
+        {
+          "id": "grok-bot-overvaker-pc-minne-og-varsler-om-ressursbruk",
+          "title": "Grok-bot som overvåker PC-minne og varsler om ressursbruk",
+          "why": [
+            "source mangler/for kort"
+          ]
+        }
+      ],
+      "changesOther": "isNew-opprydding: 2 saker. Trending rotert.",
+      "trendingSelected": [
+        "la-en-agent-handle-fra-en-forhandsfylt-saldo",
+        "digital-doorman-agent-cheap-vps"
+      ],
+      "trendingReplaced": [
+        "forhandle-bilpriser-via-epost",
+        "diagnose-aws-problemer-med-claude"
+      ],
+      "selfApprovalChecks": {},
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [

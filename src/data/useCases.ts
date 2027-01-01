@@ -93,7 +93,8 @@ export const useCases: UseCase[] = [
       "howItWent": "This demonstrated that agents can handle more complex payment scenarios than just direct transfers. By making smart decisions (like asking for approval before payment), the agent showed a level of practical problem-solving that saves user effort.",
       "worthKnowing": "This highlights the importance of having 'safety valves' when giving agents access to financial funds.",
       "promptTemplate": "I've pre-funded [account or balance name] with [amount]. Find [item to buy] from [site or store] at the best price within that balance, and get everything ready for checkout. If the exact total doesn't match the balance, tell me about options such as a gift card. Pause before any payment and show me the item, total, and shipping address for my approval."
-    }
+    },
+    "trending": true
   },
   {
     "id": "sok-i-sesjonslogger-og-lag-presentasjon-med-claude-code",
@@ -338,7 +339,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "april 2026",
     "sourceUrl": "https://news.ycombinator.com/item?id=47763262",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-26",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -367,7 +368,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "januar 2026",
     "sourceUrl": "https://aimaker.substack.com/p/linkedin-carousel-generator-claude-skills",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-26",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -611,7 +612,8 @@ export const useCases: UseCase[] = [
       "whatTheyDid": "George Larson set up a two-tier architecture: a public agent ('nullclaw') running on a cheap VPS to greet visitors, and a private agent ('ironclaw') with access to email and calendar. The agents communicate via a private IRC channel over Tailscale.",
       "howItWent": "By using 'tiered inference' (cheaper models for simple tasks and more powerful models for complex ones), he kept costs under $2 per day while maintaining a highly responsive and secure system.",
       "worthKnowing": "The key to a successful agent architecture is separating the public 'front end' from the private 'brain.' By using cheaper models for simple interactions, you can build a powerful system that is economically sustainable in the long run."
-    }
+    },
+    "trending": true
   },
   {
     "id": "personlig-helse-og-trening-agent-med-openclaw",
@@ -1856,7 +1858,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Dette gjør det mulig for kjøpere å få en sammenligning av «out-the-door»-priser fra flere forhandlere uten å bruke timer på telefon eller e-post selv, og sikrer at man ikke blir lurt av skjulte gebyrer.",
     "worthKnowing": "Bruk av AI til prisforhandling fungerer best når man instruerer agenten til å be om en spesifisert og skriftlig oversikt over alle kostnader, slik at man har et sammenligningsgrunnlag.",
     "promptTemplate": "Jeg ønsker å kjøpe en [år, merke, modell, utstyrsnivå] i nærheten av [by eller postnummer]. Finn [3-5] forhandlere som har denne bilen på lager, og skriv en e-post til hver av dem der du ber om en skriftlig «out-the-door»-pris som spesifiserer skatter, avgifter og alle tilleggsutstyr. Hvis et tilbud ikke stemmer med annonseprisen, skriv et høflig svar der du ber dem forklare forskjellen og matche annonseprisen skriftlig. Vent på min godkjenning før du sender noen e-poster.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Negotiate car prices directly with dealers via email",
       "description": "Learn how an AI buying agent automates car price negotiations by sending detailed inquiries and ensuring quotes match the advertisements.",
@@ -2057,7 +2059,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Det løste problemer omtrent 10 ganger raskere, selv om man må være på vakt for at den av og til kan «hallusinere» eller gi litt usikre svar.",
     "worthKnowing": "Claude er ekstremt effektiv til å navigere i sky-infrastruktur når den får se dataene direkte, noe som sparer enormt med tid for SRE-er og utviklere.",
     "promptTemplate": "Jeg gir deg skrivebeskyttet tilgang til [min AWS-konto/profil], [loggkilde], og [database]. Undersøk dette problemet: [beskriv symptomet og når det startet]. Kjør kun skrivebeskyttede kommandoer, og ikke endre eller slett noe. Skriv en rapport med hva du fant, bevis for hver påstand (logglinjer, spørringer, ressurs-IDer), og alt du er usikker på, tydelig merket som et gjett.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Diagnosing AWS issues with Claude using read-only access",
       "description": "A developer uses Claude with read-only access to AWS logs and databases to resolve issues 10 times faster than manual troubleshooting.",
