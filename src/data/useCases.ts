@@ -38,6 +38,89 @@ export type UseCaseText = {
 
 export const useCases: UseCase[] = [
   {
+    "id": "draft-ethics-complaint-violations-from-a-160-page-manual",
+    "title": "Finn regelbrudd i en etikkmanual på 160 sider",
+    "description": "En bruker brukte ChatGPT til å analysere en omfattende etikkmanual og fant rundt 20 mulige regelbrudd som kunne brukes i en formell klage.",
+    "agents": [
+      "chatgpt"
+    ],
+    "category": "jobb-drift",
+    "source": "Hacker News",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50899095",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-02",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren lastet opp en 160-siders manual for etikk i ChatGPT, beskrev en hendelse og ba AI-en finne spesifikke brudd på reglene.",
+    "howItWent": "ChatGPT produserte en liste med ca. 20 potensielle regelbrudd. Selv om noen var litt i overkant, fungerte det som et ekstremt nyttig utkast som ble mye lettere å kontrollere mot manualen.",
+    "worthKnowing": "Dette er et godt eksempel på hvordan AI kan hjelpe med å destillere informasjon fra tunge dokumenter, men man må alltid kontrollere utkastet mot kilden.",
+    "promptTemplate": "Jeg laster opp en [policy eller etikkmanual] og vil beskrive en hendelse: [beskrivelse av hendelsen]. List opp alle seksjoner som kan ha blitt brutt, siter den eksakte teksten, og forklar i en eller to setninger hvorfor faktaene passer. Marker alle du er usikker på, slik at jeg kan kontrollere dem manuelt.",
+    "en": {
+      "title": "Find rule violations in a 160-page ethics manual",
+      "description": "A user utilized ChatGPT to analyze an extensive ethics manual, identifying approximately 20 potential violations to support a formal complaint.",
+      "whatTheyDid": "The user uploaded a 160-page ethics manual into ChatGPT, described an incident, and asked the AI to identify specific rule violations.",
+      "howItWent": "ChatGPT generated a list of about 20 candidate violations. While some were slightly overzealous, it provided a much faster and easier starting point for a formal review than reading from scratch.",
+      "worthKnowing": "This demonstrates AI's strength in summarizing and extracting specific points from large documents, provided the output is verified by a human.",
+      "promptTemplate": "I am attaching a [policy or ethics manual] and will describe an incident: [description]. List every section that may have been violated, quote the exact text, and explain in one or two sentences why the facts fit. Mark any you are unsure about, so I can proofread them against the manual."
+    }
+  },
+  {
+    "id": "manage-to-do-lists-and-teach-chinese-vocab",
+    "title": "Bruk AI til å styre huskelister og lære kinesisk",
+    "description": "En bruker kombinerte DeepSeek Flash med en OpenClaw-assistent for å håndtere daglige oppgaver og lære seg kinesisk vokabular til en svært lav pris.",
+    "agents": [
+      "openclaw"
+    ],
+    "category": "hus-hverdag",
+    "source": "Hacker News",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50891691",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-02",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren satte opp en OpenClaw-assistent med DeepSeek Flash som håndterer to-do-lister og sender nye kinesiske ord hver dag via chat.",
+    "howItWent": "Systemet fungerer svært billig, med en kostnad på rundt 25 cent i uken, og har vært i drift i flere måneder uten problemer.",
+    "worthKnowing": "Ved å bruke billige modeller som Flash i en dedikert assistent, kan man automatisere personlige læringsprosesser for en brøkdel av prisen av større modeller.",
+    "en": {
+      "title": "Manage to-do lists and learn Chinese vocabulary with AI",
+      "description": "A user integrated DeepSeek Flash into an OpenClaw assistant to manage daily tasks and learn Chinese vocabulary at an extremely low cost.",
+      "whatTheyDid": "The user set up an OpenClaw assistant powered by DeepSeek Flash to handle to-do lists and teach Chinese vocabulary by sending new words daily through chat.",
+      "howItWent": "The system is highly cost-effective, costing about 25 cents per week, and has been running reliably for months.",
+      "worthKnowing": "Using low-cost models like Flash within a dedicated assistant can automate personal learning routines for a fraction of the price of larger models."
+    }
+  },
+  {
+    "id": "turn-training-videos-into-quizzes-and-google-forms",
+    "title": "Gjør opplæringsvideoer om til quizer og Google-skjemaer",
+    "description": "Et team bruker Claude direkte i nettleseren til å analysere interne opplæringsvideoer og automatisk lage flervalgsspørsmål og Google-skjemaer.",
+    "agents": [
+      "claude"
+    ],
+    "category": "innhold-kreativt",
+    "source": "Note.com",
+    "sourceDate": "desember 2026",
+    "sourceUrl": "https://note.com/crefil/n/n1d390e74adfe?hl=en",
+    "sourceChecked": true,
+    "isNew": true,
+    "dateAdded": "2027-01-02",
+    "votes": 0,
+    "curatedFrom": "agentusecases.ai",
+    "whatTheyDid": "Brukeren bruker Claude i Chrome til å se på en video, trekke ut hovedpunkter, skrive flervalgsspørsmål og deretter bruke et Google Apps Script for å generere ferdige skjemaer.",
+    "howItWent": "Dette sparer mye tid ved å automatisere den manuelle prosessen med å lytte, skrive spørsmål og formatere dem i et skjema.",
+    "worthKnowing": "Kombinasjonen av en nettleser-agent og en enkel skripting-løsning gjør det mulig å bygge bro mellom videoinnhold og strukturerte data.",
+    "en": {
+      "title": "Turn training videos into quizzes and Google Forms",
+      "description": "A team uses Claude directly in the browser to analyze internal training videos and automatically create multiple-choice quizzes and Google Forms.",
+      "whatTheyDid": "The user uses Claude in Chrome to watch a video, extract key points, write multiple-choice questions, and then utilizes a Google Apps Script to generate finished forms.",
+      "howItWent": "This saves significant time by automating the manual process of listening, writing questions, and formatting them into a structured form.",
+      "worthKnowing": "Combining a browser-based agent with simple scripting creates a powerful workflow for turning unstructured video content into actionable data."
+    }
+  },
+  {
     "id": "sorter-400-pdf-filer-i-mapper-med-claude-cowork",
     "title": "Sorter 400 PDF-filer i mapper med Claude Cowork",
     "description": "En bruker brukte Claude Cowork til å lese gjennom 400 PDF-filer og organisere dem i forskjellige undermapper basert på innholdet.",
@@ -399,7 +482,7 @@ export const useCases: UseCase[] = [
     "sourceDate": "april 2026",
     "sourceUrl": "https://dev.to/farooqshabbir/i-built-a-247-freelance-operations-agent-with-openclaw-it-runs-my-business-while-i-sleep-4lde",
     "sourceChecked": true,
-    "isNew": true,
+    "isNew": false,
     "dateAdded": "2026-12-27",
     "votes": 0,
     "curatedFrom": "agentusecases.ai",
@@ -1209,7 +1292,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "En maskiningeniør med 23 års erfaring i maskinvare brukte coding-agenter for å bygge en fysikk-motor fra bunnen av. Han brukte en pipeline med 89 steg der agentene formulerte symbolske ligninger som en deterministisk solver deretter regnet ut.",
     "howItWent": "Prosjektet vokste til over 300 000 linjer med kode gjennom mer enn 1000 økter. Da nyere AI-modeller ble tilgjengelige, kunne han forenkle hele prosessen fra 89 steg til bare 15 steg, og slette 100 000 linjer med unødvendig kode samtidig som motoren ble sterkere.",
     "worthKnowing": "Selv om agenter kan generere enorme mengder kode, er \"arkitektonisk drift\" (at agentene mister oversikten over den overordnede designen over tid) en stor utfordring. Det er viktig å bruke kraftige modeller til å refaktorere og rydde opp i arbeidet som tidligere agenter har utført.",
-    "trending": true,
+    "trending": false,
     "en": {
       "title": "Building a complex physics engine with coding AI agents",
       "description": "An engineer used AI agents to develop an extensive physics engine consisting of over 300,000 lines of code.",
@@ -2558,7 +2641,7 @@ export const useCases: UseCase[] = [
     "howItWent": "Da skanneren kom, leste agenten av resultatene og fant at det var en sensorfeil — ikke noe alvorlig. Lampen ble nullstilt, og brukeren beskrev det selv som et problem løst uten verkstedbesøk, som sparte både tid og penger.",
     "worthKnowing": "En OBD2-skanner kan bare lese av koden, ikke fysisk fikse en feil — hvis sensoren faktisk er defekt og ikke bare løst kontakt, kommer lampen gjerne tilbake. Dette er likevel en god første sjekk før man bruker tid og penger på et verkstedbesøk for noe som kan være en enkel nullstilling.",
     "promptTemplate": "Motorlampen i bilen min lyser. Hjelp meg å bestille en OBD2-skanner som er kompatibel med [bilmerke/modell/årsmodell] fra en nettbutikk. Når den kommer, forklar meg hvordan jeg kobler den til og leser av feilkoden, og si hva koden faktisk betyr og om jeg bør kjøre til verksted eller om det er trygt å nullstille selv.",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Using an AI agent to order an OBD2 scanner and diagnose a check engine light",
       "description": "When a car's check engine light came on, a user tasked their OpenClaw AI agent with the problem. The agent ordered an OBD2 scanner from Amazon, read the error code, and identified a sensor fault.",
@@ -3350,7 +3433,7 @@ export const useCases: UseCase[] = [
       "title": "Turn your CV into a personal website",
       "description": "A user shared this example on Manus's website. They used an AI agent to transform their CV into a responsive, personal website."
     },
-    "trending": true
+    "trending": false
   },
   {
     "id": "meta-ai-dagsbrief",
@@ -3395,7 +3478,7 @@ export const useCases: UseCase[] = [
     "whatTheyDid": "",
     "howItWent": "",
     "worthKnowing": "",
-    "trending": false,
+    "trending": true,
     "en": {
       "title": "Grok Bot for complex tasks like ordering coffee or booking dinner",
       "description": "xAI describes Grok Bot as a solution for multi-step tasks, such as ordering coffee or making dinner reservations. This differs from simpler integrations that handle basic tasks like checking a calendar, with Tesla drivers able to control it using voice commands."

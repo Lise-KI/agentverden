@@ -3454,6 +3454,63 @@
       "gitCommit": null,
       "emailedReportTo": "andreassf1@gmail.com",
       "by": "scripts/daily_update.mjs"
+    },
+    {
+      "date": "2027-01-02",
+      "addedUseCases": [
+        {
+          "id": "draft-ethics-complaint-violations-from-a-160-page-manual",
+          "title": "Finn regelbrudd i en etikkmanual på 160 sider",
+          "category": "jobb-drift",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50899095",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/draft-ethics-complaint-violations-from-a-160-page-manual"
+        },
+        {
+          "id": "manage-to-do-lists-and-teach-chinese-vocab",
+          "title": "Bruk AI til å styre huskelister og lære kinesisk",
+          "category": "hus-hverdag",
+          "sourcePrimaryUrl": "https://news.ycombinator.com/item?id=50891691",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/manage-to-do-lists-and-teach-chinese-vocab"
+        },
+        {
+          "id": "turn-training-videos-into-quizzes-and-google-forms",
+          "title": "Gjør opplæringsvideoer om til quizer og Google-skjemaer",
+          "category": "innhold-kreativt",
+          "sourcePrimaryUrl": "https://note.com/crefil/n/n1d390e74adfe?hl=en",
+          "curatedFromListingUrl": "https://agentusecases.ai/use-case/turn-training-videos-into-quizzes-and-google-forms"
+        }
+      ],
+      "pendingReview": [],
+      "rejected": [],
+      "changesOther": "isNew-opprydding: 1 saker. Trending rotert.",
+      "trendingSelected": [
+        "grok-bot-booking",
+        "sjekk-motorlampe-obd2"
+      ],
+      "trendingReplaced": [
+        "bygg-fysikk-motor-med-coding-agenter",
+        "manus-cv-nettside"
+      ],
+      "selfApprovalChecks": {
+        "draft-ethics-complaint-violations-from-a-160-page-manual": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "manage-to-do-lists-and-teach-chinese-vocab": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        },
+        "turn-training-videos-into-quizzes-and-google-forms": {
+          "duplicateCheck": "pass",
+          "sourceUrlCheck": "pass",
+          "fieldsCheck": "pass"
+        }
+      },
+      "gitCommit": null,
+      "emailedReportTo": "andreassf1@gmail.com",
+      "by": "scripts/daily_update.mjs"
     }
   ],
   "newsletterRuns": [
