@@ -595,6 +595,29 @@
       "seoTaskToday": "h: sokeord",
       "seoTaskResult": "Lagt til 8 engelske søkefraser om AI-agenter for koding",
       "notes": "Fokuserer på utvikler-nisjen"
+    },
+    {
+      "date": "2027-01-02",
+      "subscriberCount": 3,
+      "subscribersNo": 3,
+      "subscribersEn": 0,
+      "parkedSuspicious": 281,
+      "deltaSinceYesterday": 0,
+      "deltaSinceStart": 3,
+      "seoChecks": {
+        "pagesChecked": 131,
+        "sitemapUrls": 131,
+        "broken": 0,
+        "pagesWithProblems": 12,
+        "robots": "OK",
+        "indexNow": {
+          "sent": 0,
+          "status": "ingen nye sider å sende"
+        }
+      },
+      "seoTaskToday": "g: review-batch",
+      "seoTaskResult": "Laget review-batch med 5 nye saker",
+      "notes": "Alle saker var sourceChecked: true"
     }
   ]
 }
